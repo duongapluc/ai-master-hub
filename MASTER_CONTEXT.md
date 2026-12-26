@@ -7,4 +7,4 @@ Cập nhật: 2026-12-26.
 - Quy tắc [AGENTS.md](AGENTS.md) và [Roblox AGENTS.md](projects/roblox/AGENTS.md) giữ giới hạn scope, đọc/verify, Superpowers/Caveman nếu khả dụng, 2 client thật, mô phỏng 3/4, dọn tài nguyên, không chủ động kiểm tra RAM cho đến yêu cầu mới. Không ghi đè AGENTS.md cục bộ.
 
 - Đã lưu [draft thiết kế Lavaheart Cavern V1.0](projects/roblox/PHASE_SHIFT_LAVAHEART_DESIGN_V1.md). Người dùng đã hiểu cách chơi và bố cục. Không coi draft là spec đã duyệt hoặc bằng chứng runtime.
-- Chủ dự án duyệt toàn bộ [Verdant Paradox V1.0](projects/roblox/PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md), bao gồm hai dấu ấn trên đại thụ sau một nghìn năm. Thảo luận tiếp theo là Rift Engine. Dự án đang ở giai đoạn thiết kế.
+- Chủ dự án duyệt toàn bộ [Verdant Paradox V1.0](projects/roblox/PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md), bao gồm hai dấu ấn trên đại thụ sau một nghìn năm. Đã duyệt các ý tưởng Rift Engine, biến thể của sáu map, cách mở năm kết và kịch bản mẫu của hai kết đầu. Xem [Cốt truyện](projects/roblox/PHASE_SHIFT_STORY_V1.md). Đã chuyển sang chuẩn bị đề cương thử phối hợp trong Lavaheart. Dự án đang ở giai đoạn thiết kế.

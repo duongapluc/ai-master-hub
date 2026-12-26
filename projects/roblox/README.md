@@ -8,6 +8,8 @@ Cập nhật: 2026-12-26. Đây là hướng thiết kế hiện hành duy nhấ
 5. [MILESTONES.md](MILESTONES.md) — lộ trình mới và gate; không phải tiến độ đã đạt.
 6. [ENGINEERING.md](ENGINEERING.md) — môi trường và nguyên tắc kỹ thuật còn liên quan.
 ## Bản thiết kế chi tiết theo map
+- [Cốt truyện sáu thế giới](PHASE_SHIFT_STORY_V1.md) — biến thể, năm điều kiện mở kết, kịch bản Sáu mái nhà và Hai người đưa thư. Xem thêm Rift Engine ở gameplay §2.4.
+- [Đề cương chơi thử Lavaheart P1](PHASE_SHIFT_LAVAHEART_P1_BRIEF.md) — bản nháp chuẩn bị cho GDD/TDD, chưa triển khai.
 - [Verdant Paradox V1.0](PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md) — chủ dự án duyệt toàn bộ thiết kế ngày 2026-12-26. Chưa triển khai hay chơi thử.
 - [Lavaheart Cavern V1.0](PHASE_SHIFT_LAVAHEART_DESIGN_V1.md) — bản đề xuất đã trình bày, chủ dự án muốn chuyển map tiếp; chưa chốt hoặc triển khai.
 ## Tiếp theo

@@ -53,6 +53,19 @@ Xem [thiết kế Verdant Paradox V1.0](PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md
 
 Đã duyệt Butterfly Effect, bốn nhánh khám phá, Mini Lumina, hệ sinh thái, phản ứng nhân vật và chuyển cảnh Emberroot. Giữ nguyên ba thử thách chính. Điều kiện thành tích bí mật và thông số cân bằng cần xác định khi triển khai.
 
+### 2.4 Rift Engine — sáu ý tưởng đã duyệt ngày 2026-12-26
+
+Giữ ba thử thách chính. Xem [biến thể Cốt truyện và đề xuất đoạn kết](PHASE_SHIFT_STORY_V1.md). Vượt cổng riêng của map và hoàn thành sáu thế giới là hai mốc khác nhau.
+
+1. **World Collision · Các thế giới va chạm.** Phase ở sàn nhìn đường ẩn và mảnh vỡ ổn định, Anchor ở tường chỉnh trọng lực và khóa điểm bám. Phối hợp 2–3 cơ chế từ năm thế giới trong các tổ hợp đã kiểm tra có đường ra. Ví dụ, dẫn nước ngược làm nguội dung nham thành cầu. Hai người gặp nhau ở Gravity Station. Tách riêng khỏi World Convergence bốn người ở §3.
+2. **Energy Link · Hai lõi năng lượng.** Mang lõi xanh ngọc và hổ phách qua vành máy, bệ cao thấp, cửa riêng và vùng trọng lực đối nghịch tới ổ tương ứng. Người đi trước tạo điểm tựa cho đồng đội. Mốc đề xuất để thử là 0–20 studs ổn định, trên 20 đến 28 cảnh báo, trên 28 mất ổn định. Sau 5 giây chưa nối lại, cả hai lõi trở về trạm ổn định gần nhất. Checkpoint ở Core Chamber.
+3. **Role Reversal · Cổng cuối.** Báo trước khi đổi mặt sàn. Hai người bắt buộc đổi vai ở bệ an toàn, thử thiết bị mới rồi sửa hai nửa cổng, ghép các mảnh ký ức của năm thế giới và đi trên hai đường sáng giao nhau. Hai ổ lõi cho phép quyết định riêng.
+4. **Mini Void Wisp.** Pet trang trí qua thành tích bí mật ở The Void Nursery. Các nhánh khác có The Observatory, The Lost Dimension và The Memory Vault. Mây tối có mắt chớp ngoài tự nhiên có thể gây choáng. Đề xuất thử báo trước 1,5 giây và choáng 2 giây, tránh rơi bắt buộc, mất máu hoặc choáng liên tiếp. ECR 0,5–0,7 giây chỉ để diễn hoạt.
+5. **The Memories of Six Worlds.** Khi hoàn thành sáu thế giới, sáu tinh thể chiếu lại cầu dung nham, thành phố ngập nước, bóng gương, rồng, hai dấu trên đại thụ và hai lõi. Tinh thể ghép thành biểu tượng PHASE SHIFT. Câu kết dự kiến “Hai bạn đã nhìn thấy những thế giới khác nhau. Cùng nhau, hai bạn đã khiến chúng trở nên trọn vẹn.” Sau hồi tưởng, cả hai trở về Rift Station.
+6. **Rift Guardian.** Mỗi người hoàn thành sáu thế giới được nhận danh hiệu, trang phục, hiệu ứng năng lượng và huy hiệu miễn phí. Chỉ mang tính trang trí.
+
+Thông số và điều kiện thành tích còn cần thử nghiệm. Chưa triển khai.
+
 ## 3. World Convergence — 4 người, 3 khu vực hợp nhất (9 thử thách)
 - Hai nhóm 2 người đang chơi ở hai map có thể tự động gặp sự kiện bất ngờ, cùng xuất hiện trong một khu vực mới, phối hợp bốn người rồi trở lại hành trình ban đầu. User KHÔNG muốn nút đăng ký/opt-in từ lobby, lịch trình thông báo trước hay hỏi đồng ý trước sự kiện. Không tiết lộ map/giờ/nhóm sẽ gặp. Nếu không có nhóm phù hợp, hành trình 2 người vẫn tiếp tục. Kích hoạt trong phạm vi phù hợp để không làm mất tiến độ vô lý; bảo toàn checkpoint/phiên/sự cố rời nhóm. Kịch bản chuyển cảnh riêng mỗi map, dự kiến 3–5s, không có thương tích; lựa chọn giảm chuyển động/flash nếu cần.
 - **Quyết định mới (2026-12-26): mục tiêu 35% tổng số lượt map được chơi trong ngày có sự kiện World Convergence bất ngờ** (chủ dự án chọn 35% sau khi cân nhắc các mức khác). Không diễn ra ở mọi map/mọi trận; người chơi không được biết trước lúc gặp. Tỷ lệ này áp dụng riêng cho giao thoa hai chiều không gian/hai đội. Chưa chốt phạm vi đếm (toàn game, server hay nhóm), cách tính mẫu số và lượt của hai nhóm tham gia, ranh giới ngày/múi giờ, hoặc cách đạt mục tiêu khi không có nhóm phù hợp. Không tự chuyển thành xác suất độc lập 35% mỗi trận hoặc hứa tỷ lệ chính xác khi chưa thống nhất thuật toán; bản thiết kế kỹ thuật cần giữ tính bất ngờ, điều kiện đủ nhóm, an toàn phiên và checkpoint.

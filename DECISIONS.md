@@ -38,3 +38,9 @@ Chủ dự án duyệt cả ba bổ sung trong [gameplay §2.2](projects/roblox/
 ## Verdant Paradox — 2026-12-26
 
 Chủ dự án duyệt toàn bộ [thiết kế V1.0](projects/roblox/PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md). Giữ ba thử thách, hiệu ứng cánh bướm, hươu ánh sáng Lumina, bốn nhánh khám phá, thú cưng Mini Lumina, các loài vật và phản ứng môi trường, cảnh chuyển sang Emberroot và đoạn kết Dấu ấn thời gian. Thiết bị của mỗi người vô tình để lại một biểu tượng trên cây non. Cả hai nhận ra hai biểu tượng ấy trên cùng cây đã trở thành đại thụ sau một nghìn năm. Tiếp tục thảo luận Rift Engine.
+
+## PHASE SHIFT — Rift Engine và biến thể Cốt truyện, 2026-12-26
+
+Chủ dự án đồng ý với sáu ý tưởng Rift Engine trong [gameplay §2.4](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md), [biến thể thử thách sáu map và hệ thống năm kết thúc](projects/roblox/PHASE_SHIFT_STORY_V1.md). Năm thế giới đầu dùng quyết định chung Giữ hoặc Chuyển làm thay đổi chặng sau. Tại Rift Engine, mỗi người đặt lõi riêng. Hai quyết định cùng hướng kết hợp với đa số trong năm map đầu cho bốn kết. Hai quyết định khác nhau mở đường phối hợp trên cầu cho kết thứ năm.
+
+Đã duyệt kịch bản mẫu của Sáu mái nhà và Hai người đưa thư. Ba kết còn lại đã có tên và điều kiện mở, chưa có kịch bản chi tiết được duyệt. Cách chọn map ngoài Cốt truyện còn mở. Ghi nhận yêu cầu pet cực hiếm 0,1% ở [Rift Companions](projects/roblox/PHASE_SHIFT_COMPANIONS.md). Chưa duyệt bán lượt ngẫu nhiên hoặc chi tiêu.

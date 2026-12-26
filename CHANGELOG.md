@@ -19,3 +19,5 @@
 - 2026-12-26 — Ghi nhận ba bổ sung đã duyệt cho Skyforge trong gameplay §2.2 và Rift Companions. Hai người cân bằng bè bay, lượn xa nhờ gió rồng và có thể khám phá Tổ Rồng để mở khóa trứng miễn phí. Cập nhật quyết định, tiến độ và bước thảo luận tiếp theo là Verdant Paradox. Chỉ cập nhật tài liệu.
 
 - 2026-12-26 — Lưu [thiết kế Verdant Paradox V1.0](projects/roblox/PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md) đã duyệt, gồm Dấu ấn thời gian. Cập nhật mục lục, gameplay §2.3, nhân vật, pet, quyết định và tiến độ thảo luận sang Rift Engine. Chỉ sửa tài liệu Master Hub.
+
+- 2026-12-26 — Lưu Rift Engine §2.4, Mini Void Wisp, yêu cầu pet 0,1%, [biến thể sáu map, luật năm kết và hai kịch bản mẫu](projects/roblox/PHASE_SHIFT_STORY_V1.md). Kiểm tra logic 128 tổ hợp lựa chọn. Thêm [đề cương thử Lavaheart](projects/roblox/PHASE_SHIFT_LAVAHEART_P1_BRIEF.md) đang chờ thẩm định. Chỉ thay đổi tài liệu Hub.

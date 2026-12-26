@@ -15,6 +15,18 @@ Chủ dự án duyệt ngày 2026-12-26 việc mở khóa miễn phí một tr�
 
 Chủ dự án duyệt [Mini Lumina](PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md) ngày 2026-12-26. Người chơi mở khóa hươu ánh sáng nhỏ qua một thành tích bí mật tại Lumina's Sanctuary. Điều kiện cụ thể còn mở. Mini Lumina là pet trang trí. Lumina của thung lũng vẫn có mặt và đánh thức hoa cho mọi đội, kể cả khi cả hai chưa sưu tầm pet.
 
+## Rift Engine — Mini Void Wisp
+
+Đã duyệt ngày 2026-12-26. Khám phá The Void Nursery để nhận Mini Void Wisp qua thành tích bí mật. Pet chỉ trang trí, không gây choáng và không giúp né thực thể hoang dã. Prism Wisp vẫn là đề xuất riêng.
+
+## Pet cực hiếm và cửa hàng — đang thảo luận
+
+Chủ dự án muốn tỷ lệ 0,1% cho pet cực hiếm, 99,9% còn lại đều nhận pet khác và có hướng thương mại hóa. Chưa xác định tỷ lệ tính cho một loài hay cả nhóm, nguồn trứng hoặc giá. Giữ riêng trứng thành tích của Skyforge, Mini Lumina và Mini Void Wisp.
+
+Đề xuất tách trứng sưu tầm miễn phí kiếm từ chơi game khỏi cửa hàng bán trực tiếp ngoại hình, hoạt ảnh và phụ kiện có thể xem trước. Mỗi trứng đều nở ra một pet. Nếu mỗi lượt độc lập với xác suất cố định 0,1%, cơ hội nhận ít nhất một lần sau 100 trứng khoảng 9,52%, sau 1.000 trứng khoảng 63,23%.
+
+Chưa duyệt bán lượt ngẫu nhiên. Nếu xem xét trả phí trực tiếp hoặc qua tiền có thể mua bằng Robux, phải kiểm tra lại [hướng dẫn của Roblox](https://create.roblox.com/docs/vi-vn/production/monetization/paid-random-items), công bố từng kết quả và xác suất thực trước mua, kiểm tra PolicyService và chặn tương tác trả phí ngẫu nhiên khi ArePaidRandomItemsRestricted là true. Chưa có giao dịch hay triển khai thanh toán.
+
 ## Bộ sưu tập đề xuất
 | Nhóm | Ví dụ pet |
 | --- | --- |
