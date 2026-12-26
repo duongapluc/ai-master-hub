@@ -1,0 +1,28 @@
+# PHASE SHIFT — Rift Companions (thú cưng)
+Ngày 2026-12-26. Thiết kế bổ sung, chưa triển khai. Chủ dự án yêu cầu thêm pet, mở trứng, nhiều loài vật thường và huyền thoại; muốn pet, trang phục, phụ kiện cao cấp là hệ thống cosmetic bổ sung. Chủ dự án đồng ý đổi miễn phí trang phục/phụ kiện đã mở khóa qua từng màn; ECR 0,5–0,7 giây.
+
+## Quyết định và nguyên tắc
+- Có hệ thống pet với trải nghiệm nở trứng và thu thập, mục tiêu phụ cho hành trình. Ví dụ user nêu: rồng, gà, vịt, lợn, bò, chim, phượng hoàng, rồng phương Bắc và phương Đông.
+- Đề xuất phân hệ: thông thường, nguyên tố, huyền thoại, giao thoa. Tier là độ đặc biệt về chủ đề/ngoại hình và cách mở khóa, không phải sức mạnh, xác suất mua hoặc cam kết kinh tế. Danh sách và tên dưới đây chưa chốt.
+- Trứng khám phá là phần thưởng gameplay miễn phí theo bí mật/thành tích, hoặc chọn loài trong nhóm đã mở khóa; ưu tiên xác định trước/được xem trước. Cảnh nở là hiệu ứng hình ảnh, không đặt cược, không chi tiêu đổi lấy ngẫu nhiên. Đề xuất nếu có pet cao cấp bằng Robux, người chơi chọn chính xác sản phẩm được xem trước; không bán cơ hội ngẫu nhiên, không mua lượt quay, không đổi lấy lợi thế. Giá/chính sách và triển khai chưa duyệt. Chỉ cosmetic: skin, phụ kiện, animation, không trả tiền để thắng.
+- Không bắt mua pet để giải thử thách. Không pet có lợi thế về tìm hint, di chuyển, tài nguyên hoặc né hình phạt. Đồ đã sở hữu/mở khóa được đổi miễn phí. Không yêu cầu sử dụng Robux, không triển khai giao dịch, DataStore sản xuất hay chi tiền trong giai đoạn thiết kế.
+
+## Bộ sưu tập đề xuất
+| Nhóm | Ví dụ pet |
+| --- | --- |
+| Thông thường | Gà, vịt, lợn, bò, chim, thỏ, cáo |
+| Lavaheart | Ember Drake — rồng con dung nham |
+| Tide Vault | Ripple Duck — vịt nước, hiệu ứng bọt nước |
+| Echo Ruins | Mirror Owl — cú phản chiếu |
+| Skyforge | Gale Finch — chim gió |
+| Verdant Paradox | Moss Calf — bò con rêu; Sprout Fox — cáo mầm cây |
+| Rift Engine | Prism Wisp — sinh vật tinh thể hình học |
+| Huyền thoại | Phượng hoàng, rồng phương Đông dài/uốn lượn và rồng phương Bắc cánh rộng với chủ đề băng |
+| Fusion | Emberroot Drake (rễ và tro sáng), Drowned Echo Fish (nước/ảo ảnh), Fractured Horizon Bird (trọng lực) |
+Thiết kế nguyên bản, không lấy asset/mesh/nhân vật của trò chơi khác; nguồn art phải có quyền. Có thể sử dụng tên mới sau góp ý.
+
+## Hành vi và tương tác đề xuất
+- Mỗi pet có idle/run/fly, phản ứng đặc trưng khi owner vượt checkpoint, một emote riêng; ví dụ vịt lắc nước, gà giật mình vỗ cánh, rồng nhỏ cuộn người bên owner khi nghỉ, phượng hoàng rải hạt ánh sáng dịu. Có thể đặt tên, tương tác vuốt ve/emote và đổi phụ kiện ngoài trận. Không bắt người chơi cho ăn, đòi quay lại hoặc mất pet khi nghỉ game.
+- Trong trận, pet không va chạm player/hazard, không kích hoạt công tắc/giải đố, không che HUD/đường đi; không đổi hitbox/speed, không làm lộ thông tin bí mật của role. Có tùy chọn ẩn pet/giảm VFX, một pet active mỗi người cho bản đầu. Pet theo người và xuất hiện lại an toàn khi teleport/checkpoint, không ảnh hưởng session, không bị mất vì hazard.
+- Thể hiện cảm xúc độc lập với ECR: reaction nhỏ nhân vật 0,5–0,7 giây; pet có animation ngắn riêng theo môi trường, không làm gián đoạn điều khiển hoặc nhiệm vụ. Giao thoa có thể có pet tương tác ánh sáng với pet đồng đội (chỉ trang trí, opt-in emote khi phù hợp).
+- Prototype sau khi vòng gameplay chính đủ vui (không trì hoãn P1): một pet đồng hành + một phần thưởng mở khóa xác định + trang bị/tháo miễn phí. Test lifecycle 2 client thật, dọn animation/VFX và không ảnh hưởng gameplay; mô phỏng 3/4 người nếu liên quan. Mở rộng bộ sưu tập sau khi kiểm chứng. Không tạo cả kho pet hoặc thanh toán ở prototype đầu.

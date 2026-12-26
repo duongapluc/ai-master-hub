@@ -41,3 +41,7 @@ Phạm vi thiết kế đề xuất: 6 × 3 = 18 thử thách chính, mỗi map 
 - Lộ trình: chốt art direction + GDD → thiết kế chi tiết một thử thách Lavaheart → prototype (đánh giá vui/thấu hiểu/phối hợp, tối thiểu hiệu ứng) → vertical slice Lavaheart 3 thử thách → prototype giao thoa Emberroot → mở rộng sau kiểm chứng. Không gọi giai đoạn vertical slice là một map. Chưa cho phép triển khai game mới; không tự commit/publish/ghi đè file local.
 - User chuyển sang hướng dẫn thủ công vì Codex/máy hạn chế; không yêu cầu đo RAM khả dụng lại cho đến khi user yêu cầu, vẫn tuân thủ 2 client thật, không tự chạy 4, giữ Next-step cleanup an toàn. Mô phỏng deterministic 3–4 player khi áp dụng, real 4-client deferred và không PASS. Không khẳng định Superpowers/Caveman runtime trong phiên ChatGPT nếu không tìm thấy (kiểm tra catalog phiên này: không thấy).
 - PHASE SHIFT mới ở thiết kế, chưa có prototype hoặc playtest được xác minh. Không suy ra tiến độ từ bất kỳ test của dự án cũ.
+
+## 7. Đồng hành và cosmetic
+- User bổ sung pet/mở trứng và cosmetic cao cấp; xem [Rift Companions](PHASE_SHIFT_COMPANIONS.md). Không paid random hoặc mua lợi thế. Pet là hệ thống sưu tầm/tương tác trang trí, không bắt buộc cho gameplay; prototype sau vòng gameplay chính.
+- User chốt đổi miễn phí mọi trang phục/phụ kiện đã mở khóa/đã sở hữu, và thời lượng phản ứng môi trường nhỏ 0,5–0,7 giây không khóa điều khiển. Xem [character design](PHASE_SHIFT_CHARACTER_DESIGN.md).

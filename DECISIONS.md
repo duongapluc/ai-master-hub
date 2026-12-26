@@ -11,3 +11,7 @@
 - 2 client thật tối đa và đúng 2 khi multiplayer; mô phỏng deterministic 3–4 người cho logic tương ứng, 4-client thực DEFERRED. Chỉ quan sát thực tế mới PASS.
 - User yêu cầu tạm ngưng kiểm tra RAM khả dụng đến khi yêu cầu lại. Vẫn tối ưu tài nguyên, đóng tài nguyên không dùng ở bước liền kề an toàn, tránh mở nhiều tab hoặc tiến trình; không đụng dữ liệu/ứng dụng user chưa lưu.
 - Không ghi đè AGENTS.md cục bộ. Không phê duyệt ngầm xóa source, đổi config, commit/push game, Save/Publish, mua Robux, hoặc production DataStore. Giá và chi tiết thanh toán chốt riêng.
+
+## Bổ sung đã duyệt — 2026-12-26
+- User đồng ý người chơi đổi miễn phí trang phục/phụ kiện đã mở khóa qua từng màn và không bị mất điều khiển trong các reaction nhỏ. Chốt duration ECR 0,5–0,7 giây; chi tiết map còn góp ý.
+- User bổ sung pet/mở trứng, các loài vật thường/huyền thoại, trang phục/phụ kiện cao cấp. [Thiết kế Rift Companions](projects/roblox/PHASE_SHIFT_COMPANIONS.md) phân biệt yêu cầu user với đề xuất: pet cosmetic, phần thưởng gameplay miễn phí, nếu có sản phẩm Robux thì chọn chính xác từ trước, không paid random. Giá, mẫu pet và chính sách chi tiết chưa chốt, chưa triển khai.

@@ -6,7 +6,7 @@ Ngày: 2026-12-26 (Việt Nam). Thiết kế, không phải tính năng đã tri
 - Hai vai Phase/Anchor không bị giới hạn giới tính. Vai được nhận diện bằng silhouette/thiết bị/biểu tượng, không chỉ màu: Phase lõi tam giác, kính ba mảnh, năng lượng teal; Anchor vòng cổ tay, thiết bị ổn định, lõi tròn/lục giác, ánh hổ phách. Màu trang phục có thể độc lập với role.
 - Chủ dự án yêu cầu ba bộ trang phục có màu sắc khác hẳn nhau; bảng màu cụ thể dưới đây là đề xuất, cần xem concept rồi duyệt.
 - Chủ dự án muốn lần đầu tham gia trải nghiệm được tùy chỉnh nhân vật miễn phí một lần, trước khi vào trận; sau khi chốt, lần chỉnh sửa ngoại hình cơ bản tiếp theo có thể yêu cầu Robux. Giá/chính sách chính xác chưa quyết định; mới là định hướng, chưa triển khai thanh toán hoặc chi tiêu.
-- Lavaheart: nhân vật biểu hiện nóng, thở gấp nhẹ định kỳ; khi gặp tia dung nham nhỏ/đốm năng lượng môi trường, có phản ứng "Ouch!" hoặc giật mình, phủi trang phục khoảng một giây; không gây mất lợi thế gameplay. Chủ dự án yêu cầu suy nghĩ cơ chế phản ứng đặc trưng cho tất cả map.
+- Lavaheart: nhân vật biểu hiện nóng, thở gấp nhẹ định kỳ; khi gặp tia dung nham nhỏ/đốm năng lượng môi trường, có phản ứng "Ouch!" hoặc giật mình, phủi trang phục trong 0,5–0,7 giây (user đã chốt); không gây mất lợi thế gameplay. Chủ dự án yêu cầu suy nghĩ cơ chế phản ứng đặc trưng cho tất cả map.
 
 ## 2. Palette đề xuất (chưa duyệt)
 | Bộ | Màu chủ đạo | Màu phụ | Điểm nhấn |
@@ -18,13 +18,13 @@ Cả ba có thể dùng cho Phase/Anchor. Không dùng màu để phân biệt r
 
 ## 3. Avatar editor — thiết kế đề xuất
 - First-time onboarding: có bản xem trước, thử tùy ý trong cùng lần tạo (mặt, tóc, tông màu, trang phục, màu và phụ kiện), xác nhận rõ trước khi lưu. Lưu profile bền qua đăng nhập lại; không tính là đã sử dụng lượt nếu chưa xác nhận lưu thành công.
-- Đề xuất tách chỉnh sửa ngoại hình cơ bản và tủ đồ. Người chơi đổi miễn phí giữa đồ đã sở hữu/mở khóa; tính năng đổi diện mạo trả phí là tùy chọn, không chặn gameplay. Có hướng xử lý lỗi lưu và trường hợp người chơi không muốn mua. Không bắt trả tiền để khắc phục lỗi hệ thống. Không áp giá chưa duyệt.
+- User đã duyệt tách chỉnh sửa ngoại hình cơ bản và tủ đồ: người chơi đổi miễn phí giữa mọi trang phục/phụ kiện đã mở khóa qua các màn chơi hoặc đã sở hữu; tính năng đổi diện mạo trả phí là tùy chọn, không chặn gameplay. Có hướng xử lý lỗi lưu và trường hợp người chơi không muốn mua. Không bắt trả tiền để khắc phục lỗi hệ thống. Không áp giá chưa duyệt.
 - Chỉ cosmetic, không bán lợi thế, không giao dịch ngẫu nhiên/loot box, không liên kết Robux với vòng Phase Fracture hoặc Rift Secrets. Giá rõ ràng trước xác nhận; không thúc ép; không triển khai mua thực tế, chi tiêu hay production DataStore khi chưa có phạm vi/kiểm chứng riêng.
 
 ## 4. Environmental Character Reactions (ECR) — phản ứng môi trường, không phải debuff
 Mục tiêu: nhân vật phản ứng với thế giới và thể hiện cá tính, không chỉ là animation chạy/nhảy. Phân biệt ECR trang trí với hazard có hậu quả và Phase Fracture 30–60s.
 - Hiểu đề xuất lava là một nhịp thở gấp ngắn xuất hiện khoảng mỗi 40–50 giây khi ở vùng nóng, không phải thở gấp liên tục suốt 40–50 giây. Xác nhận lại nếu user muốn nghĩa khác. Âm thanh ngắn, nhẹ, không lặp khó chịu.
-- Hiệu ứng dung nham nhỏ là đốm hư cấu/ánh năng lượng lên trang bị, không phải hazard thật, không gây thương tích, mất máu, mất nhiệm vụ, thay đổi tốc độ, khóa input hoặc reset. Animation giật mình/phủi áo khoảng 0,7–1 giây; khi đứng an toàn có thể trông như khựng lại, nếu đang chạy/nhảy thì dùng animation upper-body giữ nguyên điều khiển. Không ép nhân vật rơi hoặc bỏ thao tác đúng lúc. Khi bận tương tác, defer/skip.
+- Hiệu ứng dung nham nhỏ là đốm hư cấu/ánh năng lượng lên trang bị, không phải hazard thật, không gây thương tích, mất máu, mất nhiệm vụ, thay đổi tốc độ, khóa input hoặc reset. Animation phản ứng nhỏ kéo dài 0,5–0,7 giây (user chốt); khi đứng an toàn có thể trông như khựng lại, nếu đang chạy/nhảy thì dùng animation upper-body giữ nguyên điều khiển. Không ép nhân vật rơi hoặc bỏ thao tác đúng lúc. Khi bận tương tác, defer/skip.
 - Các đề xuất mở rộng (chưa duyệt):
 | Map | Ambient response | Micro-event | Phản ứng |
 | --- | --- | --- | --- |
@@ -36,5 +36,8 @@ Mục tiêu: nhân vật phản ứng với thế giới và thể hiện cá t�
 | Rift Engine | Thiết bị rung nhẹ/nhấp nháy ổn định, nhìn cổ tay | Bóng hình học avatar lệch vài khung hình | Chạm/kiểm tra mô-đun, nhìn hình chiếu; không đổi hitbox/physics |
 - Fusion (đề xuất): Emberroot = tro sáng bám lá rồi tỏa hạt ánh sáng, avatar phủi trang bị; Drowned Echo = nước phản chiếu phản ứng avatar chậm, avatar lau visor và nhìn bóng; Fractured Horizon = hướng bay của khăn/đèn lệch pha, avatar đỡ kính và kiểm tra thiết bị. Không phát cả hai hiệu ứng map cùng lúc; chọn biến thể có bản sắc mới.
 - Phản ứng chủ động giữa hai người (đề xuất): tựa tay kiểm tra thiết bị đồng đội khi đứng yên cùng vùng; đập tay/ăn mừng tự nguyện theo emote sau checkpoint, đèn role phản hồi đối phương; không khóa hoặc chiếm điều khiển nhân vật khác, không cản nhiệm vụ.
-- Giới hạn thiết kế đề xuất: chỉ một reaction tại một thời điểm/nhân vật; timer theo vùng + jitter; ưu tiên gameplay, tắt trong parkour, cắt cảnh chuyển map hoặc thao tác quan trọng; hạn chế âm thanh lặp; có tắt/giảm âm thanh động tác, giảm chuyển động/VFX. Phản ứng nên đa dạng 2–3 biến thể mỗi map để tránh nhàm; cooldown và thông số chốt sau prototype.
+- User duyệt nguyên tắc reaction không khóa điều khiển và thời lượng 0,5–0,7 giây. Chi tiết đề xuất: chỉ một reaction tại một thời điểm/nhân vật; timer theo vùng + jitter; ưu tiên gameplay, tắt trong parkour, cắt cảnh chuyển map hoặc thao tác quan trọng; hạn chế âm thanh lặp; có tắt/giảm âm thanh động tác, giảm chuyển động/VFX. Phản ứng nên đa dạng 2–3 biến thể mỗi map để tránh nhàm; cooldown và thông số chốt sau prototype.
 - Prototype ECR ở Lavaheart: một idle nóng và một đốm năng lượng/phủi tay; test cả đứng, chạy, nhảy, tương tác, chuyển map, respawn, co-op 2 client. Xác minh không thay đổi speed, input, hitbox, hazard state, progress, cooldown hoặc thời gian thử thách; animation/VFX sạch sau kết thúc. Chỉ triển khai sau phê duyệt scope; mẫu khác còn TBD.
+
+## 5. Rift Companions
+- Chủ dự án bổ sung thú cưng, mở trứng, bộ sưu tập và vật phẩm cao cấp về sau; ví dụ gà, vịt, lợn, bò, chim, phượng hoàng, rồng phương Đông/phương Bắc. Xem [PHASE_SHIFT_COMPANIONS.md](PHASE_SHIFT_COMPANIONS.md). Loại pet, cách mở khóa cụ thể và avatar/pet cosmetic chưa chốt chi tiết; mọi vật phẩm trả phí phải biết rõ trước khi chọn, không paid random, không ảnh hưởng gameplay.
