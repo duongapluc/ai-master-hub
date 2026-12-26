@@ -9,6 +9,12 @@ Kho riêng tư `duongapluc/ai-master-hub` (nhánh mặc định `main`) là ngu�
 3. Xác định mục tiêu người dùng, bước đang làm, phụ thuộc và việc còn thiếu. Phân biệt thông tin đã kiểm chứng, người dùng báo cáo và chưa kiểm chứng.
 4. Nếu không truy cập được kho, báo rõ; không tuyên bố đã đồng bộ. Tránh thay đổi dữ liệu khi không đọc được phiên bản hiện tại.
 
+## Quy tắc theo từng dự án và bản AGENTS gốc
+- File này là quy tắc cấp Master Hub; không thay thế AGENTS.md riêng của repo đích.
+- Khi nhiệm vụ liên quan RobloxGame, **đọc [projects/roblox/AGENTS.md](projects/roblox/AGENTS.md)** (bản nguyên văn người dùng cung cấp, 31.742 byte, 235 dòng) trước khi thiết kế, phân vai hoặc triển khai; đọc thêm README, handoff mới nhất và nguồn liên quan. Bản này có Adaptive Orchestration, 12 Engineering Skills, ROUTE01–ROUTE10, Rojo/MCP, kiểm thử và chính sách RAM.
+- Với Codex tại `D:\Project PP\RobloxGame`, kiểm tra AGENTS.md cục bộ và các override. Nếu bản cục bộ đã có nội dung giống bản GitHub, không tải/trộn lặp toàn bộ; ưu tiên ngữ cảnh mới nhất đã xác nhận và đọc các phần cần thiết. Nếu khác nhau, so sánh và báo khác biệt hoặc hợp nhất theo phạm vi được duyệt; không ghi đè tự động, không giả định đồng bộ ngược. Không tăng giới hạn nạp chỉ dẫn hoặc thay cấu hình model chỉ để nhồi hai bản vào cùng file.
+- Với dự án khác, chỉ áp dụng các kỹ năng chung/routing phù hợp nếu người dùng muốn; không áp luật gameplay, cấu hình Rojo hoặc đường dẫn Roblox vào dự án khác. Tôn trọng quyền và thứ tự ưu tiên hướng dẫn của nền tảng.
+
 ## Khi thực hiện
 - Tôn trọng quyết định đã xác nhận của người dùng. Nếu gặp mâu thuẫn, nêu rõ và xin quyết định.
 - Không tự thu thập hoặc đưa toàn bộ cuộc trò chuyện, dữ liệu cá nhân hay tài liệu từ dự án khác vào kho. Chỉ lưu những gì liên quan và được phép chia sẻ.
