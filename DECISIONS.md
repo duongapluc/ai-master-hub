@@ -39,3 +39,7 @@
 ## 2026-12-26 — Đồng bộ phiên khôi phục M4.2
 - User yêu cầu đọc Hub, tiếp tục dự án hiện hành và đồng bộ tiến độ, quyết định, kết quả kiểm thử, công việc tiếp theo theo AGENTS.md. Phạm vi ghi là tài liệu Hub liên quan; không phải quyền sửa/commit/push repo game hoặc Save/Publish Studio.
 - Giữ nguyên toàn bộ quyết định gameplay và gate trước đó; không có quyết định gameplay mới. Kết quả quan sát skill phiên ChatGPT này được ghi riêng trong [handoff](projects/roblox/handoffs/2026-12-26-m4-2-chatgpt-resume.md), không thay thế báo cáo cài đặt ở phiên/tài khoản khác.
+
+## 2026-12-26 — M4.2 trên Codex Windows
+- User đã duyệt đổi thuộc tính Baseplate trong `default.project.json` từ `Position` sang `CFrame`, giữ cao độ Y=-10. Phiên này user yêu cầu bảo toàn thay đổi.
+- Giữ đúng 2 client thật, test 4 client DEFERRED. Dừng được phiên ở mức 94,1% RAM, gate Co-op vẫn mở. Các đề xuất sửa spawn và HUD chờ chốt phạm vi. Xem [bàn giao Codex Windows](projects/roblox/handoffs/2026-12-26-m4-2-codex-windows.md).

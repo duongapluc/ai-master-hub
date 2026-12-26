@@ -38,3 +38,9 @@ Báo cáo M1–M3.5C cộng 148/148 trong phạm vi các nhóm test đó (tr. 25
 - tr. 299–309: AGENTS mới, M4.2, gate bị chặn, quyết định chỉ 2 client.
 - Bàn giao gameplay gốc: [handoffs/2026-12-26-m4-2.md](handoffs/2026-12-26-m4-2.md).
 - Bàn giao hiện tại: [khôi phục M4.2 ngày 2026-12-26](handoffs/2026-12-26-m4-2-chatgpt-resume.md). Phiên ChatGPT chỉ kiểm chứng việc đọc Hub và khả dụng công cụ; không tiếp cận source/Studio Windows hay chạy thêm test. M4.2 giữ PARTIALLY VERIFIED; real 2-client BLOCKED lịch sử, real 4-client DEFERRED, M4.3 chưa bắt đầu. Không thêm số ca PASS.
+
+## Cập nhật M4.2 trên Codex Windows · 2026-12-26
+
+- M4.2 **PARTIALLY VERIFIED** trên `main d179499` và working tree chưa commit. Rojo 7.8.1, ba module gameplay đã đối chiếu trong Studio. Luau deterministic 9/9 từ lượt Codex trước, Solo vào Active trên bản test.
+- Hai client thật đã kết nối. Gameplay **BLOCKED** ở 94,1% RAM, test thật 4-client **DEFERRED**. M4.3 chưa bắt đầu.
+- [Bàn giao Codex Windows](handoffs/2026-12-26-m4-2-codex-windows.md) ghi riêng bằng chứng spawn, HUD, review và cleanup. Các kết quả lịch sử ở trên giữ nguyên phạm vi đã ghi.
