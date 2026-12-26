@@ -3,7 +3,7 @@ Cập nhật: 2026-12-26. Đây là hướng thiết kế hiện hành duy nhấ
 ## Tài liệu cần đọc
 1. [AGENTS.md](AGENTS.md) — quy tắc kỹ thuật, công cụ, phạm vi và kiểm thử.
 2. [PHASE_SHIFT_GAMEPLAY_V1.md](PHASE_SHIFT_GAMEPLAY_V1.md) — baseline gameplay (6 map, 3 giao thoa, 27 thử thách dự kiến).
-3. [PHASE_SHIFT_CHARACTER_DESIGN.md](PHASE_SHIFT_CHARACTER_DESIGN.md) — Hybrid C+A+B đã duyệt, các đề xuất palette, tùy biến, phản ứng môi trường.
+3. [PHASE_SHIFT_CHARACTER_DESIGN.md](PHASE_SHIFT_CHARACTER_DESIGN.md) — thiết kế Phase và Anchor V1.0 đã duyệt, ảnh [góc trước](assets/characters/phase-anchor-v1-front.png) và [góc sau](assets/characters/phase-anchor-v1-back.png), tùy biến và phản ứng môi trường.
 4. [PHASE_SHIFT_COMPANIONS.md](PHASE_SHIFT_COMPANIONS.md) — thú cưng, mở trứng, bộ sưu tập và tương tác đề xuất.
 5. [MILESTONES.md](MILESTONES.md) — lộ trình mới và gate; không phải tiến độ đã đạt.
 6. [ENGINEERING.md](ENGINEERING.md) — môi trường và nguyên tắc kỹ thuật còn liên quan.

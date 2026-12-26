@@ -4,11 +4,37 @@ Ngày: 2026-12-26 (Việt Nam). Thiết kế, không phải tính năng đã tri
 ## 1. Quyết định đã duyệt
 - Hybrid C+A+B: trang phục kiểu nhà phiêu lưu sinh tồn, khuôn mặt, kiểu tóc, biểu cảm và sự năng động của Rift Runner (C); thiết bị công nghệ, hiệu ứng năng lượng của Rift Expedition (A); tinh thể Shardbound (B) cho trang phục/phụ kiện đặc biệt. Thiết kế nguyên bản, không sao chép asset/model/game có sẵn; concept không phải mesh hoặc rig đã kiểm thử.
 - Hai vai Phase/Anchor không bị giới hạn giới tính. Vai được nhận diện bằng silhouette/thiết bị/biểu tượng, không chỉ màu: Phase lõi tam giác, kính ba mảnh, năng lượng teal; Anchor vòng cổ tay, thiết bị ổn định, lõi tròn/lục giác, ánh hổ phách. Màu trang phục có thể độc lập với role.
-- Chủ dự án yêu cầu ba bộ trang phục có màu sắc khác hẳn nhau; bảng màu cụ thể dưới đây là đề xuất, cần xem concept rồi duyệt.
+- Chủ dự án yêu cầu ba bộ trang phục có màu sắc khác hẳn nhau; đã duyệt hình mẫu Astral Scout và Ember Nomad tại mục 1.1. Wild Wanderer vẫn là đề xuất.
 - Chủ dự án muốn lần đầu tham gia trải nghiệm được tùy chỉnh nhân vật miễn phí một lần, trước khi vào trận; sau khi chốt, lần chỉnh sửa ngoại hình cơ bản tiếp theo có thể yêu cầu Robux. Giá/chính sách chính xác chưa quyết định; mới là định hướng, chưa triển khai thanh toán hoặc chi tiêu.
 - Lavaheart: nhân vật biểu hiện nóng, thở gấp nhẹ định kỳ; khi gặp tia dung nham nhỏ/đốm năng lượng môi trường, có phản ứng "Ouch!" hoặc giật mình, phủi trang phục trong 0,5–0,7 giây (user đã chốt); không gây mất lợi thế gameplay. Chủ dự án yêu cầu suy nghĩ cơ chế phản ứng đặc trưng cho tất cả map.
 
-## 2. Palette đề xuất (chưa duyệt)
+## 1.1 Phase và Anchor · Thiết kế ngoại hình V1.0 đã duyệt
+
+Ngày 2026-12-26, chủ dự án duyệt cặp hình tham chiếu tại Rift Station. Phase bên trái, Anchor bên phải ở cả hai góc. Đây là hình minh họa định hướng tạo hình 3D. Chưa có model, rig hay kiểm thử trong Roblox Studio.
+
+### Góc trước
+
+![Phase với kính ba mảnh và Anchor đeo vòng ổn định đôi ở Rift Station](assets/characters/phase-anchor-v1-front.png)
+
+### Góc sau khi chơi ở ngôi thứ ba
+
+![Mặt lưng thiết bị Phase hình tam giác và Anchor hình lục giác với lõi tròn](assets/characters/phase-anchor-v1-back.png)
+
+| Chi tiết | Phase · Astral Scout | Anchor · Ember Nomad |
+| --- | --- | --- |
+| Gương mặt và tóc mẫu | Tóc chàm búi cao, mái lệch, cười nhẹ | Tóc nâu dựng, nụ cười rộng |
+| Trang phục | Áo thám hiểm xanh navy cổ bạc, viền cyan, túi hông và giày buộc dây xanh | Áo đỏ rượu, khăn cam đồng, quần túi hộp than, giày đi địa hình |
+| Thiết bị nhận diện phía trước | Kính ba mảnh, lõi tam giác xanh ngọc ở ngực, vòng tay nhỏ | Lõi hổ phách tròn trong viền lục giác, hai vòng ổn định trên cẳng tay trái |
+| Nhìn từ sau | Khung tam giác bạc ôm tinh thể xanh ngọc | Khung lục giác sẫm có vòng tròn đồng tâm và lõi sáng màu hổ phách |
+
+Giữ hình khối gọn để thấy lối đi trước mặt. Khi đổi vai, thay thiết bị và dấu hiệu của vai, giữ diện mạo và bộ đồ đã chọn. Các nhân vật trong ảnh chỉ là hai ví dụ phối trang phục. Người chơi có thể dùng mỗi bộ với cả hai vai, tùy chỉnh tóc, da, khuôn mặt và giới tính độc lập với năng lực.
+
+Chuyển động đề xuất để thử sau gồm kính Phase hạ khi quan sát, tinh thể xoay nhẹ, hai vòng Anchor quay ngược chiều khi cố định, hai lõi sáng đồng bộ lúc phối hợp. Cần kiểm tra độ rõ từ xa, khi hai người mặc đồ cùng màu và trên màn hình nhỏ.
+
+## 2. Bảng màu tham khảo
+
+Đã duyệt hướng hình ảnh của hai bộ đầu. Các mã màu dưới đây dùng để dựng thử và so với hai ảnh gốc. Bộ thứ ba chưa duyệt.
+
 | Bộ | Màu chủ đạo | Màu phụ | Điểm nhấn |
 | --- | --- | --- | --- |
 | Astral Scout | Navy #202F46 | Bạc #E0E7ED | Cyan #2ACAD0 |

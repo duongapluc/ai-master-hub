@@ -1,7 +1,8 @@
 # Việc cần làm tiếp — PHASE SHIFT
 - [x] Ghi nhớ baseline gameplay mới.
 - [x] User duyệt Hybrid C+A+B cho character art direction.
-- [ ] Chốt palette, avatar editor và phản ứng môi trường từ [thiết kế nhân vật](projects/roblox/PHASE_SHIFT_CHARACTER_DESIGN.md); đề xuất 3 bộ đồ phân biệt rõ, user đã duyệt đổi miễn phí đồ đã sở hữu/mở khóa và ECR 0,5–0,7 giây, không mất điều khiển.
+- [x] Lưu hai ảnh gốc của Phase và Anchor V1.0 tại Rift Station. Duyệt hướng tạo hình Astral Scout và Ember Nomad.
+- [ ] Xem mẫu tùy chỉnh lần đầu, thử ngoại hình và trang phục, xoay avatar, xem thiết bị của hai vai, xác nhận miễn phí và có thể sửa trước khi lưu. Chốt Wild Wanderer, avatar editor và phản ứng môi trường từ [thiết kế nhân vật](projects/roblox/PHASE_SHIFT_CHARACTER_DESIGN.md); đề xuất 3 bộ đồ phân biệt rõ, user đã duyệt đổi miễn phí đồ đã sở hữu/mở khóa và ECR 0,5–0,7 giây, không mất điều khiển.
 - [ ] Thiết kế art direction cho lobby/map, đường giải, asset nguyên bản; chốt GDD/TDD và tiêu chí trải nghiệm trước code.
 - [ ] Audit chỉ đọc source có thể dùng lại; xin phạm vi triển khai rõ. Prototype 2-player một thử thách Lavaheart + 2 ECR nhỏ (nóng/phủi), test vui/phối hợp/điều khiển.
 - [ ] Vertical slice Lavaheart 3 thử thách, buff/debuff tối thiểu; sau review prototype giao thoa, test 2 client thật và deterministic 3/4. Mở rộng sau kiểm chứng.

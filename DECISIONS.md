@@ -44,3 +44,7 @@ Chủ dự án duyệt toàn bộ [thiết kế V1.0](projects/roblox/PHASE_SHIF
 Chủ dự án đồng ý với sáu ý tưởng Rift Engine trong [gameplay §2.4](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md), [biến thể thử thách sáu map và hệ thống năm kết thúc](projects/roblox/PHASE_SHIFT_STORY_V1.md). Năm thế giới đầu dùng quyết định chung Giữ hoặc Chuyển làm thay đổi chặng sau. Tại Rift Engine, mỗi người đặt lõi riêng. Hai quyết định cùng hướng kết hợp với đa số trong năm map đầu cho bốn kết. Hai quyết định khác nhau mở đường phối hợp trên cầu cho kết thứ năm.
 
 Đã duyệt kịch bản mẫu của Sáu mái nhà và Hai người đưa thư. Ba kết còn lại đã có tên và điều kiện mở, chưa có kịch bản chi tiết được duyệt. Cách chọn map ngoài Cốt truyện còn mở. Ghi nhận yêu cầu pet cực hiếm 0,1% ở [Rift Companions](projects/roblox/PHASE_SHIFT_COMPANIONS.md). Chưa duyệt bán lượt ngẫu nhiên hoặc chi tiêu.
+
+## PHASE SHIFT · Nhân vật V1.0 · 2026-12-26
+
+Chủ dự án duyệt [hình mẫu Phase và Anchor ở hai góc nhìn](projects/roblox/PHASE_SHIFT_CHARACTER_DESIGN.md) và yêu cầu lưu vào Master Hub. Phase mặc Astral Scout, Anchor mặc Ember Nomad trong ảnh. Giữ thiết bị theo vai và trang phục theo lựa chọn riêng. Mẫu giao diện tùy chỉnh lần đầu và Wild Wanderer còn chờ xem xét. Chưa chốt giá hoặc giao dịch.
