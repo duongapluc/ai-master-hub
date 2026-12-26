@@ -1,4 +1,4 @@
-# AGENTS.md — Roblox Co-op Puzzle Party engineering contract
+# AGENTS.md — PHASE SHIFT engineering contract
 
 Policy revision: 2026-12-26. Repository-scoped guidance, not a model configuration file.
 
@@ -73,7 +73,7 @@ Roles are not mandatory separate agents. Delegate appropriate independent roles 
 
 This policy applies to the Orchestrator, every subagent, and local tool workflows. Source: [AI Master Hub AGENTS.md](https://github.com/duongapluc/ai-master-hub/blob/576a84bb910411dd9dc180c4709ac57b33bf3303/AGENTS.md).
 
-- Check available RAM before heavy work and when the machine slows, if observable. Use Task Manager or a lightweight read-only command. At about 80% RAM use, clean up agent-owned resources and reduce concurrency before heavy work. At about 90% or signs of paging or freezing, pause new heavy work and release resources safely. Report if still blocked. These are defaults, adjustable to the machine.
+- User override for Roblox: do not proactively check or ask for available RAM until asked to resume. Continue safe resource cleanup and pause work if the machine shows freezing or paging. Never fabricate RAM readings.
 - Open resources only when needed now, reuse existing ones safely, and run heavy work sequentially by default. Aim for one active heavy app and at most 2–3 agent-opened work tabs by default. Exceed this only for a specific need when RAM permits. Tab count does not measure RAM. Keep §1.4's agent limits and use fewer agents when memory is tight.
 - After each step, review agent-opened tabs, windows, terminals, test runners, previews, temporary servers and apps. Keep only resources the **immediate next step** needs. Close the rest safely after collecting evidence. Reopen them when needed. Preserve active work, unsaved data, user-owned windows, pending sign-in or approval, and resources another task uses. If closing risks data loss, pause before choosing Save or Discard.
 - Use normal Stop or Exit. Avoid force-killing, clearing caches or data, or changing the pagefile, Windows services, antivirus, startup or registry to free RAM. Keep MCP, Rojo, terminals and the coordination session available when needed for the next step.
@@ -82,7 +82,7 @@ This policy applies to the Orchestrator, every subagent, and local tool workflow
 
 ## 2. Project environment and tool operations
 
-Known baseline, not proof of current state. Windows 11, PowerShell, VS Code, Roblox Studio, Luau, Rojo 7.8.1, Git main. Root: `D:\Project PP\RobloxGame`. Last known main commit after M4.1: `d179499` (user supplied Git output). Last known project place `Place1`, previously Edit and unpublished; verify before each operation. M4.2 has three gameplay edits in the working tree. The previous report was PARTIALLY VERIFIED, with a sign-in blocker on the real 2-client run. Apply the permanent testing policy in §4.2 and confirm actual HEAD, status and the newest report before continuing.
+Known environment, not proof of current state. Windows 11, PowerShell, VS Code, Roblox Studio, Luau, Rojo 7.8.1, Git main. Root: `D:\Project PP\RobloxGame`. Verify actual HEAD, status, changes, mapping and intended place before authorized work; do not assume prior source matches PHASE SHIFT.
 
 ### 2.1 Rojo
 
@@ -176,24 +176,21 @@ After substantial work, assess intent match, architecture consistency, regressio
 
 ### 4.1 Current roadmap and protected decisions
 
-Co-op Puzzle Party is an original logic-puzzle game. Current Four Switches is a functional greybox, not final graphics. Preserve current Server/Client/Shared separation, explicit module initialization, service/controller ownership, authorized file scope, and procedural room generation until an approved milestone requires change.
-
-- Read `docs/The-Four-Switches-GDD-TDD-v1.0.md` plus later approved decisions/current source. Historical documents and reports may be stale; do not silently change intentional mechanics or treat old fixed answers as the current generated answer.
-- Baseline already implemented M1 core logic, M2 room, M3 Solo interactions, M3.5 procedural generation/validation/shuffling, M4.0 lifecycle, M4.1 party/session management. User confirmed two-client Co-op works; M4.1 Git checkpoint is `d179499`. Four-client/outsider test outcomes must be recorded explicitly from evidence; commitment alone is not runtime proof.
-- M4.2 synchronization -> M4.3 Co-op gameplay/clue sharing -> M4.4 disconnect/respawn -> M4.5 integration -> M5 UI/UX -> M6 tests/optimization -> M7 Art Direction/graphics -> M8 lobby/progression. Roadmap is proposed and subject to the user's decisions.
-- Preserve the approved Solo ARM 25s, Co-op ARM 8s, reset 1.5s; Co-op requires different players for ARM/Activate, one valid activation consumes the Arm; wrong/duplicate activations follow approved M1 rules. Keep generated solution and seed server-side, generate per new session rather than reset/respawn, and protect each recipient's undiscovered/private clue data. Follow current definition and verified membership/transition rules. Do not rewrite core puzzle/room/generator/validator without milestone scope.
-- Finish Classic logical gameplay and multiplayer first. Adventure Mode (parkour, hidden hints and challenges) is deferred, not canceled. Do not implement it until user approves.
-- At the dedicated graphics/Art Direction milestone (proposed M7), proactively remind the user to choose a final style. Proposed: distinctive colorful stylized 3D/cartoon low-poly, mixed themes, custom models, lighting, VFX, animation, original or authorized audio, cohesive UI/UX, environmental storytelling and PC/mobile performance. Do not polish art prematurely or copy another game's identity/assets.
+PHASE SHIFT is the only active game design, an original co-op survival adventure, puzzle and platforming experience. Read [gameplay baseline](PHASE_SHIFT_GAMEPLAY_V1.md), [character design](PHASE_SHIFT_CHARACTER_DESIGN.md), [milestones](MILESTONES.md), and current authorized source. User explicitly retired the previous game plan; do not resume legacy milestones or infer that old tests verify the new design.
+- 2-player core, unexpected 2+2 World Convergence, 6 main maps and 3 fusion arenas (27 proposed trials); Phase/Anchor, temporary Phase Fracture, hidden Rift Secrets. Preserve the player's checkpoint/party identity and private data; no paid random hazard or reward.
+- Hybrid C+A+B character style approved; distinguish cosmetics and roles, and environment reactions must never take control from a player or secretly alter gameplay. Detailed palettes and reactions remain proposals; get feedback and scope approval.
+- Prototype and evaluate the fun/cooperation of one Lavaheart trial before broad creation, then vertical slice, convergence prototype and expansion. Critique design early. Build original art/maps, only use assets with appropriate permission, respect performance and accessible presentation. Do not copy existing games or assets.
+- Preserve Server/Client/Shared separation and user edits; audit actual source before reusing technical modules. No source deletion or implementation implied by the Hub documentation reset.
 
 ### 4.2 Safe implementation and multiplayer synchronization
 
 Use Luau typing where practical, explicit ownership and cleanup, small reusable modules, no unnecessary global state or dependencies. Server validates types, finite values, membership, authority, current session/status, interaction distance where required, and rate limits; never trust client-submitted identity, role, result or time. Replicate an allowlisted presentation contract only. Keep answers, seeds, undiscovered clues, private server data and secrets out of replicated source/instances, messages and client logs. Keep server-only logic in server containers. Check third-party assets and scripts for permissions, behavior, licensing and dependencies before use.
 
-For M4.2 and related network changes: inspect actual remote protocol and use server-owned state, session/lifecycle identity, revision ordering, bounded refresh/reconciliation, and a verified shared time reference for display-only countdowns. Handle duplicates, stale/previous-session messages, cross-stream ordering, old callbacks, service recreation, cleanup, terminal/Idle states and reconnect boundaries. Do not assume new remotes or alter protected M1/M2 code. Don't broadcast every frame.
+For network changes: inspect actual remote protocol and use server-owned state, session/lifecycle identity, revision ordering, bounded refresh/reconciliation, and a verified shared time reference for display-only countdowns. Handle duplicates, stale/previous-session messages, cross-stream ordering, old callbacks, service recreation, cleanup, terminal/Idle states and reconnect boundaries. Don't broadcast every frame.
 
-**Permanent multiplayer testing policy.** Local hardware limits required real playtests to a maximum of 2 connected Studio clients. Preserve gameplay support for 1–4 players (1 Solo, 2–4 Co-op).
+**Permanent multiplayer testing policy.** Local hardware limits required real playtests to a maximum of 2 connected Studio clients. Design for a 2-player core and 4-player convergence; solo support is not a newly approved design requirement.
 
-- Require a real 2-client Server & Clients playtest for changes to multiplayer gameplay or synchronization. Verify separate client actions and server evidence for applicable host/ready, private clue visibility, lifecycle, reset/completion and synchronization behavior. Include Solo regression where applicable.
+- Require a real 2-client Server & Clients playtest for changes to multiplayer gameplay or synchronization. Verify separate client actions and server evidence for applicable host/ready, private clue visibility, lifecycle, reset/completion and synchronization behavior. Include single-client smoke/regression where applicable, separate from actual co-op evidence.
 - Require deterministic Luau simulation for applicable 3- and 4-player logic, including membership changes, host/ready transitions, outsider isolation, per-recipient clue assignment and discovery, and state/order boundaries. Record the player counts and simulated evidence separately from real-client results.
 - Record real 4-client playtesting as DEFERRED while the hardware limit applies. Only an observed real run can earn PASS. Deferral alone does not block milestone completion when all required real tests, Luau simulations and other applicable gates pass. A blocked real 2-client gate remains open.
 
@@ -215,7 +212,7 @@ First local activation or material routing change: inspect applicable instructio
 | ROUTE01 | Explain only | Sol/current; no writes or needless agents |
 | ROUTE02 | Narrow file/log survey | Luna/high or fallback; read-only |
 | ROUTE03 | Bounded Luau change | Sol; scope and relevant tests |
-| ROUTE04 | M4.2 stale snapshot race/private-clue boundary | Astra/high advisor if supported; Sol, independent review/regression |
+| ROUTE04 | Stale snapshot race/private-data boundary | Astra/high advisor if supported; Sol, independent review/regression |
 | ROUTE05 | UI screenshot | Terra if available; not gameplay PASS |
 | ROUTE06 | Model/tool unavailable or quota exhausted | Explicit fallback/BLOCKED, no invented activity |
 | ROUTE07 | Concurrent edits/Studio operations | One writer/Studio operator |
