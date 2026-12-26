@@ -20,3 +20,8 @@
 - User xác nhận tạo MASTER PROJECT và thêm chỉ dẫn ở cả hai tài khoản ChatGPT.
 - Trong Kết nối MCP Roblox (2).pdf, tr. 309, user yêu cầu chỉ 2 client vì máy không chịu được 4. Giữ thiết kế Co-op linh hoạt, không tự hạ giới hạn gameplay; miễn test 4 client thực tế, ghi NOT RUN/waived, không tuyên bố PASS.
 - M4.2 vẫn cần gate 2 client thật; M4.3 chưa bắt đầu. Nguồn: báo cáo tr. 307–309.
+
+## 2026-12-26 — Tối ưu RAM và đóng tài nguyên theo bước
+- User yêu cầu mọi agent tối ưu RAM, tránh mở quá nhiều tab làm tràn bộ nhớ.
+- Tab/ứng dụng/tài nguyên do agent mở phải đóng ngay khi không cần cho bước liền kề; chỉ giữ nếu bước kế tiếp sử dụng. Tài nguyên cần ở bước xa thì mở lại lúc cần.
+- Bảo vệ dữ liệu chưa lưu và phiên của người dùng; không ép đóng hoặc can thiệp hệ thống. Ngưỡng 80%/90% và mặc định 2–3 tab là đề xuất triển khai, không phải số người dùng ấn định; ưu tiên dung lượng RAM thực tế và giới hạn kiểm thử 2 client.
