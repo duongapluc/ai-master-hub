@@ -30,3 +30,7 @@
 - Phân biệt sự kiện trang trí, tác động gameplay nhẹ, ECR không mất điều khiển và Phase Fracture. Tần suất/cooldown, tín hiệu báo trước cục bộ, giới hạn hiệu ứng, đường hồi phục và cân bằng là việc thiết kế tiếp; chưa triển khai source hoặc kiểm thử.
 
 - Chủ dự án tạm duyệt phương án B — Semi-open (map bán mở) làm định hướng chung cho 6 map chính: tuyến nhiệm vụ chính, nhánh phụ, khu khám phá, bí mật và sự kiện môi trường; mỗi map có bố cục/cơ chế riêng, không phải Obby tuyến tính hay open world quy mô lớn. Giữ nguyên 3 thử thách chính mỗi map; xem [gameplay §2.0](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md). Chi tiết layout và cân bằng chưa chốt, chưa triển khai.
+
+## Skyforge — 2026-12-26
+
+Chủ dự án duyệt cả ba bổ sung trong [gameplay §2.2](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md). Hai người dùng vị trí đứng để giữ thăng bằng cho bè bay. Người chơi có thể đón gió rồng để lượn xa hơn. Khám phá Tổ Rồng (Dragon's Nest) là cách mở khóa miễn phí một trứng rồng đồng hành đặc biệt. Các thông số cân bằng và điều kiện nhận trứng cụ thể còn mở.

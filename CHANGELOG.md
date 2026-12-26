@@ -15,3 +15,5 @@
 - Chủ dự án xác nhận lại yêu cầu 35% và sinh vật của sáu map (đã có trong baseline), tạm duyệt phương án B — Semi-open cho sáu map; cập nhật gameplay §2.0, decisions, context/status và next tasks. Không ghi lặp yêu cầu cũ, không thay đổi số thử thách hoặc triển khai mã nguồn.
 
 - Lưu bản thiết kế chi tiết Lavaheart Cavern V1.0 ở trạng thái draft sau khi chủ dự án xác nhận đã hiểu và muốn chuyển Tide Vault; thêm link chỉ mục và cập nhật trạng thái/bước tiếp. Không tự coi thiết kế đã chốt hoặc thay đổi source.
+
+- 2026-12-26 — Ghi nhận ba bổ sung đã duyệt cho Skyforge trong gameplay §2.2 và Rift Companions. Hai người cân bằng bè bay, lượn xa nhờ gió rồng và có thể khám phá Tổ Rồng để mở khóa trứng miễn phí. Cập nhật quyết định, tiến độ và bước thảo luận tiếp theo là Verdant Paradox. Chỉ cập nhật tài liệu.

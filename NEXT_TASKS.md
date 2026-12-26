@@ -19,4 +19,6 @@
 - [ ] Thiết kế quy tắc điều phối World Convergence cho mục tiêu 35%: phạm vi đếm và mẫu số lượt map, cách tính hai nhóm, ranh giới ngày, điều kiện đủ nhóm, tính bất ngờ và xử lý thiếu nhóm. Không tự mặc định xác suất độc lập 35% mỗi trận. Chưa thay đổi ưu tiên prototype Lavaheart.
 
 - [x] Lưu bản đề xuất thiết kế chi tiết Lavaheart Cavern và phản hồi chủ dự án đã hiểu, muốn chuyển map tiếp theo; [draft V1.0](projects/roblox/PHASE_SHIFT_LAVAHEART_DESIGN_V1.md). Không phải xác nhận tất cả thông số đã chốt.
-- [ ] Tiếp tục thiết kế chi tiết Tide Vault (bán mở; 3 khu vực, trong đó Voice Current ở khu 2), sau đó các map còn lại. Trở lại thẩm định Lavaheart và chốt spec/criteria P1 trước triển khai.
+- [x] Đã thảo luận bố cục Tide Vault, Echo Ruins và Skyforge. Đã ghi ba bổ sung Skyforge được duyệt ở gameplay §2.2 và Rift Companions.
+- [ ] Thiết kế Verdant Paradox với rừng hai thời đại, cầu rễ, sinh vật ánh sáng và các lối chuyển pha. Tiếp theo là Rift Engine. Trở lại thẩm định Lavaheart và chốt tiêu chí P1 trước triển khai.
+- [ ] Khi tinh chỉnh Skyforge, thử độ nghiêng của bè và tác động của gió lên tầm lượn. Chốt cách khám phá Tổ Rồng và trao trứng miễn phí, bảo đảm pet không tạo lợi thế.

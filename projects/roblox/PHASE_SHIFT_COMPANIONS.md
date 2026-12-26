@@ -7,6 +7,10 @@ Ngày 2026-12-26. Thiết kế bổ sung, chưa triển khai. Chủ dự án yê
 - Trứng khám phá là phần thưởng gameplay miễn phí theo bí mật/thành tích, hoặc chọn loài trong nhóm đã mở khóa; ưu tiên xác định trước/được xem trước. Cảnh nở là hiệu ứng hình ảnh, không đặt cược, không chi tiêu đổi lấy ngẫu nhiên. Đề xuất nếu có pet cao cấp bằng Robux, người chơi chọn chính xác sản phẩm được xem trước; không bán cơ hội ngẫu nhiên, không mua lượt quay, không đổi lấy lợi thế. Giá/chính sách và triển khai chưa duyệt. Chỉ cosmetic: skin, phụ kiện, animation, không trả tiền để thắng.
 - Không bắt mua pet để giải thử thách. Không pet có lợi thế về tìm hint, di chuyển, tài nguyên hoặc né hình phạt. Đồ đã sở hữu/mở khóa được đổi miễn phí. Không yêu cầu sử dụng Robux, không triển khai giao dịch, DataStore sản xuất hay chi tiền trong giai đoạn thiết kế.
 
+## Skyforge — Tổ Rồng (Dragon's Nest)
+
+Chủ dự án duyệt ngày 2026-12-26 việc mở khóa miễn phí một trứng rồng đồng hành đặc biệt qua thành tích khám phá Tổ Rồng trên nhánh phụ của Skyforge. Rồng đồng hành chỉ có tác dụng trang trí. Mọi người chơi có cánh lượn đều có thể tận dụng gió từ rồng bay qua map, kể cả khi chưa có trứng. Điều kiện khám phá chi tiết và ngoại hình rồng con còn mở. Xem [gameplay §2.2](PHASE_SHIFT_GAMEPLAY_V1.md).
+
 ## Bộ sưu tập đề xuất
 | Nhóm | Ví dụ pet |
 | --- | --- |

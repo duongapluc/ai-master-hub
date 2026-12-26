@@ -18,3 +18,7 @@ Cập nhật: 2026-12-26.
 - Chủ dự án tạm duyệt phương án B — Semi-open cho định hướng chung sáu map. Đã ghi vào baseline; tiếp theo thiết kế layout và tương tác Phase/Anchor, tuyến nhiệm vụ chính, tuyến phụ, bí mật, sinh vật và nhịp chơi riêng từng map; ưu tiên Lavaheart Cavern. Yêu cầu sinh vật, 35% giao thoa và 27 thử thách giữ nguyên.
 
 - Lavaheart Cavern: đã thảo luận [thiết kế chi tiết V1.0 (draft)](projects/roblox/PHASE_SHIFT_LAVAHEART_DESIGN_V1.md) — 3 thử thách Molten Crossing/Cooling Sanctum/The Awakening, đường phụ, sinh vật, nhịp 8–11 phút đề xuất. Chủ dự án xác nhận hiểu bố cục/cách chơi và yêu cầu chuyển Tide Vault; chi tiết chưa chốt cuối, chưa triển khai/playtest. Giữ Lavaheart làm prototype P1 sau duyệt.
+
+## Tiến độ thảo luận map — 2026-12-26
+
+Đã thảo luận Tide Vault, Echo Ruins và Skyforge. Chủ dự án duyệt ba cơ chế Skyforge gồm cân bằng bè bay, tận dụng gió rồng khi lượn và khám phá Tổ Rồng để mở khóa trứng miễn phí. Xem [gameplay §2.2](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md). Chuyển sang thiết kế Verdant Paradox. Dự án vẫn ở giai đoạn thiết kế, chưa có kết quả playtest cho các cơ chế này. Lavaheart vẫn là ưu tiên prototype đầu tiên.
