@@ -16,3 +16,5 @@ Cập nhật: 2026-12-26.
 - Tiếp theo: hoàn thiện thiết kế chi tiết từng map, làm rõ cách đếm/điều phối tỷ lệ 35%, thời lượng gió Skyforge và choáng Rift Engine, tần suất và cân bằng sự kiện sinh vật. Echo Ruins ghi khoảng 5 giây theo yêu cầu. Không tăng số thử thách dự kiến; không thay đổi trạng thái DESIGN / PRE-PROTOTYPE, chưa triển khai hay kiểm thử.
 
 - Chủ dự án tạm duyệt phương án B — Semi-open cho định hướng chung sáu map. Đã ghi vào baseline; tiếp theo thiết kế layout và tương tác Phase/Anchor, tuyến nhiệm vụ chính, tuyến phụ, bí mật, sinh vật và nhịp chơi riêng từng map; ưu tiên Lavaheart Cavern. Yêu cầu sinh vật, 35% giao thoa và 27 thử thách giữ nguyên.
+
+- Lavaheart Cavern: đã thảo luận [thiết kế chi tiết V1.0 (draft)](projects/roblox/PHASE_SHIFT_LAVAHEART_DESIGN_V1.md) — 3 thử thách Molten Crossing/Cooling Sanctum/The Awakening, đường phụ, sinh vật, nhịp 8–11 phút đề xuất. Chủ dự án xác nhận hiểu bố cục/cách chơi và yêu cầu chuyển Tide Vault; chi tiết chưa chốt cuối, chưa triển khai/playtest. Giữ Lavaheart làm prototype P1 sau duyệt.

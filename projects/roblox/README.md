@@ -7,6 +7,8 @@ Cập nhật: 2026-12-26. Đây là hướng thiết kế hiện hành duy nhấ
 4. [PHASE_SHIFT_COMPANIONS.md](PHASE_SHIFT_COMPANIONS.md) — thú cưng, mở trứng, bộ sưu tập và tương tác đề xuất.
 5. [MILESTONES.md](MILESTONES.md) — lộ trình mới và gate; không phải tiến độ đã đạt.
 6. [ENGINEERING.md](ENGINEERING.md) — môi trường và nguyên tắc kỹ thuật còn liên quan.
+## Bản thiết kế chi tiết đang thảo luận
+- [Lavaheart Cavern V1.0](PHASE_SHIFT_LAVAHEART_DESIGN_V1.md) — bản đề xuất đã trình bày, chủ dự án muốn chuyển map tiếp; chưa chốt hoặc triển khai.
 ## Tiếp theo
 Hoàn thiện thiết kế avatar và phản ứng nhân vật, art direction map/lobby, GDD/TDD; sau khi chủ dự án duyệt, prototype nhỏ Lavaheart và kiểm tra trải nghiệm trước khi mở rộng.
 ## Phạm vi

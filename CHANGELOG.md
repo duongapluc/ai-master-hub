@@ -13,3 +13,5 @@
 - Theo yêu cầu chủ dự án, cập nhật gameplay §2.1 và §3, quyết định, bối cảnh, trạng thái và việc tiếp theo: sinh vật/sự kiện môi trường của cả 6 map (dơi/nhện, xúc tu bạch tuộc, gương ảo, rồng/gió, khủng long/khỉ, thực thể bóng tối/sao/hành tinh/tia chớp); mục tiêu World Convergence 35% tổng lượt map chơi trong ngày. Ghi rõ thông số Skyforge/Rift Engine và cách đo tỷ lệ còn mở. Chỉ thay đổi tài liệu Hub; không sửa source, AGENTS.md hoặc Studio; chưa triển khai/kiểm thử.
 
 - Chủ dự án xác nhận lại yêu cầu 35% và sinh vật của sáu map (đã có trong baseline), tạm duyệt phương án B — Semi-open cho sáu map; cập nhật gameplay §2.0, decisions, context/status và next tasks. Không ghi lặp yêu cầu cũ, không thay đổi số thử thách hoặc triển khai mã nguồn.
+
+- Lưu bản thiết kế chi tiết Lavaheart Cavern V1.0 ở trạng thái draft sau khi chủ dự án xác nhận đã hiểu và muốn chuyển Tide Vault; thêm link chỉ mục và cập nhật trạng thái/bước tiếp. Không tự coi thiết kế đã chốt hoặc thay đổi source.

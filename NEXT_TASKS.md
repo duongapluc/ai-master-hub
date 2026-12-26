@@ -17,3 +17,6 @@
 - [ ] Hoàn thiện sáu map theo cấu trúc bán mở, riêng bản sắc từng map; thiết kế bố cục 3 thử thách, đường chính/nhánh phụ, bí mật, cơ chế Phase/Anchor, sinh vật và sự kiện, biến thể môi trường, checkpoint, nhịp chơi; tránh lặp Obby đơn giản. Bắt đầu chi tiết Lavaheart nếu không có ưu tiên mới.
 - [ ] Chốt thông số/giới hạn các sự kiện sinh vật (đặc biệt gió Skyforge và choáng Rift Engine chưa xác định); Echo Ruins khoảng 5 giây, test công bằng và không chồng khóa. Phân biệt ECR 0,5–0,7 giây và Phase Fracture 30–60 giây; đề xuất tín hiệu cục bộ và hồi phục trước khi prototype.
 - [ ] Thiết kế quy tắc điều phối World Convergence cho mục tiêu 35%: phạm vi đếm và mẫu số lượt map, cách tính hai nhóm, ranh giới ngày, điều kiện đủ nhóm, tính bất ngờ và xử lý thiếu nhóm. Không tự mặc định xác suất độc lập 35% mỗi trận. Chưa thay đổi ưu tiên prototype Lavaheart.
+
+- [x] Lưu bản đề xuất thiết kế chi tiết Lavaheart Cavern và phản hồi chủ dự án đã hiểu, muốn chuyển map tiếp theo; [draft V1.0](projects/roblox/PHASE_SHIFT_LAVAHEART_DESIGN_V1.md). Không phải xác nhận tất cả thông số đã chốt.
+- [ ] Tiếp tục thiết kế chi tiết Tide Vault (bán mở; 3 khu vực, trong đó Voice Current ở khu 2), sau đó các map còn lại. Trở lại thẩm định Lavaheart và chốt spec/criteria P1 trước triển khai.
