@@ -36,4 +36,5 @@ Báo cáo M1–M3.5C cộng 148/148 trong phạm vi các nhóm test đó (tr. 25
 - tr. 178–202: M3.5A; 203–232 M3.5B; 233–261 M3.5C.
 - tr. 262–288: M4.0; 290–298 M4.1 và log Git xác nhận các commit.
 - tr. 299–309: AGENTS mới, M4.2, gate bị chặn, quyết định chỉ 2 client.
-- Xem `handoffs/2026-12-26-m4-2.md` để tiếp tục đúng bước.
+- Bàn giao gameplay gốc: [handoffs/2026-12-26-m4-2.md](handoffs/2026-12-26-m4-2.md).
+- Bàn giao hiện tại: [khôi phục M4.2 ngày 2026-12-26](handoffs/2026-12-26-m4-2-chatgpt-resume.md). Phiên ChatGPT chỉ kiểm chứng việc đọc Hub và khả dụng công cụ; không tiếp cận source/Studio Windows hay chạy thêm test. M4.2 giữ PARTIALLY VERIFIED; real 2-client BLOCKED lịch sử, real 4-client DEFERRED, M4.3 chưa bắt đầu. Không thêm số ca PASS.
