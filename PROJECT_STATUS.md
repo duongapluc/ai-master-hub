@@ -14,10 +14,14 @@ Cập nhật: 2026-12-26
 | Nhập dữ liệu cũ | Đã nhập bản tổng hợp Roblox | Hai PDF 375 trang phần văn bản, thiết kế/kỹ thuật/milestones/handoff trong projects/roblox; còn thiếu bản gốc/source |
 | Kiểm tra bàn giao hai chiều | Đã kiểm chứng luồng A ghi → B đọc | SYNC_ACCOUNT_A.md, commit b1e2f117c8336406b39b69f33c01752ad206586c; A đọc được dữ liệu do B ghi trước đó |
 | AGENTS.md Roblox | Bản gốc đã đối chiếu; có bổ sung được duyệt | [Bản gốc](https://github.com/duongapluc/ai-master-hub/blob/c2bea15778b4dd91694b1e051e9d0a59f068a318/projects/roblox/AGENTS.md), 31.742 byte, 235 dòng, trùng nguồn user tải lên; file hiện hành giữ toàn bộ nội dung cũ và thêm chính sách skill |
-| Superpowers và Caveman | Chính sách chung đã được duyệt | AGENTS.md và projects/roblox/AGENTS.md; Superpowers liệt kê 15 skill trong phiên ChatGPT hiện tại; Caveman cài skill cơ bản theo báo cáo user; chưa xác minh độc lập ở hai tài khoản và Codex Windows |
+| Superpowers và Caveman | Đã kiểm tra phiên ChatGPT hiện tại; không tìm thấy | Trước đó có báo cáo 15 skill Superpowers và user báo cài Caveman trên Windows; phiên ChatGPT ngày 2026-12-26 không tìm thấy hai skill trong danh sách/đường dẫn đã kiểm tra. Fallback safeguards tương đương; Windows và tài khoản khác chưa xác minh |
 
 ## Dự án
-- [Roblox](projects/roblox/README.md): Co-op Puzzle Party / The Four Switches. Trạng thái lịch sử M4.2 PARTIALLY VERIFIED, HEAD main d179499; 2-client Playtest bị chặn Sign in. User chỉ cần 2 client vì hạn chế máy. Đọc [handoff](projects/roblox/handoffs/2026-12-26-m4-2.md) trước khi tiếp tục.
+- [Roblox](projects/roblox/README.md): Co-op Puzzle Party / The Four Switches. Trạng thái lịch sử M4.2 PARTIALLY VERIFIED, HEAD main d179499; 2-client Playtest bị chặn Sign in. User chỉ cần 2 client vì hạn chế máy. Đọc [handoff mới nhất](projects/roblox/handoffs/2026-12-26-m4-2-chatgpt-resume.md) trước khi tiếp tục; [handoff gameplay gốc](projects/roblox/handoffs/2026-12-26-m4-2.md) giữ nguyên.
+
+## Đồng bộ phiên ChatGPT ngày 2026-12-26
+- Đã kiểm chứng đọc Hub, tài liệu Roblox và quy tắc hiện hành qua connector. Workspace Linux riêng không có game repo, Rojo/Luau hoặc Studio MCP được phát hiện. Không có quyền quan sát máy Windows; không có test gameplay mới, không sửa source hay Git game.
+- M4.2 giữ PARTIALLY VERIFIED theo lịch sử (12/12 Luau Edit; real 2-client BLOCKED lịch sử; 4-client DEFERRED; Solo Play lượt M4.2 NOT RUN). Gate 2-client, coverage mô phỏng 3–4 player, HUD/clue/session thực tế còn mở. M4.3 chưa bắt đầu.
 
 ## Chặn/khó khăn
 - Chưa có dữ liệu máy/game repo trực tiếp, GDD/TDD nguyên văn; trạng thái M4.2 là báo cáo lịch sử, cần preflight lại.
