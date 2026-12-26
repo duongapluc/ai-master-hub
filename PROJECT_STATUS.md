@@ -16,7 +16,11 @@ Cập nhật: 2026-12-26
 | AGENTS.md Roblox | Bản gốc đã đối chiếu; có bổ sung được duyệt | [Bản gốc](https://github.com/duongapluc/ai-master-hub/blob/c2bea15778b4dd91694b1e051e9d0a59f068a318/projects/roblox/AGENTS.md), 31.742 byte, 235 dòng, trùng nguồn user tải lên; file hiện hành giữ toàn bộ nội dung cũ và thêm chính sách skill |
 | Superpowers và Caveman | Đã kiểm tra phiên ChatGPT hiện tại; không tìm thấy | Trước đó có báo cáo 15 skill Superpowers và user báo cài Caveman trên Windows; phiên ChatGPT ngày 2026-12-26 không tìm thấy hai skill trong danh sách/đường dẫn đã kiểm tra. Fallback safeguards tương đương; Windows và tài khoản khác chưa xác minh |
 
-## Dự án
+## Dự án hiện hành — PHASE SHIFT
+- User đã thảo luận gameplay mới và yêu cầu lưu [baseline thiết kế PHASE SHIFT](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md), chuyển sang thảo luận ngoại hình nhân vật; concept chưa được chốt. Chưa triển khai feature mới.
+- Four Switches tạm dừng M4.2 PARTIALLY VERIFIED. Phiên thủ công sau Codex: hai module HUD/spawn hash match và Rojo build PASS; ảnh/báo cáo user cho thấy Solo, respawn Active/Waiting, Co-op 2-client Active, clue phân phối và từ chối truy cập teammate, đồng bộ STAR. Chưa nghiệm thu toàn bộ gate; không có xác nhận độc lập toàn bộ runtime. Xem mục tiến độ cuối baseline để phân biệt quan sát/báo cáo/ca còn mở. M4.3 chưa bắt đầu.
+
+## Dự án (lịch sử trước khi chuyển hướng)
 - [Roblox](projects/roblox/README.md): Co-op Puzzle Party / The Four Switches. M4.2 **PARTIALLY VERIFIED** trên Windows, repo game `main d179499`. Hai client đã kết nối, gameplay còn BLOCKED do RAM 94,1%. Xem [bàn giao Codex Windows](projects/roblox/handoffs/2026-12-26-m4-2-codex-windows.md). Handoff của các phiên trước được giữ trong thư mục dự án.
 
 ## Đồng bộ phiên ChatGPT ngày 2026-12-26
