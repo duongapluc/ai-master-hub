@@ -9,3 +9,5 @@
 - [ ] User góp ý pet, cơ chế mở khóa và phản ứng riêng; prototype pet sau gameplay cốt lõi, không triển khai mua hàng ngẫu nhiên hoặc lợi thế.
 - [ ] Thiết kế lưu profile avatar và mua cosmetic ở giai đoạn phù hợp; chốt giá và scope riêng, không pay-to-win/paid random. Không triển khai hoặc chi tiêu thật khi chưa duyệt.
 - Không kiểm tra RAM khả dụng cho tới khi user yêu cầu lại; vẫn dọn tài nguyên. Không chạy 4 client thật, không tự commit source/Save/Publish, không ghi đè AGENTS local.
+
+- [ ] Chốt Voice Current (Tide Vault khu vực 2): phối hợp giọng nói/phao và điều khiển không mic tương đương; xem gameplay §8, xác minh quyền và khả thi mic qua prototype phù hợp. Chưa thay đổi ưu tiên prototype Lavaheart.

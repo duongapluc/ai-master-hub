@@ -15,3 +15,5 @@
 ## Bổ sung đã duyệt — 2026-12-26
 - User đồng ý người chơi đổi miễn phí trang phục/phụ kiện đã mở khóa qua từng màn và không bị mất điều khiển trong các reaction nhỏ. Chốt duration ECR 0,5–0,7 giây; chi tiết map còn góp ý.
 - User bổ sung pet/mở trứng, các loài vật thường/huyền thoại, trang phục/phụ kiện cao cấp. [Thiết kế Rift Companions](projects/roblox/PHASE_SHIFT_COMPANIONS.md) phân biệt yêu cầu user với đề xuất: pet cosmetic, phần thưởng gameplay miễn phí, nếu có sản phẩm Robux thì chọn chính xác từ trước, không paid random. Giá, mẫu pet và chính sách chi tiết chưa chốt, chưa triển khai.
+
+- Bổ sung yêu cầu Tide Vault khu vực 2: phao nâng theo tín hiệu giọng nói để đưa người thứ hai tới bậc/hang và kích hoạt mở lối; thay thử thách thủy lực cũ, không tăng số map. Đề xuất Voice Current: âm lượng thoải mái có trần, không cần hét, điều khiển không mic tương đương, không thu/lưu giọng nói, xem [gameplay §8](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md). Chi tiết cần user phản hồi, chưa triển khai.

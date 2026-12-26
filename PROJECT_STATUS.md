@@ -9,3 +9,5 @@ Cập nhật: 2026-12-26.
 - Hub GitHub private main, phiên hiện tại đọc qua GitHub connector. Luồng đồng bộ giữa hai tài khoản có bằng chứng từ các phiên trước; không suy đoán danh tính hay khả dụng Windows.
 - Đã kiểm tra catalog skill phiên hiện tại: không có Superpowers/Caveman; áp dụng planning/verification tương đương, không tự cài. Không dùng specialist hoặc Studio cho tác vụ tài liệu này.
 - Giữ đúng 2 client thật; mô phỏng 3/4, real 4-client DEFERRED. Không yêu cầu đo RAM cho đến user yêu cầu.
+
+- User đang phản biện concept bản đồ. Đã yêu cầu cập nhật Tide Vault khu vực 2 thành Voice Current (phao do người còn lại điều chỉnh qua tín hiệu giọng nói). Thiết kế kỹ thuật/an toàn và phương án không mic là đề xuất, chưa triển khai, chưa kiểm thử.

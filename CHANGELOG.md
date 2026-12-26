@@ -7,3 +7,5 @@
 - Theo yêu cầu user, dọn tài liệu cũ khỏi main, viết lại index, milestone, status, next tasks, quyết định và điều khoản roadmap ở AGENTS Hub. Giữ kỹ thuật hữu ích, quy trình an toàn và lịch sử Git; không sửa source/AGENTS cục bộ.
 
 - User duyệt đổi miễn phí trang phục/phụ kiện đã mở khóa, phản ứng ECR 0,5–0,7 giây không khóa input. Bổ sung Rift Companions: pet/mở trứng, bộ sưu tập, cosmetic; cơ chế đề xuất không paid random/không lợi thế. Chưa triển khai source hoặc thanh toán.
+
+- Cập nhật gameplay Tide Vault khu vực 2: Voice Current, phao nâng theo tín hiệu âm lượng để tiếp cận bậc/hang/công tắc. Thêm thiết kế đề xuất dùng giọng nói thoải mái, giới hạn biên độ, đối chứng không mic, kiểm tra quyền riêng tư và gate prototype. Không thay đổi code hoặc Studio.
