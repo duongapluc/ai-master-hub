@@ -17,7 +17,7 @@ Cập nhật: 2026-12-26
 ## Điều đã biết và giới hạn
 - GitHub connector của tài khoản hiện tại đã đọc được repo riêng tư và file thử nghiệm.
 - Người dùng báo cáo đã kết nối GitHub MCP trên Codex.
-- Cần kiểm tra độc lập luồng đọc và ghi của tài khoản cũ và xác minh MCP chạy thật trong Codex.
+- Luồng A ghi SYNC_ACCOUNT_A.md và B đọc/đối chiếu commit `b1e2f117c8336406b39b69f33c01752ad206586c` đã được kiểm chứng bằng GitHub; danh tính ChatGPT A không được connector xác minh độc lập. Còn cần xác minh MCP chạy thật trên máy Windows nếu chưa có bằng chứng.
 - Người dùng xác nhận đã tạo MASTER PROJECT và thêm chỉ dẫn ở cả hai tài khoản; chưa kiểm tra độc lập Project Instructions.
-- Đã nhập bản tổng hợp lịch sử Roblox từ hai PDF (375 trang phần văn bản); không phải toàn bộ lịch sử gốc, chưa có source hoặc bản GDD/TDD/AGENTS nguyên văn. Không suy đoán dữ liệu thiếu.
+- Đã nhập bản tổng hợp lịch sử Roblox từ hai PDF (375 trang phần văn bản); không phải toàn bộ lịch sử gốc, chưa có source hoặc GDD/TDD nguyên văn. Bản AGENTS.md người dùng cung cấp đã được lưu nguyên vẹn tại `projects/roblox/AGENTS.md` và kiểm tra trùng khớp. Không suy đoán dữ liệu thiếu.
 - GitHub không tự sao chép Memory cá nhân, lịch sử chat hay credit. Chỉ dữ liệu đã được lưu hoặc tham chiếu có quyền truy cập mới được dùng chung.
