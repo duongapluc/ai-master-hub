@@ -9,7 +9,7 @@ Cập nhật: 2026-12-26
 | Connector tài khoản A | Chưa kiểm chứng độc lập | Cần thử đọc dữ liệu mới và ghi bàn giao từ tài khoản A |
 | Codex CLI Windows | Người dùng báo cáo hoàn tất | Trình cài đặt báo 0.180.0; người dùng xác nhận lệnh đã chạy |
 | GitHub MCP trên Codex | Người dùng báo cáo hoàn tất | Cần thử truy cập file thực tế trong Codex |
-| Bộ nhớ chung | Đang khởi tạo | Các file nền tảng của hub |
+| Bộ nhớ chung | Đã kiểm chứng khởi tạo | 11 file nền tảng đã được tạo và đọc lại trên main |
 | Nhập dữ liệu cũ | Chưa thực hiện | Chờ tài liệu nguồn và xác định phạm vi |
 | Kiểm tra bàn giao hai chiều | Chưa hoàn tất | Xem NEXT_TASKS.md |
 
