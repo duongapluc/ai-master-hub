@@ -23,3 +23,5 @@
 - 2026-12-26 — Lưu Rift Engine §2.4, Mini Void Wisp, yêu cầu pet 0,1%, [biến thể sáu map, luật năm kết và hai kịch bản mẫu](projects/roblox/PHASE_SHIFT_STORY_V1.md). Kiểm tra logic 128 tổ hợp lựa chọn. Thêm [đề cương thử Lavaheart](projects/roblox/PHASE_SHIFT_LAVAHEART_P1_BRIEF.md) đang chờ thẩm định. Chỉ thay đổi tài liệu Hub.
 
 - 2026-12-26 — Lưu hai ảnh PNG gốc chụp góc trước và góc sau của bản concept Phase và Anchor V1.0, cập nhật tài liệu nhân vật và bước tiếp theo là xem mẫu giao diện tạo nhân vật lần đầu. Chỉ thay đổi Master Hub.
+
+- 2026-12-26 — Lưu ba ảnh PNG gốc của giao diện tạo nhân vật (Ngoại hình, Trang phục V2.0, Phụ kiện V2.0) và [quyết định về tủ đồ khởi đầu](projects/roblox/PHASE_SHIFT_CHARACTER_DESIGN.md). Chỉ cập nhật tài liệu và ảnh tham chiếu trong Master Hub.

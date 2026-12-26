@@ -42,7 +42,32 @@ Chuyển động đề xuất để thử sau gồm kính Phase hạ khi quan s�
 | Wild Wanderer | Tím #59429B | Be #DDC9AD | Xanh chanh #B4CF56 |
 Cả ba có thể dùng cho Phase/Anchor. Không dùng màu để phân biệt role một cách duy nhất. Tinh thể là lớp phụ kiện riêng, không phải tất cả bộ đồ phát sáng giống nhau; giữ phong cách low-poly có cá tính, hiệu năng phù hợp PC/mobile.
 
-## 3. Avatar editor — thiết kế đề xuất
+## 3. Tạo nhân vật lần đầu
+
+Ngày 2026-12-26 · Mẫu giao diện tại Rift Station. Giữ màn hình Ngoại hình ban đầu và hai tab Trang phục, Phụ kiện V2.0 đã được chủ dự án duyệt. Đây là bộ ảnh tham chiếu cho thiết kế, chưa triển khai trong Roblox Studio.
+
+### 3.1 Ngoại hình
+
+Bên trái là nhân vật toàn thân trên bệ xoay. Bên phải, người chơi thử khuôn mặt, kiểu tóc, màu tóc và màu da. Có thể xoay, tạo ngẫu nhiên và đặt lại trước khi chọn **Tiếp tục**. Hiển thị **Lần đầu miễn phí** trong suốt quá trình.
+
+![Ngoại hình · Xem trước Phase mặc Astral Scout tại Rift Station](assets/ui/avatar-01-appearance.png)
+
+### 3.2 Trang phục · V2.0
+
+Chỉ có hai bộ thám hiểm miễn phí ban đầu, **Astral Scout** và **Ember Nomad**. Cả hai dùng được cho mỗi vai. Giữ nguyên bộ đồ đã chọn khi đổi vai. Không dùng phương án áo phông, quần jeans và giày lẻ. Wild Wanderer vẫn là đề xuất riêng, ngoài tủ đồ khởi đầu.
+
+![Trang phục · Hai bộ thám hiểm, Astral Scout đang được chọn](assets/ui/avatar-02-outfits-v2.png)
+
+### 3.3 Phụ kiện · V2.0
+
+Có thể bật hoặc tắt **găng tay** và **túi đeo hông** độc lập. Thiết bị nhận diện tự đi theo vai, gồm kính ba mảnh và lõi tam giác của Phase hoặc vòng ổn định và lõi hổ phách của Anchor. Biểu tượng khóa chỉ thiết bị cố định theo vai. Người chơi được cấp miễn phí khi nhận vai.
+
+![Phụ kiện · Hai công tắc và thiết bị tự động theo vai Phase](assets/ui/avatar-03-accessories-v2.png)
+
+### 3.4 Xác nhận và tủ đồ
+
+Không hiển thị lời mời mua hàng khi tạo nhân vật lần đầu. Trang phục, phụ kiện và hiệu ứng cao cấp dự kiến có trong cửa hàng riêng sau khi vào Rift Station. Giá và chi tiết thương mại chưa chốt.
+
 - First-time onboarding: có bản xem trước, thử tùy ý trong cùng lần tạo (mặt, tóc, tông màu, trang phục, màu và phụ kiện), xác nhận rõ trước khi lưu. Lưu profile bền qua đăng nhập lại; không tính là đã sử dụng lượt nếu chưa xác nhận lưu thành công.
 - User đã duyệt tách chỉnh sửa ngoại hình cơ bản và tủ đồ: người chơi đổi miễn phí giữa mọi trang phục/phụ kiện đã mở khóa qua các màn chơi hoặc đã sở hữu; tính năng đổi diện mạo trả phí là tùy chọn, không chặn gameplay. Có hướng xử lý lỗi lưu và trường hợp người chơi không muốn mua. Không bắt trả tiền để khắc phục lỗi hệ thống. Không áp giá chưa duyệt.
 - Chỉ cosmetic, không bán lợi thế, không giao dịch ngẫu nhiên/loot box, không liên kết Robux với vòng Phase Fracture hoặc Rift Secrets. Giá rõ ràng trước xác nhận; không thúc ép; không triển khai mua thực tế, chi tiêu hay production DataStore khi chưa có phạm vi/kiểm chứng riêng.

@@ -48,3 +48,7 @@ Chủ dự án đồng ý với sáu ý tưởng Rift Engine trong [gameplay §2
 ## PHASE SHIFT · Nhân vật V1.0 · 2026-12-26
 
 Chủ dự án duyệt [hình mẫu Phase và Anchor ở hai góc nhìn](projects/roblox/PHASE_SHIFT_CHARACTER_DESIGN.md) và yêu cầu lưu vào Master Hub. Phase mặc Astral Scout, Anchor mặc Ember Nomad trong ảnh. Giữ thiết bị theo vai và trang phục theo lựa chọn riêng. Mẫu giao diện tùy chỉnh lần đầu và Wild Wanderer còn chờ xem xét. Chưa chốt giá hoặc giao dịch.
+
+## PHASE SHIFT · Trang phục và Phụ kiện V2.0 · 2026-12-26
+
+Chủ dự án duyệt [giao diện khởi đầu tại Rift Station, mục 3](projects/roblox/PHASE_SHIFT_CHARACTER_DESIGN.md). Giữ nguyên hai bộ thám hiểm Astral Scout và Ember Nomad miễn phí. Người chơi có thể ẩn hoặc hiện găng tay và túi đeo hông. Thiết bị theo vai tự trang bị. Không giới thiệu hàng trả phí trong bước tạo nhân vật. Chưa có quyết định về giá hoặc triển khai thanh toán.

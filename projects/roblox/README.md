@@ -7,6 +7,10 @@ Cập nhật: 2026-12-26. Đây là hướng thiết kế hiện hành duy nhấ
 4. [PHASE_SHIFT_COMPANIONS.md](PHASE_SHIFT_COMPANIONS.md) — thú cưng, mở trứng, bộ sưu tập và tương tác đề xuất.
 5. [MILESTONES.md](MILESTONES.md) — lộ trình mới và gate; không phải tiến độ đã đạt.
 6. [ENGINEERING.md](ENGINEERING.md) — môi trường và nguyên tắc kỹ thuật còn liên quan.
+## Giao diện tạo nhân vật lần đầu
+
+Xem [thiết kế nhân vật, mục 3](PHASE_SHIFT_CHARACTER_DESIGN.md) và các ảnh [Ngoại hình](assets/ui/avatar-01-appearance.png), [Trang phục V2.0](assets/ui/avatar-02-outfits-v2.png), [Phụ kiện V2.0](assets/ui/avatar-03-accessories-v2.png).
+
 ## Bản thiết kế chi tiết theo map
 - [Cốt truyện sáu thế giới](PHASE_SHIFT_STORY_V1.md) — biến thể, năm điều kiện mở kết, kịch bản Sáu mái nhà và Hai người đưa thư. Xem thêm Rift Engine ở gameplay §2.4.
 - [Đề cương chơi thử Lavaheart P1](PHASE_SHIFT_LAVAHEART_P1_BRIEF.md) — bản nháp chuẩn bị cho GDD/TDD, chưa triển khai.
