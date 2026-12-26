@@ -19,5 +19,7 @@ Cập nhật: 2026-12-26
 - Người dùng báo cáo đã kết nối GitHub MCP trên Codex.
 - Luồng A ghi SYNC_ACCOUNT_A.md và B đọc/đối chiếu commit `b1e2f117c8336406b39b69f33c01752ad206586c` đã được kiểm chứng bằng GitHub; danh tính ChatGPT A không được connector xác minh độc lập. Còn cần xác minh MCP chạy thật trên máy Windows nếu chưa có bằng chứng.
 - Người dùng xác nhận đã tạo MASTER PROJECT và thêm chỉ dẫn ở cả hai tài khoản; chưa kiểm tra độc lập Project Instructions.
-- Đã nhập bản tổng hợp lịch sử Roblox từ hai PDF (375 trang phần văn bản); không phải toàn bộ lịch sử gốc, chưa có source hoặc GDD/TDD nguyên văn. Bản AGENTS.md người dùng cung cấp đã được lưu nguyên vẹn tại `projects/roblox/AGENTS.md` và kiểm tra trùng khớp. Không suy đoán dữ liệu thiếu.
+- Đã nhập bản tổng hợp lịch sử Roblox từ hai PDF (375 trang phần văn bản); không phải toàn bộ lịch sử gốc, chưa có source hoặc GDD/TDD nguyên văn. Bản AGENTS.md người dùng cung cấp đã được lưu nguyên vẹn tại [commit trước tích hợp](https://github.com/duongapluc/ai-master-hub/blob/c2bea15778b4dd91694b1e051e9d0a59f068a318/projects/roblox/AGENTS.md) và kiểm tra trùng khớp. [Bản hiện hành](projects/roblox/AGENTS.md) giữ nội dung cũ và bổ sung quy tắc Superpowers/Caveman. Không suy đoán dữ liệu thiếu.
 - GitHub không tự sao chép Memory cá nhân, lịch sử chat hay credit. Chỉ dữ liệu đã được lưu hoặc tham chiếu có quyền truy cập mới được dùng chung.
+
+- User đã chọn dùng Superpowers và Caveman khi làm Roblox; xem [AGENTS.md](AGENTS.md) để biết cách dùng theo phạm vi, RAM và quyền hạn. Hai tài khoản chia sẻ quy tắc qua hub nhưng phải xác minh skill khả dụng riêng; chưa xác minh độc lập trên Windows/tài khoản còn lại.

@@ -13,7 +13,8 @@ Cập nhật: 2026-12-26
 | Chỉ dẫn 2 Project | Người dùng xác nhận | Đã tạo MASTER PROJECT và thêm instructions cả hai tài khoản; chưa xác minh trực tiếp |
 | Nhập dữ liệu cũ | Đã nhập bản tổng hợp Roblox | Hai PDF 375 trang phần văn bản, thiết kế/kỹ thuật/milestones/handoff trong projects/roblox; còn thiếu bản gốc/source |
 | Kiểm tra bàn giao hai chiều | Đã kiểm chứng luồng A ghi → B đọc | SYNC_ACCOUNT_A.md, commit b1e2f117c8336406b39b69f33c01752ad206586c; A đọc được dữ liệu do B ghi trước đó |
-| AGENTS.md Roblox | Đã đối chiếu nguyên văn | projects/roblox/AGENTS.md, 31.742 byte, 235 dòng, đọc lại trùng nguồn user tải lên |
+| AGENTS.md Roblox | Bản gốc đã đối chiếu; có bổ sung được duyệt | [Bản gốc](https://github.com/duongapluc/ai-master-hub/blob/c2bea15778b4dd91694b1e051e9d0a59f068a318/projects/roblox/AGENTS.md), 31.742 byte, 235 dòng, trùng nguồn user tải lên; file hiện hành giữ toàn bộ nội dung cũ và thêm chính sách skill |
+| Superpowers và Caveman | Chính sách chung đã được duyệt | AGENTS.md và projects/roblox/AGENTS.md; Superpowers liệt kê 15 skill trong phiên ChatGPT hiện tại; Caveman cài skill cơ bản theo báo cáo user; chưa xác minh độc lập ở hai tài khoản và Codex Windows |
 
 ## Dự án
 - [Roblox](projects/roblox/README.md): Co-op Puzzle Party / The Four Switches. Trạng thái lịch sử M4.2 PARTIALLY VERIFIED, HEAD main d179499; 2-client Playtest bị chặn Sign in. User chỉ cần 2 client vì hạn chế máy. Đọc [handoff](projects/roblox/handoffs/2026-12-26-m4-2.md) trước khi tiếp tục.

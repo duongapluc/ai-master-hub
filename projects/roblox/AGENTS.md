@@ -15,6 +15,8 @@ Deliver the user's actual outcome with the smallest reliable, maintainable, test
 - Code managed by Rojo belongs in repository source. Do not create competing Studio-only copies. Preserve `default.project.json`, its mappings, and Baseplate/Lighting/SoundService properties unless an approved technical reason requires a specific change.
 - The user wants Vietnamese, concise beginner-friendly explanations, exact Windows PowerShell commands/paths and click instructions where needed. Give one manageable action group at a time. Include expected results for manual steps. Ask for the exact error or screenshot when needed, and reuse confirmed project details. Diagnose the actual error before restarting setup.
 
+- Roblox skill policy (2026-12-26): check and use available Superpowers for scoped planning, debugging, TDD, review and evidence; use basic Caveman for concise Vietnamese communication only. Preserve code, commands, paths, logs, numbers, evidence and full safety explanations; never compress AGENTS/GDD/TDD/handoffs or enable proxies/auto-routing without approval. Follow existing RAM, agent, 2-client, milestone and Git/Studio gates. If a skill is absent, disclose and apply equivalent safeguards; never pretend or auto-install. See [shared policy](https://github.com/duongapluc/ai-master-hub/blob/main/AGENTS.md).
+
 ## 1. Adaptive model routing — Sol builds, Astra advises, Luna assists, Terra observes
 
 This is a portable, risk-based adaptation of the Claude Advisor pattern, not an attempt to run Anthropic software or to claim equivalent model performance. Keep a capable primary orchestrator and call a stronger advisor only when the task justifies it. Use lightweight help for well-defined work. Roles are responsibilities, not mandatory separate agents.

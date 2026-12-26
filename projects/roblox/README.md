@@ -3,7 +3,7 @@
 Cập nhật: 2026-12-26. Bản nhập bối cảnh từ hai PDF người dùng cung cấp (66 + 309 trang, phần văn bản). Không phải trạng thái máy đã xác minh hiện tại.
 
 ## Tài liệu cần đọc
-0. [AGENTS.md nguyên bản](AGENTS.md) — toàn bộ engineering contract, đọc trước khi phân vai/triển khai.
+0. [AGENTS.md hiện hành](AGENTS.md) — toàn bộ engineering contract gốc cùng chỉ dẫn Superpowers/Caveman; đọc trước khi phân vai/triển khai. [Bản nguyên văn đã kiểm chứng](https://github.com/duongapluc/ai-master-hub/blob/c2bea15778b4dd91694b1e051e9d0a59f068a318/projects/roblox/AGENTS.md).
 1. [Bàn giao mới nhất: M4.2](handoffs/2026-12-26-m4-2.md) — bắt đầu tại đây.
 2. [Game design](GAME_DESIGN.md) — thiết kế, luật gameplay và quyết định.
 3. [Milestones](MILESTONES.md) — tiến độ, kiểm thử, Git checkpoints.
@@ -16,5 +16,5 @@ Game repo `D:\Project PP\RobloxGame`, main, HEAD d179499. M4.2 PARTIALLY VERIFIE
 - Kết nối MCP Roblox.pdf — 66 trang, quá trình thiết lập, hệ thống agent và thử nghiệm #1–#4.
 - Kết nối MCP Roblox (2).pdf — 309 trang, kiến trúc, milestone M0–M4.2, cập nhật Adaptive AI Orchestration và yêu cầu cuối cùng về 2 client.
 - Hai PDF đã được đọc theo phần văn bản và tổng hợp, không sao chép toàn bộ cuộc chat hoặc các ảnh nhúng. Không nhập file game, token, cấu hình xác thực hoặc GDD/TDD nguyên văn khi chưa có đúng nguồn.
-- Đã lưu nguyên vẹn bản AGENTS.md người dùng tải lên từ máy (31.742 byte, 235 dòng); nội dung GitHub được đọc lại đúng với nguồn. Bản này chứa quản lý RAM tại §1.5 và chính sách multiplayer tại §4.2.
+- Đã lưu nguyên vẹn [bản AGENTS.md người dùng tải lên từ máy](https://github.com/duongapluc/ai-master-hub/blob/c2bea15778b4dd91694b1e051e9d0a59f068a318/projects/roblox/AGENTS.md) (31.742 byte, 235 dòng); nội dung GitHub được đọc lại đúng với nguồn. File hiện hành bảo toàn toàn bộ bản gốc, chứa quản lý RAM tại §1.5 và chính sách multiplayer tại §4.2, thêm chỉ dẫn skill được duyệt.
 - Tài liệu game gốc được báo cáo ở `docs/The-Four-Switches-GDD-TDD-v1.0.md` và `AGENTS.md` trong game repo. Đọc bản thực tế khi có quyền; đối chiếu phiên bản cục bộ mới hơn với bản AGENTS.md trên hub, không ghi đè tự động. Chưa biết Git remote của game repo. Không thay đổi code game chỉ dựa trên bản ghi này.

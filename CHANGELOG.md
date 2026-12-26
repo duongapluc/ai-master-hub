@@ -14,3 +14,5 @@
 
 - Xác minh file SYNC_ACCOUNT_A.md do A tạo (commit b1e2f117c8336406b39b69f33c01752ad206586c) từ B; không xác minh danh tính A độc lập.
 - Lưu nguyên văn AGENTS.md do user tải lên tại projects/roblox/AGENTS.md (31.742 byte, 235 dòng, SHA-256 781e7f8b3fa0bb669f8a5b2b2e926cba7809aa60cfba2cddc16808336c563993); đọc lại trùng nội dung. Bổ sung dẫn chiếu ở hub và cập nhật index/trạng thái. Không sửa mã nguồn game hoặc file cục bộ.
+
+- User duyệt tích hợp Superpowers và Caveman vào quy tắc dùng chung và AGENTS Roblox. Bổ sung quy tắc chọn skill, giao tiếp ngắn an toàn, tương thích RAM/2-client và fallback khi thiếu skill; giữ nguyên toàn bộ nội dung AGENTS Roblox cũ (bản gốc tại [commit trước tích hợp](https://github.com/duongapluc/ai-master-hub/blob/c2bea15778b4dd91694b1e051e9d0a59f068a318/projects/roblox/AGENTS.md)). Cập nhật quyết định, trạng thái, việc tiếp theo, bối cảnh và chỉ dẫn kỹ thuật; không sửa game source, cấu hình máy, hooks, hay milestone.

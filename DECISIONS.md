@@ -30,3 +30,8 @@
 - Người dùng chỉ ra thiếu các quy tắc AGENTS.md trước đây và cung cấp file gốc. Lưu nguyên văn tại `projects/roblox/AGENTS.md`; hub AGENTS cấp chung dẫn chiếu rõ điều kiện đọc; không thay file cục bộ hoặc ghép một bản quá lớn.
 - Chính sách §4.2 trong bản gốc: 1–4 player gameplay; real Studio tối đa 2 client; Luau deterministic simulation 3–4 player khi áp dụng; real 4-client DEFERRED. Không đánh dấu 4-client PASS; không bỏ gate real 2-client bị chặn. §4.1: Classic first; Adventure Mode deferred; nhắc chọn art style ở M7.
 - Không suy ra M4.2 đã xong từ bản instructions; đọc source, preflight và test thực tế khi được phép.
+
+## 2026-12-26 — Dùng Superpowers và Caveman trong RobloxGame
+- User duyệt cập nhật chung AGENTS.md để cả hai tài khoản cùng sử dụng Superpowers và Caveman khi làm game. Superpowers hỗ trợ quy trình chất lượng theo phạm vi; Caveman chỉ dùng chế độ giao tiếp ngắn cơ bản, giữ đầy đủ bằng chứng, không nén tài liệu dự án. Không dùng proxy/auto-routing hay cài đặt tự động.
+- Quy tắc chi tiết tại [AGENTS.md](AGENTS.md), chỉ dẫn ngắn tại [AGENTS.md Roblox](projects/roblox/AGENTS.md). Không thay thế hợp đồng cũ, không nới giới hạn agent/RAM/2-client, không thay đổi source, mốc nghiệm thu hoặc quyền Git/Studio.
+- Superpowers: phiên ChatGPT hiện tại đã báo kết nối và liệt kê 15 skill; Caveman: user báo đã làm xong bước cài skill cơ bản trên Windows, chưa kiểm tra runtime độc lập. Cần kiểm tra khả dụng trên phiên Codex và tài khoản còn lại; file hướng dẫn chung không đồng bộ cài đặt. Bản AGENTS nguyên văn vẫn tại [commit trước tích hợp](https://github.com/duongapluc/ai-master-hub/blob/c2bea15778b4dd91694b1e051e9d0a59f068a318/projects/roblox/AGENTS.md).
