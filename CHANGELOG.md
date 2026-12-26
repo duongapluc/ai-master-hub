@@ -5,3 +5,7 @@
 - Kiểm tra connector ChatGPT hiện tại đọc README.md và SYNC_TEST.md.
 - Người dùng xác nhận đã cài Codex CLI và kết nối GitHub MCP; kiểm tra truy cập thực tế còn chờ.
 - Khởi tạo các tài liệu quy tắc, bối cảnh, trạng thái, quyết định, việc tiếp theo, hướng dẫn kỹ thuật và mẫu bàn giao.
+
+- Người dùng xác nhận đã tạo MASTER PROJECT và thêm chỉ dẫn trên cả hai tài khoản.
+- Đọc hai PDF lịch sử Roblox (66 + 309 trang, phần văn bản); nhập bản tổng hợp thiết kế, milestones, kỹ thuật và bàn giao M4.2 vào projects/roblox. Nguồn gốc theo trang được giữ trong các file. Không sao chép dữ liệu xác thực/source, chưa có GDD/TDD hoặc AGENTS nguyên văn.
+- Ghi nhận M4.2 PARTIALLY VERIFIED, HEAD game d179499 theo báo cáo lịch sử; người dùng chỉ yêu cầu 2 client do hạn chế máy. Chưa xác minh máy hoặc tiếp tục gameplay.
