@@ -33,3 +33,6 @@ Import 2026-12-26. Nguồn: Kết nối MCP Roblox.pdf (tr. 5–66) và Kết n�
 2. Kiểm tra Rojo 7.8.1, build/sync, listener 34873 nếu dùng live, đúng Place và trạng thái MCP.
 3. Mở đúng Place, xác nhận user cho phép chạy Studio Test; chỉ 2 client theo yêu cầu mới nhất.
 4. Tách các kết quả kiểm thử: simulated Luau/Edit vs Solo Play thật vs multiplayer Play thật; báo NOT RUN/BLOCKED nếu không thể.
+
+## Quy tắc tài nguyên do người dùng yêu cầu (2026-12-26)
+Tuân thủ mục tối ưu RAM và vòng đời tài nguyên tại [AGENTS.md](../../AGENTS.md). Mở đúng tài nguyên khi cần, giữ lại nếu bước liền kề cần dùng, nếu không thì đóng an toàn ngay; không giữ nhiều tab hoặc ứng dụng nặng. Test multiplayer chỉ 2 client; Stop test và dọn client/server thử nghiệm khi xong, Studio chính về Edit. Không đóng phiên user có sẵn, dữ liệu chưa lưu, terminal/Rojo/MCP đang cần cho tác vụ tiếp theo; báo nếu không đủ RAM. Phải bổ sung chỉ dẫn vào AGENTS.md của repo RobloxGame trên máy Windows hoặc chỉ dẫn Codex đọc hub trước khi làm, không giả định file cục bộ đã đồng bộ tự động.
