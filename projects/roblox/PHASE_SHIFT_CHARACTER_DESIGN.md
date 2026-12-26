@@ -25,7 +25,8 @@ Cả ba có thể dùng cho Phase/Anchor. Không dùng màu để phân biệt r
 Mục tiêu: nhân vật phản ứng với thế giới và thể hiện cá tính, không chỉ là animation chạy/nhảy. Phân biệt ECR trang trí với hazard có hậu quả và Phase Fracture 30–60s.
 - Hiểu đề xuất lava là một nhịp thở gấp ngắn xuất hiện khoảng mỗi 40–50 giây khi ở vùng nóng, không phải thở gấp liên tục suốt 40–50 giây. Xác nhận lại nếu user muốn nghĩa khác. Âm thanh ngắn, nhẹ, không lặp khó chịu.
 - Hiệu ứng dung nham nhỏ là đốm hư cấu/ánh năng lượng lên trang bị, không phải hazard thật, không gây thương tích, mất máu, mất nhiệm vụ, thay đổi tốc độ, khóa input hoặc reset. Animation phản ứng nhỏ kéo dài 0,5–0,7 giây (user chốt); khi đứng an toàn có thể trông như khựng lại, nếu đang chạy/nhảy thì dùng animation upper-body giữ nguyên điều khiển. Không ép nhân vật rơi hoặc bỏ thao tác đúng lúc. Khi bận tương tác, defer/skip.
-- Các đề xuất mở rộng (chưa duyệt):
+- Các phản ứng dưới đây vẫn là đề xuất, ngoại trừ những nội dung đã duyệt riêng. Xem [năm phản ứng đã duyệt của Verdant Paradox](PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md) tại mục 7. Các biến thể bổ sung như bào tử trên ba lô vẫn chờ góp ý.
+
 | Map | Ambient response | Micro-event | Phản ứng |
 | --- | --- | --- | --- |
 | Lavaheart Cavern | Nóng, quạt tay, lau trán, nhịp thở ngắn | Đốm sáng dung nham trên găng/áo | "Ouch!" nhẹ, phủi; thiết bị ánh đỏ thoáng qua |

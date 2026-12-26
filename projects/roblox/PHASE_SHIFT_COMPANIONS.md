@@ -11,6 +11,10 @@ Ngày 2026-12-26. Thiết kế bổ sung, chưa triển khai. Chủ dự án yê
 
 Chủ dự án duyệt ngày 2026-12-26 việc mở khóa miễn phí một trứng rồng đồng hành đặc biệt qua thành tích khám phá Tổ Rồng trên nhánh phụ của Skyforge. Rồng đồng hành chỉ có tác dụng trang trí. Mọi người chơi có cánh lượn đều có thể tận dụng gió từ rồng bay qua map, kể cả khi chưa có trứng. Điều kiện khám phá chi tiết và ngoại hình rồng con còn mở. Xem [gameplay §2.2](PHASE_SHIFT_GAMEPLAY_V1.md).
 
+## Verdant Paradox — Mini Lumina
+
+Chủ dự án duyệt [Mini Lumina](PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md) ngày 2026-12-26. Người chơi mở khóa hươu ánh sáng nhỏ qua một thành tích bí mật tại Lumina's Sanctuary. Điều kiện cụ thể còn mở. Mini Lumina là pet trang trí. Lumina của thung lũng vẫn có mặt và đánh thức hoa cho mọi đội, kể cả khi cả hai chưa sưu tầm pet.
+
 ## Bộ sưu tập đề xuất
 | Nhóm | Ví dụ pet |
 | --- | --- |

@@ -34,3 +34,7 @@
 ## Skyforge — 2026-12-26
 
 Chủ dự án duyệt cả ba bổ sung trong [gameplay §2.2](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md). Hai người dùng vị trí đứng để giữ thăng bằng cho bè bay. Người chơi có thể đón gió rồng để lượn xa hơn. Khám phá Tổ Rồng (Dragon's Nest) là cách mở khóa miễn phí một trứng rồng đồng hành đặc biệt. Các thông số cân bằng và điều kiện nhận trứng cụ thể còn mở.
+
+## Verdant Paradox — 2026-12-26
+
+Chủ dự án duyệt toàn bộ [thiết kế V1.0](projects/roblox/PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md). Giữ ba thử thách, hiệu ứng cánh bướm, hươu ánh sáng Lumina, bốn nhánh khám phá, thú cưng Mini Lumina, các loài vật và phản ứng môi trường, cảnh chuyển sang Emberroot và đoạn kết Dấu ấn thời gian. Thiết bị của mỗi người vô tình để lại một biểu tượng trên cây non. Cả hai nhận ra hai biểu tượng ấy trên cùng cây đã trở thành đại thụ sau một nghìn năm. Tiếp tục thảo luận Rift Engine.

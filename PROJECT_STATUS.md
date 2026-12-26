@@ -21,4 +21,6 @@ Cập nhật: 2026-12-26.
 
 ## Tiến độ thảo luận map — 2026-12-26
 
-Đã thảo luận Tide Vault, Echo Ruins và Skyforge. Chủ dự án duyệt ba cơ chế Skyforge gồm cân bằng bè bay, tận dụng gió rồng khi lượn và khám phá Tổ Rồng để mở khóa trứng miễn phí. Xem [gameplay §2.2](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md). Chuyển sang thiết kế Verdant Paradox. Dự án vẫn ở giai đoạn thiết kế, chưa có kết quả playtest cho các cơ chế này. Lavaheart vẫn là ưu tiên prototype đầu tiên.
+Đã thảo luận Tide Vault, Echo Ruins và Skyforge. Chủ dự án duyệt ba cơ chế Skyforge gồm cân bằng bè bay, tận dụng gió rồng khi lượn và khám phá Tổ Rồng để mở khóa trứng miễn phí. Xem [gameplay §2.2](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md). Dự án vẫn ở giai đoạn thiết kế, chưa có kết quả playtest cho các cơ chế này. Lavaheart vẫn là ưu tiên prototype đầu tiên.
+
+Đã duyệt toàn bộ [Verdant Paradox V1.0](projects/roblox/PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md), gồm Butterfly Effect, Lumina, Mini Lumina, hệ sinh thái, các nhánh phụ, đoạn chuyển sang Emberroot và Dấu ấn thời gian. Chưa triển khai hay kiểm thử. Tiếp tục thảo luận thiết kế Rift Engine, map chính thứ sáu.

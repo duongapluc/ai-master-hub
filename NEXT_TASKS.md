@@ -14,11 +14,13 @@
 
 - [x] Ghi yêu cầu bổ sung bản sắc sinh vật/sự kiện cho cả 6 map và quyết định mục tiêu World Convergence 35% tổng lượt map chơi trong ngày vào gameplay §2.1, §3 và DECISIONS.
 - [x] Chủ dự án tạm duyệt phương án B — Semi-open cho 6 map chính; lưu ở gameplay §2.0 và DECISIONS.
-- [ ] Hoàn thiện sáu map theo cấu trúc bán mở, riêng bản sắc từng map; thiết kế bố cục 3 thử thách, đường chính/nhánh phụ, bí mật, cơ chế Phase/Anchor, sinh vật và sự kiện, biến thể môi trường, checkpoint, nhịp chơi; tránh lặp Obby đơn giản. Bắt đầu chi tiết Lavaheart nếu không có ưu tiên mới.
+- [ ] Hoàn thiện sáu map theo cấu trúc bán mở, riêng bản sắc từng map; thiết kế bố cục 3 thử thách, đường chính/nhánh phụ, bí mật, cơ chế Phase/Anchor, sinh vật và sự kiện, biến thể môi trường, checkpoint, nhịp chơi; tránh lặp Obby đơn giản.
 - [ ] Chốt thông số/giới hạn các sự kiện sinh vật (đặc biệt gió Skyforge và choáng Rift Engine chưa xác định); Echo Ruins khoảng 5 giây, test công bằng và không chồng khóa. Phân biệt ECR 0,5–0,7 giây và Phase Fracture 30–60 giây; đề xuất tín hiệu cục bộ và hồi phục trước khi prototype.
 - [ ] Thiết kế quy tắc điều phối World Convergence cho mục tiêu 35%: phạm vi đếm và mẫu số lượt map, cách tính hai nhóm, ranh giới ngày, điều kiện đủ nhóm, tính bất ngờ và xử lý thiếu nhóm. Không tự mặc định xác suất độc lập 35% mỗi trận. Chưa thay đổi ưu tiên prototype Lavaheart.
 
 - [x] Lưu bản đề xuất thiết kế chi tiết Lavaheart Cavern và phản hồi chủ dự án đã hiểu, muốn chuyển map tiếp theo; [draft V1.0](projects/roblox/PHASE_SHIFT_LAVAHEART_DESIGN_V1.md). Không phải xác nhận tất cả thông số đã chốt.
 - [x] Đã thảo luận bố cục Tide Vault, Echo Ruins và Skyforge. Đã ghi ba bổ sung Skyforge được duyệt ở gameplay §2.2 và Rift Companions.
-- [ ] Thiết kế Verdant Paradox với rừng hai thời đại, cầu rễ, sinh vật ánh sáng và các lối chuyển pha. Tiếp theo là Rift Engine. Trở lại thẩm định Lavaheart và chốt tiêu chí P1 trước triển khai.
+- [x] Duyệt và lưu toàn bộ [Verdant Paradox V1.0](projects/roblox/PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md), bao gồm cảnh nhận ra hai dấu ấn sau một nghìn năm.
+- [ ] Tiếp tục thiết kế Rift Engine với Các thế giới va chạm, Lõi năng lượng song song và Cổng cuối. Trở lại thẩm định Lavaheart và chốt tiêu chí P1 trước triển khai.
+- [ ] Khi làm chi tiết kỹ thuật Verdant Paradox, chốt điều kiện thành tích mở khóa Mini Lumina và kiểm tra hai dấu ấn xuyên suốt hành trình, kể cả sau checkpoint hoặc giao thoa.
 - [ ] Khi tinh chỉnh Skyforge, thử độ nghiêng của bè và tác động của gió lên tầm lượn. Chốt cách khám phá Tổ Rồng và trao trứng miễn phí, bảo đảm pet không tạo lợi thế.

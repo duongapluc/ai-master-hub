@@ -47,6 +47,12 @@ Ngày 2026-12-26. Chủ dự án nhận xét concept hiện tại quá đơn gi�
 
 Đã duyệt các cơ chế trên ở mức thiết kế. Độ nghiêng của bè, thời gian báo trước, cường độ và thời lượng gió, mức tăng tầm lượn, cách vào tổ và điều kiện nhận trứng cụ thể còn cần thử nghiệm. Các con số từng nêu trong bản thảo chưa phải thông số chính thức.
 
+### 2.3 Verdant Paradox — thiết kế đã duyệt ngày 2026-12-26
+
+Xem [thiết kế Verdant Paradox V1.0](PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md). Hai người tác động lên cùng một khu rừng ở hai thời đại. Phase điều chỉnh ánh sáng và nước để rễ mọc đúng hướng, Anchor cố định cầu ở tương lai. Đội dẫn hươu Lumina đánh thức ba bông hoa, rồi phối hợp trên hai tuyến lá và rễ với ba trạng thái sinh trưởng. Cây non và đại thụ là cùng một cây. Sau một nghìn năm, hai dấu ấn do thiết bị của họ để lại vẫn còn trên thân cây.
+
+Đã duyệt Butterfly Effect, bốn nhánh khám phá, Mini Lumina, hệ sinh thái, phản ứng nhân vật và chuyển cảnh Emberroot. Giữ nguyên ba thử thách chính. Điều kiện thành tích bí mật và thông số cân bằng cần xác định khi triển khai.
+
 ## 3. World Convergence — 4 người, 3 khu vực hợp nhất (9 thử thách)
 - Hai nhóm 2 người đang chơi ở hai map có thể tự động gặp sự kiện bất ngờ, cùng xuất hiện trong một khu vực mới, phối hợp bốn người rồi trở lại hành trình ban đầu. User KHÔNG muốn nút đăng ký/opt-in từ lobby, lịch trình thông báo trước hay hỏi đồng ý trước sự kiện. Không tiết lộ map/giờ/nhóm sẽ gặp. Nếu không có nhóm phù hợp, hành trình 2 người vẫn tiếp tục. Kích hoạt trong phạm vi phù hợp để không làm mất tiến độ vô lý; bảo toàn checkpoint/phiên/sự cố rời nhóm. Kịch bản chuyển cảnh riêng mỗi map, dự kiến 3–5s, không có thương tích; lựa chọn giảm chuyển động/flash nếu cần.
 - **Quyết định mới (2026-12-26): mục tiêu 35% tổng số lượt map được chơi trong ngày có sự kiện World Convergence bất ngờ** (chủ dự án chọn 35% sau khi cân nhắc các mức khác). Không diễn ra ở mọi map/mọi trận; người chơi không được biết trước lúc gặp. Tỷ lệ này áp dụng riêng cho giao thoa hai chiều không gian/hai đội. Chưa chốt phạm vi đếm (toàn game, server hay nhóm), cách tính mẫu số và lượt của hai nhóm tham gia, ranh giới ngày/múi giờ, hoặc cách đạt mục tiêu khi không có nhóm phù hợp. Không tự chuyển thành xác suất độc lập 35% mỗi trận hoặc hứa tỷ lệ chính xác khi chưa thống nhất thuật toán; bản thiết kế kỹ thuật cần giữ tính bất ngờ, điều kiện đủ nhóm, an toàn phiên và checkpoint.

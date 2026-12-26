@@ -17,3 +17,5 @@
 - Lưu bản thiết kế chi tiết Lavaheart Cavern V1.0 ở trạng thái draft sau khi chủ dự án xác nhận đã hiểu và muốn chuyển Tide Vault; thêm link chỉ mục và cập nhật trạng thái/bước tiếp. Không tự coi thiết kế đã chốt hoặc thay đổi source.
 
 - 2026-12-26 — Ghi nhận ba bổ sung đã duyệt cho Skyforge trong gameplay §2.2 và Rift Companions. Hai người cân bằng bè bay, lượn xa nhờ gió rồng và có thể khám phá Tổ Rồng để mở khóa trứng miễn phí. Cập nhật quyết định, tiến độ và bước thảo luận tiếp theo là Verdant Paradox. Chỉ cập nhật tài liệu.
+
+- 2026-12-26 — Lưu [thiết kế Verdant Paradox V1.0](projects/roblox/PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md) đã duyệt, gồm Dấu ấn thời gian. Cập nhật mục lục, gameplay §2.3, nhân vật, pet, quyết định và tiến độ thảo luận sang Rift Engine. Chỉ sửa tài liệu Master Hub.
