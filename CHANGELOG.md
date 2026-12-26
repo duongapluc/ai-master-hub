@@ -9,3 +9,5 @@
 - Người dùng xác nhận đã tạo MASTER PROJECT và thêm chỉ dẫn trên cả hai tài khoản.
 - Đọc hai PDF lịch sử Roblox (66 + 309 trang, phần văn bản); nhập bản tổng hợp thiết kế, milestones, kỹ thuật và bàn giao M4.2 vào projects/roblox. Nguồn gốc theo trang được giữ trong các file. Không sao chép dữ liệu xác thực/source, chưa có GDD/TDD hoặc AGENTS nguyên văn.
 - Ghi nhận M4.2 PARTIALLY VERIFIED, HEAD game d179499 theo báo cáo lịch sử; người dùng chỉ yêu cầu 2 client do hạn chế máy. Chưa xác minh máy hoặc tiếp tục gameplay.
+
+- Bổ sung quy tắc bắt buộc tối ưu RAM, tái sử dụng tab, đóng tài nguyên sau từng bước, bảo vệ dữ liệu chưa lưu và dọn phiên Roblox Playtest (chỉ 2 client theo user). Cập nhật AGENTS.md, DECISIONS.md và projects/roblox/ENGINEERING.md. Chưa sửa AGENTS.md cục bộ trên Windows hoặc quan sát RAM thực tế.
