@@ -23,3 +23,4 @@ Cập nhật: 2026-12-26
 - GitHub không tự sao chép Memory cá nhân, lịch sử chat hay credit. Chỉ dữ liệu đã được lưu hoặc tham chiếu có quyền truy cập mới được dùng chung.
 
 - User đã chọn dùng Superpowers và Caveman khi làm Roblox; xem [AGENTS.md](AGENTS.md) để biết cách dùng theo phạm vi, RAM và quyền hạn. Hai tài khoản chia sẻ quy tắc qua hub nhưng phải xác minh skill khả dụng riêng; chưa xác minh độc lập trên Windows/tài khoản còn lại.
+- Phiên ChatGPT ngày 2026-12-26 đọc lại Hub thành công, không tìm thấy Superpowers/Caveman hoặc kết nối Studio MCP trong môi trường phiên này; không suy ra Windows hoặc tài khoản khác thiếu skill. M4.2 chưa có kiểm thử gameplay mới; tiếp tục bằng Codex Windows và preflight theo [handoff hiện hành](projects/roblox/handoffs/2026-12-26-m4-2-chatgpt-resume.md).
