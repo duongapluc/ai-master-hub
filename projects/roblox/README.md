@@ -4,7 +4,7 @@ Cập nhật: 2026-12-26. Bản nhập bối cảnh từ hai PDF người dùng 
 
 ## Tài liệu cần đọc
 0. [AGENTS.md hiện hành](AGENTS.md) — toàn bộ engineering contract gốc cùng chỉ dẫn Superpowers/Caveman; đọc trước khi phân vai/triển khai. [Bản nguyên văn đã kiểm chứng](https://github.com/duongapluc/ai-master-hub/blob/c2bea15778b4dd91694b1e051e9d0a59f068a318/projects/roblox/AGENTS.md).
-1. [Bàn giao mới nhất: M4.2](handoffs/2026-12-26-m4-2.md) — bắt đầu tại đây.
+1. [Bàn giao mới nhất: khôi phục M4.2](handoffs/2026-12-26-m4-2-chatgpt-resume.md) — bắt đầu tại đây; [bàn giao gameplay gốc](handoffs/2026-12-26-m4-2.md) giữ nguyên.
 2. [Game design](GAME_DESIGN.md) — thiết kế, luật gameplay và quyết định.
 3. [Milestones](MILESTONES.md) — tiến độ, kiểm thử, Git checkpoints.
 4. [Engineering](ENGINEERING.md) — kiến trúc, môi trường, workflow và AGENTS.
@@ -12,6 +12,8 @@ Cập nhật: 2026-12-26. Bản nhập bối cảnh từ hai PDF người dùng 
 ## Trạng thái gần nhất đã báo cáo
 Game repo `D:\Project PP\RobloxGame`, main, HEAD d179499. M4.2 PARTIALLY VERIFIED (12/12 logic trong Edit; 2 client thực tế bị chặn màn hình đăng nhập). Người dùng chốt chỉ chạy 2 client, không chạy 4 vì giới hạn máy. Chưa commit M4.2, M4.3 chưa bắt đầu. Bảo toàn bốn file đang sửa được ghi trong handoff.
  
+Phiên ChatGPT ngày 2026-12-26 đã xác minh việc đọc bộ nhớ Hub và kiểm tra khả năng công cụ; không truy cập được game repo hay Studio trên Windows. Không có kiểm thử gameplay mới. M4.2 vẫn PARTIALLY VERIFIED theo lịch sử; bước tiếp theo là preflight trên Codex Windows và gate 2 client, không chạy 4 client thật.
+
 ## Nguồn và giới hạn
 - Kết nối MCP Roblox.pdf — 66 trang, quá trình thiết lập, hệ thống agent và thử nghiệm #1–#4.
 - Kết nối MCP Roblox (2).pdf — 309 trang, kiến trúc, milestone M0–M4.2, cập nhật Adaptive AI Orchestration và yêu cầu cuối cùng về 2 client.
