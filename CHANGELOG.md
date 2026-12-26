@@ -11,3 +11,6 @@
 - Ghi nhận M4.2 PARTIALLY VERIFIED, HEAD game d179499 theo báo cáo lịch sử; người dùng chỉ yêu cầu 2 client do hạn chế máy. Chưa xác minh máy hoặc tiếp tục gameplay.
 
 - Bổ sung quy tắc bắt buộc tối ưu RAM, tái sử dụng tab, đóng tài nguyên sau từng bước, bảo vệ dữ liệu chưa lưu và dọn phiên Roblox Playtest (chỉ 2 client theo user). Cập nhật AGENTS.md, DECISIONS.md và projects/roblox/ENGINEERING.md. Chưa sửa AGENTS.md cục bộ trên Windows hoặc quan sát RAM thực tế.
+
+- Xác minh file SYNC_ACCOUNT_A.md do A tạo (commit b1e2f117c8336406b39b69f33c01752ad206586c) từ B; không xác minh danh tính A độc lập.
+- Lưu nguyên văn AGENTS.md do user tải lên tại projects/roblox/AGENTS.md (31.742 byte, 235 dòng, SHA-256 781e7f8b3fa0bb669f8a5b2b2e926cba7809aa60cfba2cddc16808336c563993); đọc lại trùng nội dung. Bổ sung dẫn chiếu ở hub và cập nhật index/trạng thái. Không sửa mã nguồn game hoặc file cục bộ.
