@@ -43,3 +43,8 @@
 ## 2026-12-26 — M4.2 trên Codex Windows
 - User đã duyệt đổi thuộc tính Baseplate trong `default.project.json` từ `Position` sang `CFrame`, giữ cao độ Y=-10. Phiên này user yêu cầu bảo toàn thay đổi.
 - Giữ đúng 2 client thật, test 4 client DEFERRED. Dừng được phiên ở mức 94,1% RAM, gate Co-op vẫn mở. Các đề xuất sửa spawn và HUD chờ chốt phạm vi. Xem [bàn giao Codex Windows](projects/roblox/handoffs/2026-12-26-m4-2-codex-windows.md).
+
+## 2026-12-26 — PHASE SHIFT: đổi định hướng gameplay
+- User không hài lòng vòng lặp Four Switches, đồng ý hướng PHASE SHIFT và sau khi thảo luận yêu cầu ghi nhớ gameplay trước khi chốt ngoại hình. Xem [baseline thiết kế](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md). Four Switches giữ nền kỹ thuật, M4.2 PARTIALLY VERIFIED tạm dừng, không xóa nguồn hoặc tự triển khai mới.
+- 6 map chính/18 thử thách, 3 khu vực hợp nhất/9 thử thách (27 mục tiêu thiết kế). Hai người phối hợp Phase/Anchor; World Convergence tự động bất ngờ, không opt-in lobby; mỗi map có chuyển cảnh riêng. Phase Fracture 30–60 giây không vĩnh viễn (avatar lỗi năng lượng hoạt hình); Rift Secrets thưởng vì khám phá. Không cược/mua lượt quay. Chi tiết cân bằng cần playtest.
+- User yêu cầu phản biện trực tiếp trước triển khai, sáng tạo art/map/avatar nguyên bản, tránh sao chép mẫu online. Art direction chưa chốt. Prototype trước khi mở rộng, giữ đúng 2 client thật; 4-client thực deferred. User yêu cầu không nhắc/kiểm tra RAM khả dụng cho đến khi yêu cầu lại trong workflow thủ công; vẫn dọn tài nguyên an toàn. Không sửa AGENTS tự động.
