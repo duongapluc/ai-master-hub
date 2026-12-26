@@ -35,3 +35,7 @@
 - User duyệt cập nhật chung AGENTS.md để cả hai tài khoản cùng sử dụng Superpowers và Caveman khi làm game. Superpowers hỗ trợ quy trình chất lượng theo phạm vi; Caveman chỉ dùng chế độ giao tiếp ngắn cơ bản, giữ đầy đủ bằng chứng, không nén tài liệu dự án. Không dùng proxy/auto-routing hay cài đặt tự động.
 - Quy tắc chi tiết tại [AGENTS.md](AGENTS.md), chỉ dẫn ngắn tại [AGENTS.md Roblox](projects/roblox/AGENTS.md). Không thay thế hợp đồng cũ, không nới giới hạn agent/RAM/2-client, không thay đổi source, mốc nghiệm thu hoặc quyền Git/Studio.
 - Superpowers: phiên ChatGPT hiện tại đã báo kết nối và liệt kê 15 skill; Caveman: user báo đã làm xong bước cài skill cơ bản trên Windows, chưa kiểm tra runtime độc lập. Cần kiểm tra khả dụng trên phiên Codex và tài khoản còn lại; file hướng dẫn chung không đồng bộ cài đặt. Bản AGENTS nguyên văn vẫn tại [commit trước tích hợp](https://github.com/duongapluc/ai-master-hub/blob/c2bea15778b4dd91694b1e051e9d0a59f068a318/projects/roblox/AGENTS.md).
+
+## 2026-12-26 — Đồng bộ phiên khôi phục M4.2
+- User yêu cầu đọc Hub, tiếp tục dự án hiện hành và đồng bộ tiến độ, quyết định, kết quả kiểm thử, công việc tiếp theo theo AGENTS.md. Phạm vi ghi là tài liệu Hub liên quan; không phải quyền sửa/commit/push repo game hoặc Save/Publish Studio.
+- Giữ nguyên toàn bộ quyết định gameplay và gate trước đó; không có quyết định gameplay mới. Kết quả quan sát skill phiên ChatGPT này được ghi riêng trong [handoff](projects/roblox/handoffs/2026-12-26-m4-2-chatgpt-resume.md), không thay thế báo cáo cài đặt ở phiên/tài khoản khác.
