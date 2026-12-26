@@ -11,3 +11,8 @@
 - Không kiểm tra RAM khả dụng cho tới khi user yêu cầu lại; vẫn dọn tài nguyên. Không chạy 4 client thật, không tự commit source/Save/Publish, không ghi đè AGENTS local.
 
 - [ ] Chốt Voice Current (Tide Vault khu vực 2): phối hợp giọng nói/phao và điều khiển không mic tương đương; xem gameplay §8, xác minh quyền và khả thi mic qua prototype phù hợp. Chưa thay đổi ưu tiên prototype Lavaheart.
+
+- [x] Ghi yêu cầu bổ sung bản sắc sinh vật/sự kiện cho cả 6 map và quyết định mục tiêu World Convergence 35% tổng lượt map chơi trong ngày vào gameplay §2.1, §3 và DECISIONS.
+- [ ] Hoàn thiện sáu map theo thứ tự thảo luận với chủ dự án: bố cục 3 thử thách, cơ chế Phase/Anchor, tuyến khám phá, sinh vật trang trí và sự kiện tương tác, biến thể môi trường, checkpoint, nhịp chơi; tránh lặp lại Obby đơn giản. Bắt đầu chi tiết Lavaheart nếu không có ưu tiên mới.
+- [ ] Chốt thông số/giới hạn các sự kiện sinh vật (đặc biệt gió Skyforge và choáng Rift Engine chưa xác định); Echo Ruins khoảng 5 giây, test công bằng và không chồng khóa. Phân biệt ECR 0,5–0,7 giây và Phase Fracture 30–60 giây; đề xuất tín hiệu cục bộ và hồi phục trước khi prototype.
+- [ ] Thiết kế quy tắc điều phối World Convergence cho mục tiêu 35%: phạm vi đếm và mẫu số lượt map, cách tính hai nhóm, ranh giới ngày, điều kiện đủ nhóm, tính bất ngờ và xử lý thiếu nhóm. Không tự mặc định xác suất độc lập 35% mỗi trận. Chưa thay đổi ưu tiên prototype Lavaheart.

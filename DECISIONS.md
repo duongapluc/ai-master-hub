@@ -17,3 +17,14 @@
 - User bổ sung pet/mở trứng, các loài vật thường/huyền thoại, trang phục/phụ kiện cao cấp. [Thiết kế Rift Companions](projects/roblox/PHASE_SHIFT_COMPANIONS.md) phân biệt yêu cầu user với đề xuất: pet cosmetic, phần thưởng gameplay miễn phí, nếu có sản phẩm Robux thì chọn chính xác từ trước, không paid random. Giá, mẫu pet và chính sách chi tiết chưa chốt, chưa triển khai.
 
 - Bổ sung yêu cầu Tide Vault khu vực 2: phao nâng theo tín hiệu giọng nói để đưa người thứ hai tới bậc/hang và kích hoạt mở lối; thay thử thách thủy lực cũ, không tăng số map. Đề xuất Voice Current: âm lượng thoải mái có trần, không cần hét, điều khiển không mic tương đương, không thu/lưu giọng nói, xem [gameplay §8](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md). Chi tiết cần user phản hồi, chưa triển khai.
+
+## Bổ sung bản đồ và World Convergence — 2026-12-26
+- Chủ dự án chốt tỷ lệ World Convergence **35% tổng số lượt map được chơi trong ngày**; không phải mọi lượt/map đều có, không báo trước, giữ cảm giác hiếm và bất ngờ. Phạm vi đếm, mẫu số, cách tính hai nhóm, ranh giới ngày và thuật toán điều phối chưa chốt; trong khi không có nhóm hợp lệ, vẫn tiếp tục 2-player. Không áp tỷ lệ này cho sinh vật/ECR hoặc mặc định là roll độc lập 35% mỗi trận.
+- Chủ dự án muốn map không chỉ là Obby nhảy qua vật cản rồi mở cửa. Giữ 6 map chính, 3 khu hợp nhất, 27 thử thách dự kiến; bổ sung bản sắc và sự kiện theo [gameplay §2.1 và §3](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md).
+  - Lavaheart Cavern: dơi bay qua có tiếng động hù dọa, nhện/mạng nhện trang trí.
+  - Tide Vault: xúc tu bạch tuộc nổi/vẫy; đôi lúc đập bệ nhảy gây khó nhẹ nhưng vẫn vượt được, đa phần chỉ hù dọa.
+  - Echo Ruins: lối thật/lối ảo, va gương khi đi nhầm gây choáng khoảng 5 giây.
+  - Skyforge: rồng bay uốn lượn, bay nhanh qua tạo gió cản người chơi ngắn; thời lượng/cường độ chưa chốt.
+  - Verdant Paradox: khủng long xuất hiện giả cạp, không trúng người chơi; khỉ leo/chuyền cành chỉ trang trí.
+  - Rift Engine: thực thể đám mây tối có mắt chớp bay qua và đôi lần xuyên avatar gây choáng ngắn (thời lượng chưa chốt); tia chớp, sao, hành tinh trang trí.
+- Phân biệt sự kiện trang trí, tác động gameplay nhẹ, ECR không mất điều khiển và Phase Fracture. Tần suất/cooldown, tín hiệu báo trước cục bộ, giới hạn hiệu ứng, đường hồi phục và cân bằng là việc thiết kế tiếp; chưa triển khai source hoặc kiểm thử.

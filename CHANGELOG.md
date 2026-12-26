@@ -9,3 +9,5 @@
 - User duyệt đổi miễn phí trang phục/phụ kiện đã mở khóa, phản ứng ECR 0,5–0,7 giây không khóa input. Bổ sung Rift Companions: pet/mở trứng, bộ sưu tập, cosmetic; cơ chế đề xuất không paid random/không lợi thế. Chưa triển khai source hoặc thanh toán.
 
 - Cập nhật gameplay Tide Vault khu vực 2: Voice Current, phao nâng theo tín hiệu âm lượng để tiếp cận bậc/hang/công tắc. Thêm thiết kế đề xuất dùng giọng nói thoải mái, giới hạn biên độ, đối chứng không mic, kiểm tra quyền riêng tư và gate prototype. Không thay đổi code hoặc Studio.
+
+- Theo yêu cầu chủ dự án, cập nhật gameplay §2.1 và §3, quyết định, bối cảnh, trạng thái và việc tiếp theo: sinh vật/sự kiện môi trường của cả 6 map (dơi/nhện, xúc tu bạch tuộc, gương ảo, rồng/gió, khủng long/khỉ, thực thể bóng tối/sao/hành tinh/tia chớp); mục tiêu World Convergence 35% tổng lượt map chơi trong ngày. Ghi rõ thông số Skyforge/Rift Engine và cách đo tỷ lệ còn mở. Chỉ thay đổi tài liệu Hub; không sửa source, AGENTS.md hoặc Studio; chưa triển khai/kiểm thử.
