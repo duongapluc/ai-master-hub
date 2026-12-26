@@ -25,3 +25,8 @@
 - User yêu cầu mọi agent tối ưu RAM, tránh mở quá nhiều tab làm tràn bộ nhớ.
 - Tab/ứng dụng/tài nguyên do agent mở phải đóng ngay khi không cần cho bước liền kề; chỉ giữ nếu bước kế tiếp sử dụng. Tài nguyên cần ở bước xa thì mở lại lúc cần.
 - Bảo vệ dữ liệu chưa lưu và phiên của người dùng; không ép đóng hoặc can thiệp hệ thống. Ngưỡng 80%/90% và mặc định 2–3 tab là đề xuất triển khai, không phải số người dùng ấn định; ưu tiên dung lượng RAM thực tế và giới hạn kiểm thử 2 client.
+
+## 2026-12-26 — Bảo toàn AGENTS.md cục bộ
+- Người dùng chỉ ra thiếu các quy tắc AGENTS.md trước đây và cung cấp file gốc. Lưu nguyên văn tại `projects/roblox/AGENTS.md`; hub AGENTS cấp chung dẫn chiếu rõ điều kiện đọc; không thay file cục bộ hoặc ghép một bản quá lớn.
+- Chính sách §4.2 trong bản gốc: 1–4 player gameplay; real Studio tối đa 2 client; Luau deterministic simulation 3–4 player khi áp dụng; real 4-client DEFERRED. Không đánh dấu 4-client PASS; không bỏ gate real 2-client bị chặn. §4.1: Classic first; Adventure Mode deferred; nhắc chọn art style ở M7.
+- Không suy ra M4.2 đã xong từ bản instructions; đọc source, preflight và test thực tế khi được phép.
