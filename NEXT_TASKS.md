@@ -1,5 +1,14 @@
 # Việc cần làm tiếp
 
+## Ưu tiên hiện hành — PHASE SHIFT
+- [x] Ghi nhớ [baseline gameplay PHASE SHIFT](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md) theo yêu cầu user.
+- [ ] Đề xuất các concept avatar/trang bị thiết kế mới, nhận ý kiến user, chốt art direction. Không coi concept đề xuất là đã duyệt.
+- [ ] Sau khi user chốt thiết kế, lập GDD/TDD và thiết kế chi tiết thử thách đầu tiên Lavaheart; xác định tiêu chí độ thú vị trước code. Chỉ triển khai sau khi được phép.
+- [ ] Prototype hai người (script/greybox) → playtest → vertical slice Lavaheart → nghiên cứu Emberroot 4-player simulation → mở rộng có căn cứ. Không tự chạy 4 client thật hoặc yêu cầu kiểm tra RAM khả dụng khi user chưa yêu cầu lại.
+- [ ] Four Switches giữ nguyên M4.2 PARTIALLY VERIFIED, tạm dừng; bảo toàn source và các gate còn mở. Không mở M4.3 tự động.
+
+## Checklist lịch sử trước khi chuyển hướng (không phải thứ tự việc hiện tại)
+
 - [x] Người dùng xác nhận đã tạo MASTER PROJECT và thêm instructions ở hai tài khoản.
 - [x] Nhập cấu trúc bối cảnh Roblox từ hai PDF cũ; tạo thiết kế, kỹ thuật, milestones và handoff.
 - [x] Kiểm chứng tài khoản A đọc handoff M4.2 và ghi SYNC_ACCOUNT_A.md; B đọc và xác minh commit b1e2f117.
