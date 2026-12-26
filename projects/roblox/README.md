@@ -2,6 +2,9 @@
 
 Cập nhật: 2026-12-26. Bản nhập bối cảnh từ hai PDF người dùng cung cấp (66 + 309 trang, phần văn bản). Không phải trạng thái máy đã xác minh hiện tại.
 
+## Định hướng hiện hành — PHASE SHIFT
+- [PHASE_SHIFT_GAMEPLAY_V1.md](PHASE_SHIFT_GAMEPLAY_V1.md): baseline gameplay mà user yêu cầu lưu ngày 2026-12-26. 6 map chính, 3 khu vực giao thoa, 27 thử thách; Phase/Anchor, World Convergence, Phase Fracture 30–60s, Rift Secrets. Đang thảo luận ngoại hình, chưa chốt art hoặc triển khai. Four Switches là nền tảng lịch sử tạm dừng tại M4.2 PARTIALLY VERIFIED; không xóa source, không tự mở M4.3. Các tài liệu dưới đây giữ lại bối cảnh cũ.
+
 ## Tài liệu cần đọc
 0. [AGENTS.md hiện hành](AGENTS.md) — toàn bộ engineering contract gốc cùng chỉ dẫn Superpowers/Caveman; đọc trước khi phân vai/triển khai. [Bản nguyên văn đã kiểm chứng](https://github.com/duongapluc/ai-master-hub/blob/c2bea15778b4dd91694b1e051e9d0a59f068a318/projects/roblox/AGENTS.md).
 1. [Bàn giao mới nhất: khôi phục M4.2](handoffs/2026-12-26-m4-2-chatgpt-resume.md) — bắt đầu tại đây; [bàn giao gameplay gốc](handoffs/2026-12-26-m4-2.md) giữ nguyên.
