@@ -18,6 +18,12 @@ Phạm vi thiết kế đề xuất: 6 × 3 = 18 thử thách chính, mỗi map 
 5. Verdant Paradox (rừng hai thời đại, rễ cây, sinh vật ánh sáng): Khu rừng hai thời đại — phối hợp cây non/cầu rễ; Sinh vật ánh sáng — dẫn sinh vật để mở lối; Khu rừng chuyển mình — chuyển pha giữ đường cho cả đội.
 6. Rift Engine (trung tâm chiều không gian, trọng lực/cơ cấu phân mảnh): Các thế giới va chạm — phối hợp quy luật cũ; Lõi năng lượng song song — hỗ trợ vận chuyển; Cổng cuối — luân phiên ổn định thế giới và đổi vai.
 
+### 2.0 Cấu trúc map bán mở (Semi-open) — phương án B, tạm duyệt
+Ngày 2026-12-26: chủ dự án đồng ý phương án B thay vì map tuyến tính chỉ nhảy qua vật cản hoặc thế giới mở quy mô lớn. Dùng Semi-open làm định hướng chung tạm thời cho 6 map chính; bố cục chi tiết và cách phối hợp sẽ được thiết kế riêng theo bản sắc từng map.
+- Có tuyến nhiệm vụ chính với 3 thử thách đã định, đồng thời có nhánh phụ, khu vực khám phá, hang/phòng hoặc lối bí mật theo chủ đề, và sự kiện môi trường bất ngờ. Hai người dùng năng lực Phase/Anchor, giao tiếp và phối hợp để tìm đường/vượt thử thách.
+- Tuyến phụ tạo khám phá và giá trị chơi lại, không thay thế vòng gameplay cốt lõi hay biến map thành thế giới mở rộng lớn. Không bắt buộc phải có cùng loại nhánh phụ, layout hoặc công thức giống nhau ở cả sáu map.
+- Bổ sung sự kiện sinh vật tại §2.1 và World Convergence 35% tại §3 theo quyết định riêng đã lưu. Giữ nguyên 6 map chính, 3 khu hợp nhất, 27 thử thách dự kiến. Chưa chốt kích thước, layout chi tiết, thời lượng, tần suất/cân bằng từng map; chưa triển khai hoặc playtest. Ưu tiên thiết kế chi tiết Lavaheart Cavern trước.
+
 ### 2.1 Bản sắc sinh vật và sự kiện môi trường — yêu cầu bổ sung đã chốt
 Ngày 2026-12-26. Chủ dự án nhận xét concept hiện tại quá đơn giản nếu chỉ có hai người nhảy qua vật cản, đến cửa và lặp lại. Giữ 3 thử thách chính mỗi map, nhưng bổ sung khám phá, phối hợp, bản sắc riêng và bất ngờ có ý nghĩa; không coi việc thêm trang trí đơn thuần là giải quyết độ đa dạng gameplay. Yêu cầu dưới đây là thiết kế đã ghi nhận, chưa phải tính năng được triển khai.
 

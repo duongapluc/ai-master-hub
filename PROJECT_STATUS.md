@@ -14,3 +14,5 @@ Cập nhật: 2026-12-26.
 
 - Đã cập nhật yêu cầu mới của chủ dự án về sáu map: bổ sung sinh vật/trang trí và sự kiện gây cản trở nhẹ, tránh gameplay chỉ nhảy vật cản và mở cửa. World Convergence chốt mục tiêu 35% tổng lượt map chơi trong ngày. Xem [gameplay §2.1, §3](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md) và [DECISIONS.md](DECISIONS.md).
 - Tiếp theo: hoàn thiện thiết kế chi tiết từng map, làm rõ cách đếm/điều phối tỷ lệ 35%, thời lượng gió Skyforge và choáng Rift Engine, tần suất và cân bằng sự kiện sinh vật. Echo Ruins ghi khoảng 5 giây theo yêu cầu. Không tăng số thử thách dự kiến; không thay đổi trạng thái DESIGN / PRE-PROTOTYPE, chưa triển khai hay kiểm thử.
+
+- Chủ dự án tạm duyệt phương án B — Semi-open cho định hướng chung sáu map. Đã ghi vào baseline; tiếp theo thiết kế layout và tương tác Phase/Anchor, tuyến nhiệm vụ chính, tuyến phụ, bí mật, sinh vật và nhịp chơi riêng từng map; ưu tiên Lavaheart Cavern. Yêu cầu sinh vật, 35% giao thoa và 27 thử thách giữ nguyên.

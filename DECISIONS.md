@@ -28,3 +28,5 @@
   - Verdant Paradox: khủng long xuất hiện giả cạp, không trúng người chơi; khỉ leo/chuyền cành chỉ trang trí.
   - Rift Engine: thực thể đám mây tối có mắt chớp bay qua và đôi lần xuyên avatar gây choáng ngắn (thời lượng chưa chốt); tia chớp, sao, hành tinh trang trí.
 - Phân biệt sự kiện trang trí, tác động gameplay nhẹ, ECR không mất điều khiển và Phase Fracture. Tần suất/cooldown, tín hiệu báo trước cục bộ, giới hạn hiệu ứng, đường hồi phục và cân bằng là việc thiết kế tiếp; chưa triển khai source hoặc kiểm thử.
+
+- Chủ dự án tạm duyệt phương án B — Semi-open (map bán mở) làm định hướng chung cho 6 map chính: tuyến nhiệm vụ chính, nhánh phụ, khu khám phá, bí mật và sự kiện môi trường; mỗi map có bố cục/cơ chế riêng, không phải Obby tuyến tính hay open world quy mô lớn. Giữ nguyên 3 thử thách chính mỗi map; xem [gameplay §2.0](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md). Chi tiết layout và cân bằng chưa chốt, chưa triển khai.
