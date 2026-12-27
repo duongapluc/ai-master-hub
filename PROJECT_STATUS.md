@@ -1,6 +1,8 @@
 # Trạng thái chung
-Cập nhật: 2026-12-27.
+Cập nhật: 2026-12-28.
 ## PHASE SHIFT
+
+**2026-12-28 · Chờ chủ dự án duyệt [bộ nhân vật 01](projects/roblox/reviews/2026-12-28-phase-anchor/).** Đã có 2 mẫu GLB, tệp Blender, video 48 giây, âm thanh và phiếu nhận xét ngoại tuyến cho 6 map chính và 3 map giao thoa. Đã kiểm tra tệp và mô phỏng logic P1. Chưa có rig R15 hoặc playtest Studio. Chờ duyệt từng nhóm tạo hình, động tác, hiệu ứng hình ảnh và âm thanh trước khi đưa chúng vào Roblox. Xem [bàn giao](projects/roblox/handoffs/2026-12-28-phase-anchor.md).
 
 **2026-12-27 · Bản thử P1 độc lập.** Đã lưu [Lavaheart Cavern](projects/roblox/prototypes/lavaheart-p1/) với phân vai ngẫu nhiên 50/50 khi đủ cặp. Máy chủ phân hai vai khác nhau. Đã kiểm tra logic và cấu trúc. Chưa tích hợp vào RobloxGame hay playtest trong Studio. Tiếp theo thử đúng hai client với bản phân vai mới.
 

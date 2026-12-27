@@ -52,12 +52,19 @@ Kho riêng tư `duongapluc/ai-master-hub` (nhánh mặc định `main`) là ngu�
 - Kết thúc test, dùng cơ chế Stop của Studio, xác nhận quay về Edit và đóng cửa sổ client/server thử nghiệm do agent mở nếu không cần ngay ở bước kế tiếp. Không đóng Studio chính nếu còn dữ liệu chưa lưu hoặc đang dùng; không Save/Publish/commit nếu chưa được phép.
 - Nếu test cần nhiều tiến trình hợp lệ, không đóng một phần đang tham gia test giữa chừng để giảm RAM; dừng test an toàn và báo khi RAM không đủ.
 
-## Khi kết thúc một nhiệm vụ có thay đổi quan trọng
+## Đồng bộ sau mỗi thay đổi
+
+Theo yêu cầu thường trực của chủ dự án ngày 2026-12-28, sau **mỗi thay đổi đã thực hiện**, kể cả chỉnh sửa nhỏ, quyết định mới hoặc kết quả kiểm tra mới, hãy lưu ngay vào nhánh `main` của Master Hub trước khi báo hoàn tất. Không đợi người dùng nhắc, không dồn đến cuối dự án. Quyền này chỉ áp dụng cho dữ liệu dự án được phép lưu vào Hub. Không cấp quyền ghi vào repo mã nguồn khác, thử tài sản chưa duyệt, tải lên Roblox hoặc phát hành.
+
+- Lưu tệp bàn giao mới hoặc đã sửa theo phiên bản, kèm liên kết và trạng thái duyệt. Với mã nguồn ở repo riêng, ghi đường dẫn và phiên bản đã xác minh. Với tệp lớn cần chia phần, lưu đủ các phần, hướng dẫn ghép và SHA-256 bản gốc, rồi kiểm tra khôi phục.
+- Ghi riêng quyết định đã chốt, đề xuất chờ duyệt và kết quả thực đo, kể cả lỗi, việc chưa chạy hoặc hoãn. Việc lưu tệp không đồng nghĩa với phê duyệt.
+
 1. Kiểm tra kết quả, ghi rõ cách kiểm tra và giới hạn.
 2. Cập nhật `PROJECT_STATUS.md` hoặc tài liệu dự án; cập nhật `NEXT_TASKS.md` nếu bước tiếp theo thay đổi.
 3. Thêm quyết định đã được xác nhận vào `DECISIONS.md` nếu cần; thêm mục có ngày vào `CHANGELOG.md`.
 4. Nếu chuyển phiên giữa AI, tạo bản bàn giao theo `templates/HANDOFF.md` trong thư mục dự án thích hợp. Không ghi đè bản bàn giao cũ.
-5. Chỉ commit/push hoặc thực hiện thao tác ghi khi có quyền, phù hợp yêu cầu và được phê duyệt nếu cần. Kiểm tra lại commit/file đã ghi. Nếu chưa ghi được, gửi bản bàn giao cho người dùng và nói rõ chưa đồng bộ.
+5. Kiểm tra lại SHA mới nhất trước khi ghi, giữ nguyên thay đổi của phiên khác. Tạo commit đúng phạm vi và cập nhật main theo kiểu fast-forward. Đọc lại nhánh, đối chiếu commit, danh sách tệp và nội dung hoặc mã băm. Báo liên kết commit đã xác minh.
+6. Nếu ghi hoặc xác minh thất bại, báo **CHƯA ĐỒNG BỘ** hoặc **CHƯA XÁC MINH** kèm lý do, phần còn thiếu và bàn giao. Khi có lại quyền, đọc lại main và hoàn tất phần còn thiếu trước khi tiếp tục. Đây là quy trình của các phiên có quyền truy cập, không có dịch vụ tự theo dõi ổ đĩa.
 
 ## Định dạng ghi nhớ
 Dùng tiếng Việt theo mặc định. Giữ tên kỹ thuật tiếng Anh. Ghi ngày ISO (YYYY-MM-DD, múi giờ Việt Nam). Nêu nguồn, link hoặc commit khi có; không bịa thông tin thiếu.

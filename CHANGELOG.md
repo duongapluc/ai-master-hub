@@ -1,4 +1,8 @@
 # Lịch sử thay đổi liên quan hiện hành
+## 2026-12-28
+- Lưu [bộ duyệt Phase và Anchor](projects/roblox/reviews/2026-12-28-phase-anchor/) với gói gốc 28 tệp chia thành ba phần, bản xem nhẹ, ảnh, âm thanh, mẫu 3D và kết quả kiểm tra. Chờ duyệt trước khi thử trên Roblox. Đã chạy lại mô phỏng P1, chưa playtest Studio.
+- Ghi quy tắc đồng bộ sau mỗi thay đổi trong AGENTS.md và MASTER_CONTEXT.md. Cập nhật quyết định, trạng thái, việc tiếp theo và [bàn giao](projects/roblox/handoffs/2026-12-28-phase-anchor.md).
+
 ## 2026-12-27
 - Lưu [Lavaheart P1](projects/roblox/prototypes/lavaheart-p1/) gồm bản gốc, video xem nhẹ và bản phân vai 50/50. Cập nhật luật vào game. Đã kiểm tra tĩnh và mô phỏng, chưa chạy Studio hoặc thay đổi repo RobloxGame.
 

@@ -1,6 +1,8 @@
 # Việc cần làm tiếp — PHASE SHIFT
 - [x] Lưu bản gốc và [bản thử P1 phân vai 50/50](projects/roblox/prototypes/lavaheart-p1/). Đã kiểm tra bằng mô phỏng.
-- [ ] Ưu tiên kiểm thử riêng bản mới bằng đúng 2 client Studio. Kiểm tra vai bổ sung, không tự chọn, giữ vai khi rơi và bốc thăm khi cả hai chơi lại. Ghi phản hồi trước khi tích hợp vào RobloxGame.
+- [x] Lưu [bộ duyệt nhân vật 01 và kết quả kiểm tra](projects/roblox/reviews/2026-12-28-phase-anchor/).
+- [ ] Chờ chủ dự án duyệt riêng ngoại hình và trang phục, động tác, VFX, âm thanh tương tác môi trường theo map. Ghi nhận xét và phiên bản được duyệt vào Hub sau mỗi thay đổi. Chỉ đưa phần đã được duyệt vào thử nghiệm khi có quyền.
+- [ ] Kiểm thử riêng bản P1 phân vai hiện có bằng đúng 2 client Studio, giữ nguyên tài sản của P1. Kiểm tra vai bổ sung, không tự chọn, giữ vai khi rơi và bốc thăm khi cả hai chơi lại. Ghi phản hồi trước khi tích hợp vào RobloxGame.
 - [x] Ghi nhớ baseline gameplay mới.
 - [x] User duyệt Hybrid C+A+B cho character art direction.
 - [x] Lưu hai ảnh gốc của Phase và Anchor V1.0 tại Rift Station. Duyệt hướng tạo hình Astral Scout và Ember Nomad.

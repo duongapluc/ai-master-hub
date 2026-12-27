@@ -1,5 +1,7 @@
 # RobloxGame — PHASE SHIFT
-Cập nhật 2026-12-27. [Bản thử độc lập Lavaheart P1](prototypes/lavaheart-p1/) có phân vai 50/50, chưa tích hợp vào dự án Windows hoặc thử trong Studio.
+Cập nhật 2026-12-28. [Bộ duyệt Phase và Anchor 01](reviews/2026-12-28-phase-anchor/) **chờ duyệt trước khi thử trên Roblox**. [Bàn giao mới](handoffs/2026-12-28-phase-anchor.md). [Đồng bộ Hub sau mỗi thay đổi](../../AGENTS.md#đồng-bộ-sau-mỗi-thay-đổi).
+
+[Bản thử độc lập Lavaheart P1](prototypes/lavaheart-p1/) có phân vai 50/50, chưa tích hợp vào dự án Windows hoặc thử trong Studio.
 ## Tài liệu cần đọc
 1. [AGENTS.md](AGENTS.md) — quy tắc kỹ thuật, công cụ, phạm vi và kiểm thử.
 2. [PHASE_SHIFT_GAMEPLAY_V1.md](PHASE_SHIFT_GAMEPLAY_V1.md) — baseline gameplay (6 map, 3 giao thoa, 27 thử thách dự kiến).
