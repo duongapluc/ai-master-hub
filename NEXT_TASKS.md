@@ -1,4 +1,6 @@
 # Việc cần làm tiếp — PHASE SHIFT
+- [x] Lưu bản gốc và [bản thử P1 phân vai 50/50](projects/roblox/prototypes/lavaheart-p1/). Đã kiểm tra bằng mô phỏng.
+- [ ] Ưu tiên kiểm thử riêng bản mới bằng đúng 2 client Studio. Kiểm tra vai bổ sung, không tự chọn, giữ vai khi rơi và bốc thăm khi cả hai chơi lại. Ghi phản hồi trước khi tích hợp vào RobloxGame.
 - [x] Ghi nhớ baseline gameplay mới.
 - [x] User duyệt Hybrid C+A+B cho character art direction.
 - [x] Lưu hai ảnh gốc của Phase và Anchor V1.0 tại Rift Station. Duyệt hướng tạo hình Astral Scout và Ember Nomad.
@@ -25,7 +27,7 @@
 - [x] Đã thảo luận bố cục Tide Vault, Echo Ruins và Skyforge. Đã ghi ba bổ sung Skyforge được duyệt ở gameplay §2.2 và Rift Companions.
 - [x] Duyệt và lưu toàn bộ [Verdant Paradox V1.0](projects/roblox/PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md), bao gồm cảnh nhận ra hai dấu ấn sau một nghìn năm.
 - [x] Ghi sáu ý tưởng Rift Engine, các biến thể Cốt truyện, luật mở năm kết và hai kịch bản mẫu đã duyệt trong [tài liệu Cốt truyện](projects/roblox/PHASE_SHIFT_STORY_V1.md).
-- [ ] Bước tiếp theo theo đề xuất D1/D2 — thẩm định [Lavaheart P1](projects/roblox/PHASE_SHIFT_LAVAHEART_P1_BRIEF.md), nhận diện hai vai, lựa chọn đường đi, điều kiện qua CP1 và tiêu chí thử hai người. Chốt GDD/TDD và phạm vi trước khi triển khai.
+- [ ] Tiếp tục đối chiếu D1/D2 khi thẩm định [Lavaheart P1](projects/roblox/PHASE_SHIFT_LAVAHEART_P1_BRIEF.md), nhận diện hai vai, lựa chọn đường đi, điều kiện qua CP1 và tiêu chí thử hai người. Chốt GDD/TDD và phạm vi trước khi triển khai.
 - [ ] Viết tiếp kịch bản kết 3–5 và các cảnh thay thế theo lựa chọn thực tế. Làm rõ lưu quyết định khi đổi đội, chơi lại từ mốc đặt lõi và chế độ chọn map ngoài Cốt truyện.
 - [ ] Làm rõ tỷ lệ 0,1% tính theo một loài hoặc nhóm pet, nguồn trứng và danh mục trang trí bán trực tiếp. Tách khỏi pet thành tích.
 - [ ] Khi làm chi tiết kỹ thuật Verdant Paradox, chốt điều kiện thành tích mở khóa Mini Lumina và kiểm tra hai dấu ấn xuyên suốt hành trình, kể cả sau checkpoint hoặc giao thoa.

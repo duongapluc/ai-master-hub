@@ -1,4 +1,7 @@
 # Lịch sử thay đổi liên quan hiện hành
+## 2026-12-27
+- Lưu [Lavaheart P1](projects/roblox/prototypes/lavaheart-p1/) gồm bản gốc, video xem nhẹ và bản phân vai 50/50. Cập nhật luật vào game. Đã kiểm tra tĩnh và mô phỏng, chưa chạy Studio hoặc thay đổi repo RobloxGame.
+
 ## 2026-12-26
 - Khởi tạo kho Hub riêng tư, thiết lập chia sẻ bối cảnh giữa ChatGPT và Codex, kiểm chứng truy cập bằng GitHub connector và luồng đồng bộ trước đó.
 - Bổ sung chính sách Superpowers/Caveman, quản lý tài nguyên và bảo vệ AGENTS cục bộ, giới hạn 2 client thật.

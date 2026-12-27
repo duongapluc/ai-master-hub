@@ -1,6 +1,11 @@
 # Trạng thái chung
-Cập nhật: 2026-12-26.
+Cập nhật: 2026-12-27.
 ## PHASE SHIFT
+
+**2026-12-27 · Bản thử P1 độc lập.** Đã lưu [Lavaheart Cavern](projects/roblox/prototypes/lavaheart-p1/) với phân vai ngẫu nhiên 50/50 khi đủ cặp. Máy chủ phân hai vai khác nhau. Đã kiểm tra logic và cấu trúc. Chưa tích hợp vào RobloxGame hay playtest trong Studio. Tiếp theo thử đúng hai client với bản phân vai mới.
+
+### Bối cảnh đến 2026-12-26
+
 - **DESIGN / PRE-PROTOTYPE.** Baseline gameplay đã được chủ dự án yêu cầu ghi nhớ; Hybrid C+A+B được chủ dự án duyệt. Chủ dự án yêu cầu màu trang phục đa dạng, tạo avatar miễn phí lần đầu và đề xuất trả phí chỉnh sửa về sau, cùng phản ứng môi trường nhỏ không ảnh hưởng gameplay.
 - Chi tiết tại [gameplay](projects/roblox/PHASE_SHIFT_GAMEPLAY_V1.md), [nhân vật](projects/roblox/PHASE_SHIFT_CHARACTER_DESIGN.md), [lộ trình](projects/roblox/MILESTONES.md). Đã duyệt hình mẫu Phase và Anchor V1.0 (Astral Scout và Ember Nomad) tại Rift Station. Đã lưu ba ảnh mẫu tạo nhân vật lần đầu tại mục 3 của tài liệu nhân vật, gồm Ngoại hình và hai tab Trang phục, Phụ kiện V2.0. Tủ đồ đầu tiên chỉ gồm Astral Scout và Ember Nomad. Màn hình xác nhận cuối chưa có bản duyệt. Chưa triển khai thanh toán. User đã chốt đổi miễn phí đồ/phụ kiện sở hữu/mở khóa, ECR 0,5–0,7 giây. Bổ sung [Rift Companions](projects/roblox/PHASE_SHIFT_COMPANIONS.md) (pet/mở trứng, chưa triển khai; cơ chế cosmetic đề xuất không paid random hoặc lợi thế).
 - Chưa triển khai hoặc kiểm thử PHASE SHIFT. Không tính test cũ vào tiến độ mới. Không sửa source, Git game, Studio, AGENTS.md local, hoặc máy Windows trong phiên dọn tài liệu này.

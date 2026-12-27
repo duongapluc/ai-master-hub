@@ -52,3 +52,7 @@ Chủ dự án duyệt [hình mẫu Phase và Anchor ở hai góc nhìn](project
 ## PHASE SHIFT · Trang phục và Phụ kiện V2.0 · 2026-12-26
 
 Chủ dự án duyệt [giao diện khởi đầu tại Rift Station, mục 3](projects/roblox/PHASE_SHIFT_CHARACTER_DESIGN.md). Giữ nguyên hai bộ thám hiểm Astral Scout và Ember Nomad miễn phí. Người chơi có thể ẩn hoặc hiện găng tay và túi đeo hông. Thiết bị theo vai tự trang bị. Không giới thiệu hàng trả phí trong bước tạo nhân vật. Chưa có quyết định về giá hoặc triển khai thanh toán.
+
+## PHASE SHIFT · Phân vai khi vào game · 2026-12-27
+
+Chủ dự án chốt phân vai ngẫu nhiên khi vào game. Máy chủ bốc thăm một lần cho cả cặp. Người thứ nhất có xác suất 50% nhận Phase và 50% nhận Anchor. Người thứ hai tự động nhận vai còn lại, nên xác suất của mỗi người đều là 50/50. Không có bước tự chọn vai. Trang phục vẫn tùy chọn. Xem [cách áp dụng khi chơi lại trong P1](projects/roblox/prototypes/lavaheart-p1/).

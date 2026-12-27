@@ -1,5 +1,5 @@
 # RobloxGame — PHASE SHIFT
-Cập nhật: 2026-12-26. Đây là hướng thiết kế hiện hành duy nhất, chưa triển khai/kiểm thử.
+Cập nhật 2026-12-27. [Bản thử độc lập Lavaheart P1](prototypes/lavaheart-p1/) có phân vai 50/50, chưa tích hợp vào dự án Windows hoặc thử trong Studio.
 ## Tài liệu cần đọc
 1. [AGENTS.md](AGENTS.md) — quy tắc kỹ thuật, công cụ, phạm vi và kiểm thử.
 2. [PHASE_SHIFT_GAMEPLAY_V1.md](PHASE_SHIFT_GAMEPLAY_V1.md) — baseline gameplay (6 map, 3 giao thoa, 27 thử thách dự kiến).
@@ -17,6 +17,6 @@ Xem [thiết kế nhân vật, mục 3](PHASE_SHIFT_CHARACTER_DESIGN.md) và cá
 - [Verdant Paradox V1.0](PHASE_SHIFT_VERDANT_PARADOX_DESIGN_V1.md) — chủ dự án duyệt toàn bộ thiết kế ngày 2026-12-26. Chưa triển khai hay chơi thử.
 - [Lavaheart Cavern V1.0](PHASE_SHIFT_LAVAHEART_DESIGN_V1.md) — bản đề xuất đã trình bày, chủ dự án muốn chuyển map tiếp; chưa chốt hoặc triển khai.
 ## Tiếp theo
-Hoàn thiện thiết kế avatar và phản ứng nhân vật, art direction map/lobby, GDD/TDD; sau khi chủ dự án duyệt, prototype nhỏ Lavaheart và kiểm tra trải nghiệm trước khi mở rộng.
+Hoàn thiện thiết kế avatar và phản ứng nhân vật, art direction map/lobby, GDD/TDD; kiểm tra trải nghiệm hai người trong P1 trước khi mở rộng.
 ## Phạm vi
 Hub là tài liệu; source game ở workspace riêng. Không tự sửa source, AGENTS cục bộ, Git game, Studio, cấu hình, mua hàng hoặc publish. Quy tắc đúng 2 client thật và mô phỏng 3–4 vẫn áp dụng; không yêu cầu đo RAM đến khi user yêu cầu lại.
