@@ -1,0 +1,16 @@
+QA SHA256 55645e4b3f078a679c222dd97587e320d7575cd0a14b05b88c75c4f015338fa8
+Place instances: {'MeshPart': 0, 'Motor6D': 0, 'Bone': 0, 'Humanoid': 0, 'Script': 2, 'LocalScript': 2, 'ModuleScript': 12}
+AudioIds: 16 zero, no custom asset playback
+Lava loop seconds 12.0
+WAVs checked: 16 stereo, 48 kHz PCM16, max peak dBFS -1.619
+GLB Phase joints 15 animations 1 time samples [180]
+GLB Anchor joints 16 animations 1 time samples [180]
+baseline COMPLETE
+C2_serial_drift STOP clients disagree
+C2_early_route STOP early clue
+C2_frozen_head STOP no motion 1
+C2_missing_preview_land STOP cue count Lift
+fall_no_land COMPLETE C1 fall Lift=0 Land=0
+fall_double_land COMPLETE C1 fall Lift=0 Land=2
+fall_with_lift COMPLETE C1 fall Lift=1 Land=1
+C2_missing_preview_effort COMPLETE

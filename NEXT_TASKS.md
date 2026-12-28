@@ -1,4 +1,5 @@
 # Việc cần làm tiếp — PHASE SHIFT
+- [ ] Khi chạy hai client thật, đối chiếu riêng Lift, Effort, Land và thời điểm trở về bờ. Kiểm tra dù báo COMPLETE. Xem [các trường hợp tái hiện ngoại tuyến](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client/evidence/2026-12-28-20869b5/).
 - [ ] Mở [bản QA P1 / 03](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client/) trong Studio, Server & Clients đúng 2 client, F7. Ghi báo cáo P1QA, kết thúc phiên và xác nhận Edit. Chưa đánh dấu đạt cho FPS, phát âm hay rig tùy chỉnh. [Bàn giao](projects/roblox/handoffs/2026-12-28-lavaheart-03-qa-two-client.md).
 - [ ] Xem [Lavaheart P1 / 03](projects/roblox/prototypes/lavaheart-p1/playtest-03/) và nghe từng âm khi có nền dung nham. Thử hai client trong Studio, ghi riêng FPS, P95, độ rõ của ba làn và độ khớp tiếng đáp theo [bàn giao](projects/roblox/handoffs/2026-12-28-lavaheart-playtest-03.md). Giữ map khác ngoài phạm vi.
 - [x] Duyệt và lưu [Motion 03](projects/roblox/reviews/2026-12-28-motion-03/).

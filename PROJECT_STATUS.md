@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-28.
 ## PHASE SHIFT
 
+**2026-12-28 · [Kết quả QA 20869b5](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client/evidence/2026-12-28-20869b5/) · Chưa chạy Studio.** Đã kiểm tra tệp và mô phỏng. COMPLETE có thể bỏ sót lỗi đếm âm khi rơi hoặc nhảy xem thử. Chưa đo FPS/P95. Còn 16 ID âm bằng 0 và chưa xác minh R15 tùy chỉnh.
+
 **2026-12-28 · [Kiểm thử hai client P1 / 03](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client/) · BLOCKED.** Chưa có kết nối Studio trên Windows. Đã tạo bản sao có kịch bản tự chạy sau khi vào Server & Clients. Chưa có FPS thực tế. [Bàn giao](projects/roblox/handoffs/2026-12-28-lavaheart-03-qa-two-client.md).
 
 **2026-12-28 · [Lavaheart P1 / 03](projects/roblox/prototypes/lavaheart-p1/playtest-03/) · Chờ duyệt.** Cùng lộ trình đến CP1, thêm 620 chi tiết không va chạm, 5 đèn và 9 âm mới. Mẫu Studio dùng lại hình khối 02 với góc khớp lăn 03 tại chỗ và bài nhảy mới. MP4 dựng riêng. Đã kiểm tra ngoại tuyến. Chưa đo FPS, chưa chạy hai client Studio, chưa có ID âm. [Bàn giao](projects/roblox/handoffs/2026-12-28-lavaheart-playtest-03.md).

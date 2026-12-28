@@ -1,5 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-28
+- [Kiểm tra 20869b5](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client/evidence/2026-12-28-20869b5/) bằng mô phỏng. Tái hiện trường hợp COMPLETE bỏ sót số lần phát tiếng khi rơi và thiếu Effort khi xem thử. Chưa truy cập được Studio trên Windows. Không thay đổi place.
 - Chuẩn bị [kiểm thử tự động hai client](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client/) trên bản sao P1 / 03. Năm tình huống mô phỏng đạt. Chưa khởi chạy Studio trên Windows.
 - Dựng [Lavaheart P1 / 03](projects/roblox/prototypes/lavaheart-p1/playtest-03/) chờ duyệt, thêm hai lò rèn, bọt dung nham, điểm nhấn cầu và đền, bài nhảy cùng 9 âm mới. Giữ nguyên bản 02 và Motion 03. Đã kiểm tra ngoại tuyến. Chưa chạy Studio.
 - Lưu [Motion 03](projects/roblox/reviews/2026-12-28-motion-03/) đã duyệt, gồm hai rig Blender, tám đoạn lăn sát đất, hình kiểm tra và trọn bộ MP4, ZIP. Đã ghép lại và đối chiếu SHA-256. Chưa chuyển sang R15.
