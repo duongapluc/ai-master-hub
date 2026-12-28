@@ -1,5 +1,7 @@
 # RobloxGame — PHASE SHIFT
 
+[Lavaheart P1 / 03](prototypes/lavaheart-p1/playtest-03/) · [Bàn giao](handoffs/2026-12-28-lavaheart-playtest-03.md). Bản thử mới nhất của map đầu tiên, chờ duyệt. Bộ Motion 03 đã duyệt được lưu riêng.
+
 [Motion 03](reviews/2026-12-28-motion-03/) đã duyệt. [Bàn giao](handoffs/2026-12-28-motion-03.md). Tám đoạn lăn sát đất thay các động tác lộn trên không trong mẫu nhân vật.
 
 [Bản thử map 1 P1 / 02](prototypes/lavaheart-p1/playtest-02/) · [Bàn giao kiểm thử](handoffs/2026-12-28-lavaheart-playtest-02.md). Cần thử với đúng hai client Studio.

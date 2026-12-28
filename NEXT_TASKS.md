@@ -1,8 +1,9 @@
 # Việc cần làm tiếp — PHASE SHIFT
+- [ ] Xem [Lavaheart P1 / 03](projects/roblox/prototypes/lavaheart-p1/playtest-03/) và nghe từng âm khi có nền dung nham. Thử hai client trong Studio, ghi riêng FPS, P95, độ rõ của ba làn và độ khớp tiếng đáp theo [bàn giao](projects/roblox/handoffs/2026-12-28-lavaheart-playtest-03.md). Giữ map khác ngoài phạm vi.
 - [x] Duyệt và lưu [Motion 03](projects/roblox/reviews/2026-12-28-motion-03/).
-- [ ] Ưu tiên hoàn thiện riêng Lavaheart P1 với cảnh chi tiết, dung nham sôi. Thử âm trạng thái bất lợi và nhảy có tiếng đáp. Giữ bộ 02 làm đối chứng.
+- [x] Dựng thử riêng Lavaheart P1 với cảnh chi tiết, dung nham sôi, âm trạng thái bất lợi và nhảy có tiếng đáp. Giữ bộ 02 làm đối chứng.
 - [x] Dựng [place độc lập P1 / 02](projects/roblox/prototypes/lavaheart-p1/playtest-02/) với trang phục thử, động tác, bảng đo và tín hiệu âm. Đã kiểm tra mô phỏng.
-- [ ] Mở đúng Lavaheart-P1-02.rbxlx bằng Roblox Studio. Chạy Server & Clients với 2 client, so sánh hiệu năng Mẫu 02 và Avatar, quan sát đến CP1, lưu bằng chứng theo [bàn giao](projects/roblox/handoffs/2026-12-28-lavaheart-playtest-02.md). Chưa thể xác nhận âm trong Studio khi thiếu ID.
+- [ ] Dùng Lavaheart-P1-02.rbxlx làm đối chứng trong một phiên riêng. Chạy Server & Clients với 2 client, so sánh hiệu năng Mẫu 02 và Avatar, quan sát đến CP1, lưu bằng chứng theo [bàn giao](projects/roblox/handoffs/2026-12-28-lavaheart-playtest-02.md). Chưa thể xác nhận âm trong Studio khi thiếu ID.
 - [x] Lưu [chuyển động 02 và âm thanh tách riêng](projects/roblox/reviews/2026-12-28-motion-02/) cùng kết quả kiểm tra.
 - [x] Phê duyệt toàn bộ bộ 02 tại [6d8347e2](https://github.com/duongapluc/ai-master-hub/tree/6d8347e2adaeb583cf8375a347e60c2083509449/projects/roblox/reviews/2026-12-28-motion-02/) cho thử nghiệm, gồm cả rét run và nhiễm điện.
 - [ ] Kiểm tra bảng HTML trên trình duyệt Windows.

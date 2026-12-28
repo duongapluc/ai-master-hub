@@ -1,5 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-28
+- Dựng [Lavaheart P1 / 03](projects/roblox/prototypes/lavaheart-p1/playtest-03/) chờ duyệt, thêm hai lò rèn, bọt dung nham, điểm nhấn cầu và đền, bài nhảy cùng 9 âm mới. Giữ nguyên bản 02 và Motion 03. Đã kiểm tra ngoại tuyến. Chưa chạy Studio.
 - Lưu [Motion 03](projects/roblox/reviews/2026-12-28-motion-03/) đã duyệt, gồm hai rig Blender, tám đoạn lăn sát đất, hình kiểm tra và trọn bộ MP4, ZIP. Đã ghép lại và đối chiếu SHA-256. Chưa chuyển sang R15.
 - Dựng [P1 / 02](projects/roblox/prototypes/lavaheart-p1/playtest-02/) từ bản độc lập cũ, giữ nguyên bản đối chứng. Kiểm tra 144 kịch bản, logic phiên/HUD, dữ liệu khớp và đo thời gian khung hình bằng dữ liệu tổng hợp. Chưa chạy Studio, chưa sửa kho game hoặc phát hành.
 - Chủ dự án duyệt bộ chuyển động 02 và yêu cầu bắt đầu thử map 1 trong Roblox Studio. Trạng thái này thay thế phần chờ duyệt trong bàn giao 02.
