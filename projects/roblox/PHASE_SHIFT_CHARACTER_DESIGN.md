@@ -12,7 +12,7 @@ Ngày: 2026-12-26 (Việt Nam). Thiết kế, không phải tính năng đã tri
 
 Ngày 2026-12-26, chủ dự án duyệt cặp hình tham chiếu tại Rift Station. Phase bên trái, Anchor bên phải ở cả hai góc. Đây là hình minh họa định hướng tạo hình 3D. Tại thời điểm duyệt ảnh chưa có model, rig hay kiểm thử trong Roblox Studio.
 
-**2026-12-28 · [Bộ duyệt 01](reviews/2026-12-28-phase-anchor/).** Đã có hai mẫu 3D tĩnh và bản phác chuyển động trong Blender. Mẫu 3D, trang phục thực dựng, động tác, hiệu ứng và âm thanh mới chờ chủ dự án xét duyệt. Chưa có rig R15 hoặc kiểm thử Studio.
+**2026-12-28 · [Bộ duyệt 01](reviews/2026-12-28-phase-anchor/).** Đã có hai mẫu 3D tĩnh và bản phác chuyển động trong Blender. Chủ dự án đã duyệt cả hai mẫu 3D, ngoại hình, trang phục thực dựng, động tác, hiệu ứng và âm thanh trong 9 cảnh của bộ 01 để thử trong Roblox Studio. Chưa có rig R15 hoặc kiểm thử Studio.
 
 ### Góc trước
 

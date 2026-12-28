@@ -1,6 +1,7 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-28
-- Lưu [bộ duyệt Phase và Anchor](projects/roblox/reviews/2026-12-28-phase-anchor/) với gói gốc 28 tệp chia thành ba phần, bản xem nhẹ, ảnh, âm thanh, mẫu 3D và kết quả kiểm tra. Chờ duyệt trước khi thử trên Roblox. Đã chạy lại mô phỏng P1, chưa playtest Studio.
+- Lưu [bộ duyệt Phase và Anchor](projects/roblox/reviews/2026-12-28-phase-anchor/) với gói gốc 28 tệp chia thành ba phần, bản xem nhẹ, ảnh, âm thanh, mẫu 3D và kết quả kiểm tra. Tại thời điểm lưu, bộ này còn chờ duyệt. Đã chạy lại mô phỏng P1, chưa playtest Studio.
+- Chủ dự án phê duyệt tất cả hạng mục của bộ nhân vật 01 tại [62b56f53](https://github.com/duongapluc/ai-master-hub/tree/62b56f53ca9ede813d2b65b7ace63763a7199f02/projects/roblox/reviews/2026-12-28-phase-anchor) và cho phép thử trong Roblox Studio. Cập nhật [quyết định](DECISIONS.md), trạng thái và [bàn giao](projects/roblox/handoffs/2026-12-28-phase-anchor-approved.md). Giữ nguyên tài sản gốc và kết quả kiểm tra.
 - Ghi quy tắc đồng bộ sau mỗi thay đổi trong AGENTS.md và MASTER_CONTEXT.md. Cập nhật quyết định, trạng thái, việc tiếp theo và [bàn giao](projects/roblox/handoffs/2026-12-28-phase-anchor.md).
 
 ## 2026-12-27

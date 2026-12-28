@@ -1,6 +1,6 @@
 # PHASE SHIFT · Bộ duyệt nhân vật 01
 
-**2026-12-28 · CHỜ CHỦ DỰ ÁN DUYỆT** trước khi đưa vào thử nghiệm Roblox. [Hai hình tham chiếu V1.0](../../PHASE_SHIFT_CHARACTER_DESIGN.md) đã được duyệt. Các mẫu dựng mới cần phản hồi riêng về ngoại hình và trang phục, chuyển động, hiệu ứng hình ảnh và âm thanh tương tác.
+**2026-12-28 · ĐÃ DUYỆT TOÀN BỘ ĐỂ THỬ TRONG ROBLOX STUDIO.** Chủ dự án đã duyệt [phiên bản 62b56f53](https://github.com/duongapluc/ai-master-hub/tree/62b56f53ca9ede813d2b65b7ace63763a7199f02/projects/roblox/reviews/2026-12-28-phase-anchor) của Phase và Anchor, gồm hai mẫu 3D, ngoại hình, trang phục, chuyển động, hiệu ứng hình ảnh và âm thanh tương tác của 9 cảnh bên dưới. [Hai hình tham chiếu V1.0](../../PHASE_SHIFT_CHARACTER_DESIGN.md) vẫn là cơ sở thiết kế. Chưa chạy thử trong Studio hoặc phát hành. Xem [bàn giao](../../handoffs/2026-12-28-phase-anchor-approved.md).
 
 ![Phase và Anchor](Phase-Anchor.jpg)
 
@@ -37,4 +37,4 @@ certutil -hashfile Phase-Shift-Review-Kit.zip SHA256
 - Blender đọc được hai GLB với 10.832 và 12.048 tam giác tương ứng. Kiểm tra 270 phép biến đổi trong không gian 3D đạt. Chuyển động dùng khối cứng liên kết. Chưa có rig R15, chưa kiểm tra va chạm hay chuyển thành Roblox Animation.
 - Kiểm tra mô phỏng giao diện ngoại tuyến đạt với 10 mục, tệp âm và xuất TXT. Chưa thử trên trình duyệt Windows thực tế.
 - Chạy lại [P1 độc lập](../../prototypes/lavaheart-p1/) bằng `python3 tests/verify.py`, `texlua tests/rules.lua`, `texlua tests/session.lua`. Cấu trúc đạt, 144 kịch bản phân vai và đường đi với 9.648 phép kiểm tra đạt. Mô phỏng server và HUD đạt với thử lại, thao tác cũ, CP1, phân vai, chết, người thứ 3–4 và mất kết nối.
-- Chưa tích hợp RobloxGame, chưa chạy 2 client thật, hoãn 4 client thật. Chưa đánh giá cảm giác chơi hoặc mức độ dễ nhận biết trong Studio. [Bàn giao](../../handoffs/2026-12-28-phase-anchor.md).
+- Chưa tích hợp RobloxGame, chưa chạy 2 client thật, hoãn 4 client thật. Chưa đánh giá cảm giác chơi hoặc mức độ dễ nhận biết trong Studio. [Bàn giao trước khi duyệt](../../handoffs/2026-12-28-phase-anchor.md).
