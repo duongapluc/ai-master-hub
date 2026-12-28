@@ -1,12 +1,17 @@
 # Lavaheart P1 / 03 · QA R2
 
-**2026-12-28 · Đã kiểm tra ngoại tuyến, chờ chạy trên Roblox Studio.**
+**2026-12-29 · Đã qua lượt kiểm lại trên Roblox Studio với hai client.** [Báo cáo](evidence/2026-12-29-000747-windows/REPORT.md) · [Số đo](evidence/2026-12-29-000747-windows/metrics.csv).
 
 Mở [Lavaheart-P1-03-QA-R2.rbxlx](Lavaheart-P1-03-QA-R2.rbxlx) trong Studio trên Windows. Bản này độc lập, không cần cài plugin để chạy bằng F7. Không Publish và không ghi đè dự án đang phát triển.
 
 1. Chọn **Server & Clients** với đúng **2 Clients**, nhấn **F7** một lần. Chỉ mở một phiên. Không bấm các nút trong game trong lúc chạy tự động.
 2. Kiểm tra nhãn **P1 / 03 R2**. Giữ hai cửa sổ ở cùng kích thước, tránh thu nhỏ khi đo. Mỗi client đo ba khoảng 5 giây cho mỗi chế độ MODEL và AVATAR.
 3. Sao chép kết quả trên client hoặc các dòng `[P1QA]` trong Output. Nếu có `STOP` và `INCOMPLETE`, giữ dòng lỗi đầu tiên. Các bước sau lỗi chưa được kiểm tra. Chọn **End Session** rồi kiểm tra đã trở về Edit.
+
+## Sửa model transition và QA 05
+
+- Bắt đầu đo khi cả hai client đã xác nhận chế độ sẵn sàng. Khi hết hạn chuyển MODEL, log ghi số avatar và từng model còn thiếu.
+- Gửi cùng lệnh trong hai vị trí để nhận lý do từ chối riêng. Một ca kiểm vùng chọn. Ca còn lại kiểm làn sai. Hai client phải giữ nguyên epoch, serial, chặng và bước sau từng ca.
 
 ## Quy tắc đếm trong R2
 
@@ -27,7 +32,7 @@ Ví dụ `fall C1 | Land expected=1 actual=2` cho biết C1 yêu cầu phát ti�
 - [Bản QA cũ](../qa-two-client/) và [bằng chứng trước khi sửa](../qa-two-client/evidence/2026-12-28-20869b5/) vẫn được giữ nguyên. Trong XML, chỉ hai script chẩn đoán phía client và máy chủ khác bản trước.
 - [Kết quả](results.txt) chứa cả lượt kiểm tra cũ và mới với cùng bốn đầu vào lỗi. Bản cũ bỏ sót 4/4. R2 phát hiện 4/4. Toàn bộ 35 trường hợp mô phỏng đạt kỳ vọng, gồm 33 ca phải dừng và hai ca phải hoàn tất. Không dùng dữ liệu thời gian mô phỏng để báo FPS thực.
 - Các kiểm tra bổ sung chạy trực tiếp trên mã giải ra từ bản R2, gồm Playtest, 144 kịch bản với 9.648 phép kiểm tra luật, hai mẫu có 11 đoạn mỗi mẫu, HUD và số liệu khung hình tổng hợp.
-- 16 ID âm vẫn bằng 0. COMPLETE không xác nhận người chơi nghe được âm, chất lượng hoạt ảnh hay rig tùy chỉnh. Chưa đo FPS, P95 hoặc multiplayer trong Studio. [SHA-256](SHA256SUMS).
+- 16 ID âm vẫn bằng 0. COMPLETE không xác nhận người chơi nghe được âm, chất lượng hoạt ảnh hay rig tùy chỉnh. Lượt kiểm lại có đủ 12 khoảng thực. Xem [SHA-256](SHA256SUMS) và [báo cáo Windows](evidence/2026-12-29-000747-windows/REPORT.md).
 
 ## Tái tạo
 

@@ -1,4 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
+## 2026-12-29
+- Sửa bộ QA R2 để chờ đủ hai model và phân biệt sai làn với sai vị trí. [Lượt Studio hai client](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/evidence/2026-12-29-000747-windows/REPORT.md) đạt các ca QA, có đủ 12 khoảng FPS/P95 và đã trở về Edit. Không đổi gameplay.
 ## 2026-12-28
 - Lưu [bằng chứng Windows QA R2](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/evidence/2026-12-28-234952-windows/REPORT.md) sau một lượt hai client. Kịch bản dừng ở `start C2 | model transition`. Lưu số đo HUD Mẫu 03, tái hiện QA 05 trong Luau cô lập và xác nhận Edit sau End Session.
 - Lưu [kết quả kiểm tra trước khi chạy R2](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/evidence/2026-12-28-232940-windows/REPORT.md). Đã xác minh place và tái hiện ngoại tuyến lỗi xác định nguyên nhân từ chối làn. Chưa có lượt Studio từ phiên này, không sửa game.

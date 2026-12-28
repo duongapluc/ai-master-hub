@@ -54,11 +54,15 @@ local function testClient(index)
     local function makeV(x,y,z)return {X=x,Y=y,Z=z,Magnitude=math.sqrt(x*x+y*y+z*z)}end
     local cs=qaEnv()
     local showing,reduced=true,false
+    local modelReadyAt
     local head={CFrame={}};local proxy={FindFirstChild=function()return head end}
     local bubble={Position={Y=0}}
     local myworld={Lavaheart={Boil={FindFirstChild=function()return bubble end}},
         CurrentCamera={ViewportSize=vec(800,600,0)}}
-    function myworld:FindFirstChild() if showing then return proxy end end
+    function myworld:FindFirstChild(k)
+        if showing and (k~="P1_Anchor" or not (inject("model_delay",index) or inject("model_missing",index))
+            or (modelReadyAt and t>=modelReadyAt and not inject("model_missing",index))) then return proxy end
+    end
     run.Heartbeat:Connect(function() if not reduced then bubble.Position.Y=math.sin(t*3) end end)
     -- Seed the counters to ensure that each test measures increments, not lifetime totals.
     local q={ids=0,count={Lift=5,Effort=9,Land=4},state=function()
@@ -67,7 +71,10 @@ local function testClient(index)
         if s and inject("early",index) then return setmetatable({path=1},{__index=s}) end
         return s
     end,
-        reduced=function(value)reduced=value end,model=function(value)showing=value end}
+        reduced=function(value)reduced=value end,model=function(value)
+            showing=value
+            if value and not modelReadyAt then modelReadyAt=t+6 end
+        end}
     local function cue(k) q.count[k]=(q.count[k] or 0)+1 end
     function q.preview(i)
         if not inject("frozen",index) then head.CFrame={} end
@@ -80,7 +87,21 @@ local function testClient(index)
     end
     function q.command(key,v)
         local s=snapshots[p]
+        local pos=root.Position
+        local movedForProbe=false
+        if key=="act" and s.step=="choose" and v==s.public and pos.Z<=11 then
+            if config=="bad_lane_silent" then return end
+            if config=="bad_lane_out_of_range" then
+                movedForProbe=true
+                root.Position=vec(0,3,20)
+            end
+            if config=="bad_lane_other" then
+                events[p].OnClientEvent:emit("message","unrelated message")
+                return
+            end
+        end
         remote.OnServerEvent:emit(p,key,s.epoch,s.serial,v)
+        if movedForProbe then root.Position=pos end
     end
     function h:MoveTo(to)
         schedule(.25,function()
@@ -120,14 +141,25 @@ local function testClient(index)
     local r={P1Diagnostics=c,LavaSignal=ev,Playtest=2,FrameWindow=3}
     r.WaitForChild=function(self,k)return self[k] end
     local rs=setmetatable({PreRender={Wait=function()tasks.wait(.1);return .1 end}},{__index=studio})
-    local s={ReplicatedStorage=r,Players={LocalPlayer=p},RunService=rs,UserInputService={WindowFocusReleased=sig()}}
+    local s={ReplicatedStorage=r,Players={LocalPlayer=p,GetPlayers=function()
+        local group={}
+        for _,seen in ipairs(players:GetPlayers()) do
+            local ch=seen.Character
+            local view=ch and setmetatable({IsDescendantOf=function(_,world) return world==myworld end},{__index=ch})
+            group[#group+1]={UserId=seen.UserId,Character=view}
+        end
+        return group
+    end},RunService=rs,UserInputService={WindowFocusReleased=sig()}}
     cs.game={GetService=function(_,key)return s[key] end}
     cs.require=function(k)
         if k==1 then return {GetControls=function()return {Disable=inert,Enable=inert} end} end
         if k==2 then return {qa=q} end
         return dofile("src/shared/FrameWindow.lua")
     end
-    cs.UDim2={new=inert,fromOffset=inert};cs.workspace=myworld;cs.Vector3={new=makeV,zero=vec(0,0,0)};cs.CFrame={new=cf,lookAt=cf}
+    cs.UDim2={new=inert,fromOffset=inert};cs.workspace=myworld;cs.Vector3={new=makeV,zero=vec(0,0,0)};cs.CFrame={
+        new=function(x,y,z) return {Position=Vector3.new(x,y,z)} end,
+        lookAt=function(eye) return {Position=Vector3.new(eye.X,eye.Y,eye.Z)} end,
+    }
     schedule(.08,assert(loadfile(scriptRoot.."Diagnostics.client.lua","t",cs)))
 end
 local send=remote.FireClient

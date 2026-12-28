@@ -57,5 +57,7 @@ insert(sp,'LocalScript','Diagnostics.client.lua',2)
 r.set('xmlns:xmime','http://www.w3.org/2005/05/xmlmime')
 r.set('xmlns:xsi','http://www.w3.org/2001/XMLSchema-instance')
 out=base/'Lavaheart-P1-03-QA-R2.rbxlx'
-E.ElementTree(r).write(out,encoding='utf-8',xml_declaration=False,short_empty_elements=True)
+# Keep the repository artifact byte-identical across platforms.
+xml=E.tostring(r,encoding='utf-8',xml_declaration=False,short_empty_elements=True)
+out.write_bytes(xml.replace(b'\r\n',b'\n'))
 print('QA sha256',hashlib.sha256(out.read_bytes()).hexdigest())

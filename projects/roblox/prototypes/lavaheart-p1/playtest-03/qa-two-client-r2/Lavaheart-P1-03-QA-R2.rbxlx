@@ -117472,6 +117472,14 @@ local function single(i,key,arg) return step(key,i,10,arg)[i] end
 local function sync(stage,leg,actor)
     local a=both("sync",10,{stage,leg,actor})
     assert(a[1]==a[2],"clients disagree on epoch / serial / leg / stage")
+    return a[1]
+end
+local function checkRejection(command,expected,actor,leg,before)
+    local result=both(command,22,actor)
+    local who=result[1]==expected and 1 or result[2]==expected and 2
+    assert(who and result[3-who]=="observer","QA 05 invalid rejection report | expected "..expected)
+    assert(sync("choose",leg,actor)==before,"QA 05 changed the choose state")
+    log("QA 05 | "..expected.." | C"..who.." "..actor.." | both unchanged "..before)
 end
 local function bridge(leg,fall)
     local first=leg==1 and "Phase" or "Anchor"
@@ -117479,11 +117487,10 @@ local function bridge(leg,fall)
     sync("signal",leg,first)
     both("approach")
     both("mark",8,first)
-    sync("choose",leg,second)
+    local before=sync("choose",leg,second)
     if fall then
-        both("badLane",8,second)
-        sync("choose",leg,second)
-        log("Wrong lane rejected on both clients")
+        checkRejection("badPosition","out-of-range",second,leg,before)
+        checkRejection("badLane","wrong-lane",second,leg,before)
     end
     both("choose",8,second)
     if leg==2 then
@@ -117512,7 +117519,8 @@ local function test()
         if #ps==2 and ready[ps[1]] and ready[ps[2]] then party=ps;return true end
     end,85,"start Server &amp; Clients with exactly 2 clients; verify both HUDs")
     log("Lavaheart P1 / 03 QA R2  |  two Studio clients connected")
-    local start=both("start",16)
+    log("QA revision | model readiness and QA 05")
+    local start=both("start",48)
     assert(start[1]:match("^%a+")~=start[2]:match("^%a+"),"roles are not distinct")
     log("Base avatar, not custom rig | C1 "..start[1].." | C2 "..start[2])
     sync("signal",1,"Phase")
@@ -117520,10 +117528,12 @@ local function test()
     log("Both clients | private clue fields, moving bubbles, reduced VFX")
     log("FPS / P95 ms / frames &gt;50ms  [3 x 5s per client]")
     for _,mode in ipairs({"MODEL","AVATAR"}) do
+        both("prepareMode",16,mode)
         local sample=both("measure",45,mode)
         for i,v in ipairs(sample) do log("C"..i.." "..mode.."  "..v) end
     end
-    both("model")
+    both("model",16)
+    bridge(1,true)
     local jump=both("jump",13)
     log("Jump requests | C1 "..jump[1].." | C2 "..jump[2])
     local preview=both("preview",54)
@@ -117533,7 +117543,6 @@ local function test()
     single(2,"ping","go")
     both("heard",6,"go")
     log("Wait / go | sent and received both ways")
-    bridge(1,true)
     bridge(1,false)
     bridge(2,false)
     single(1,"vote")
@@ -117543,7 +117552,7 @@ local function test()
     sync("signal",1,"Phase")
     log("Replay | two votes required, new round synchronized")
 end
-task.delay(260,function() endRun(false,"watchdog timeout") end)
+task.delay(300,function() endRun(false,"watchdog timeout") end)
 local ok,why=pcall(test)
 endRun(ok,why)
 </ProtectedString></Properties></Item></Item>
@@ -117911,23 +117920,37 @@ init()
 local run=game:GetService("RunService")
 if not run:IsStudio() or not run:IsRunning() then return end
 local rep=game:GetService("ReplicatedStorage")
-local me=game:GetService("Players").LocalPlayer
+local players=game:GetService("Players")
+local me=players.LocalPlayer
 local rpc=rep:WaitForChild("P1Diagnostics",30)
 local event=rep:WaitForChild("LavaSignal",30)
 if not rpc or not event then warn("[P1QA] missing server");return end
 local P=require(rep:WaitForChild("Playtest"))
 local Window=require(rep:WaitForChild("FrameWindow"))
 local ended,active=false,false
-local lastPing,notices=nil,0
+local lastPing,rejection
 local camera,controls,original,role,epoch
 local gui=Instance.new("ScreenGui")
 gui.Name="P1QA";gui.ResetOnSpawn=false;gui.DisplayOrder=30;gui.Parent=me:WaitForChild("PlayerGui")
 local bar=Instance.new("TextLabel");bar.Parent=gui
 bar.Position=UDim2.new(.06,0,.73,0);bar.Size=UDim2.new(.88,0,0,28)
 bar.BackgroundColor3=Color3.fromRGB(20,30,51);bar.TextColor3=Color3.fromRGB(112,249,225)
-bar.Font=Enum.Font.GothamBold;bar.TextSize=14;bar.Text="P1 / 03 R2   •   Đang chờ đủ hai client"
-event.OnClientEvent:Connect(function(key,_,value)
-    if key=="ping" then lastPing=value elseif key=="message" then notices=notices+1 end
+bar.Font=Enum.Font.GothamBold;bar.TextSize=14;bar.Text="P1 / 03 R2 FIX   •   Đang chờ đủ hai client"
+local rejectionReasons={
+    ["Chưa khớp. Đọc lại vết nứt và vòng neo."]="wrong-lane",
+    ["Đến gần mép cầu, bên trong hai cột sáng."]="out-of-range",
+}
+event.OnClientEvent:Connect(function(key,data,value)
+    if key=="ping" then
+        lastPing=value
+    elseif key=="message" and rejection and not rejection.reason then
+        local state=P.qa.state()
+        if state.epoch==rejection.epoch and state.serial==rejection.serial
+            and state.leg==rejection.leg and state.step=="choose" and state.actor==rejection.role
+            and state.role==rejection.role then
+            rejection.reason=rejectionReasons[data] or "unexpected-message"
+        end
+    end
 end)
 local function finish(text)
     if ended then return end
@@ -117938,7 +117961,7 @@ local function finish(text)
     end
     if P.qa then pcall(function() P.qa.model(true);P.qa.reduced(false) end) end
     bar.Position=UDim2.new(.04,0,.04,0);bar.Size=UDim2.new(.92,0,0,32)
-    bar.Text="P1 / 03 R2   •   Sao chép kết quả trước khi chọn End Session"
+    bar.Text="P1 / 03 R2 FIX   •   Sao chép kết quả trước khi chọn End Session"
     local scroll=Instance.new("ScrollingFrame")
     scroll.Size=UDim2.new(.92,0,.90,-34);scroll.Position=UDim2.new(.04,0,.04,34)
     scroll.BackgroundColor3=Color3.fromRGB(17,24,39);scroll.BorderSizePixel=0
@@ -117959,7 +117982,7 @@ local function waitFor(check,timeout,why)
         if check() then return end
         task.wait(.045)
     until os.clock()&gt;=limit
-    error(why)
+    error(type(why)=="function" and why() or why)
 end
 local function body()
     local c=assert(me.Character,"character unavailable")
@@ -117991,12 +118014,36 @@ end
 local function models()
     return workspace:FindFirstChild("P1_Phase"),workspace:FindFirstChild("P1_Anchor")
 end
-local function mode(on)
+local function avatarsReady(s)
+    local count=0
+    for _,p in ipairs(players:GetPlayers()) do
+        if p.UserId==s.slot1 or p.UserId==s.slot2 then
+            local character=p.Character
+            local humanoid=character and character:FindFirstChildOfClass("Humanoid")
+            if humanoid and humanoid.Health&gt;0 and character:FindFirstChild("HumanoidRootPart")
+                and character:IsDescendantOf(workspace) then
+                count=count+1
+            end
+        end
+    end
+    return count
+end
+local function verifyMode(on)
+    local phase,anchor=models()
+    if on then
+        return phase and phase:FindFirstChild("head") and anchor and anchor:FindFirstChild("head")
+    end
+    return not phase and not anchor
+end
+local function mode(on,seconds)
     P.qa.model(on)
-    waitFor(function()
-        local a,b=models()
-        return (on and a and b) or (not on and not a and not b)
-    end,4,"model transition")
+    waitFor(function() return verifyMode(on) end,seconds or 10,function()
+        local phase,anchor=models()
+        return string.format("model transition to %s | avatars=%d/2 currentCamera=%s | Phase=%s Anchor=%s",
+            on and "MODEL" or "AVATAR",avatarsReady(state()),tostring(camera==workspace.CurrentCamera),
+            phase and (phase:FindFirstChild("head") and "ready" or "no-head") or "missing",
+            anchor and (anchor:FindFirstChild("head") and "ready" or "no-head") or "missing")
+    end)
 end
 local function walk(x,d)
     local root,h=body()
@@ -118020,8 +118067,18 @@ local function op(name,i,arg)
         camera.CameraType=Enum.CameraType.Scriptable
         camera.CFrame=CFrame.lookAt(Vector3.new(0,10,32),Vector3.new(0,4,-12))
         camera.Focus=CFrame.new(0,4,-12)
-        mode(true)
-        return role.." "..h.RigType.Name.." "..P.qa.ids.."/16 IDs"
+        waitFor(function()
+            return avatarsReady(state())==2 and camera==workspace.CurrentCamera
+                and camera.CameraType==Enum.CameraType.Scriptable
+                and (camera.Focus.Position-camera.CFrame.Position).Magnitude&gt;=1
+        end,18,function()
+            return string.format("avatar/camera readiness | avatars=%d/2 currentCamera=%s",
+                avatarsReady(state()),tostring(camera==workspace.CurrentCamera))
+        end)
+        local started=os.clock()
+        mode(true,12)
+        return string.format("%s %s %d/16 IDs | avatars=2/2 models=2/2 modelWait=%.2fs",
+            role,h.RigType.Name,P.qa.ids,os.clock()-started)
     end
     local q=P.qa
     if name=="sync" then
@@ -118043,9 +118100,13 @@ local function op(name,i,arg)
         moving();q.reduced(true);task.wait(.2);local y=ball.Position.Y;task.wait(.6)
         assert(math.abs(y-ball.Position.Y)&lt;.001,"VFX toggle ignored")
         q.reduced(false);moving()
-    elseif name=="measure" then
+    elseif name=="prepareMode" then
         mode(arg=="MODEL")
+    elseif name=="measure" then
+        local modelOn=arg=="MODEL"
+        -- Both clients have reported their mode ready before the server starts this step.
         task.wait(3)
+        assert(verifyMode(modelOn),"model not ready at sample start")
         local w=Window.new()
         local result={}
         local res=camera.ViewportSize
@@ -118064,8 +118125,7 @@ local function op(name,i,arg)
             end
         end
         lost:Disconnect()
-        local a,b=models()
-        assert((arg=="MODEL" and a and b) or (arg=="AVATAR" and not a and not b),"mode changed during sample")
+        assert(verifyMode(modelOn),"mode changed during sample")
         return string.format("%dx%d ",res.X,res.Y)..table.concat(result,"  ")..(stable and "" or " resized")..(focused and "" or " focus changed")
     elseif name=="model" then mode(true)
     elseif name=="jump" then
@@ -118081,7 +118141,7 @@ local function op(name,i,arg)
         local jumpResult
         for j,k in ipairs({"Roll","Roll","Roll","Roll","Lift","Stun","Weak","Poison","Heat","Frost","Static"}) do
             if ended then return "cancelled" end
-            bar.Text="P1 / 03 R2    •    "..i.."    /    Animation "..j.." / 11"
+            bar.Text="P1 / 03 R2 FIX    •    "..i.."    /    Animation "..j.." / 11"
             local a,b=models()
             local aa,bb=a:FindFirstChild("head"),b:FindFirstChild("head")
             local ca,cb=aa.CFrame,bb.CFrame
@@ -118105,19 +118165,33 @@ local function op(name,i,arg)
         camera.CFrame=CFrame.lookAt(Vector3.new(0,19,-d+14),Vector3.new(0,0,-d-16))
         camera.Focus=CFrame.new(0,0,-d-16)
         walk(sign*2.3,d)
-    elseif name=="mark" or name=="lock" or name=="choose" or name=="badLane" then
+    elseif name=="badPosition" or name=="badLane" then
+        if state().role~=arg then return "observer" end
+        local probe=state()
+        assert(probe.actor==arg and probe.step=="choose" and probe.leg==1 and probe.public,"wrong turn for QA 05")
+        local outside=name=="badPosition"
+        if outside then walk(sign*2.3,-17) else task.wait(.26) end
+        local s=state()
+        assert(s.epoch==probe.epoch and s.serial==probe.serial,"QA 05 state changed before action")
+        local sample={epoch=s.epoch,serial=s.serial,leg=s.leg,role=s.role}
+        rejection=sample
+        q.command("act",s.public)
+        waitFor(function() return sample.reason end,3,"QA 05 no rejection")
+        rejection=nil
+        local expected=outside and "out-of-range" or "wrong-lane"
+        assert(sample.reason==expected,"QA 05 expected "..expected.." received "..sample.reason)
+        if outside then walk(sign*2.3,-4) end
+        return sample.reason
+    elseif name=="mark" or name=="lock" or name=="choose" then
         if state().role==arg then
             task.wait(.26)
             local s=state()
             assert(s.actor==s.role,"wrong turn")
             local pick
             if name=="mark" then pick=s.private
-            elseif name=="badLane" then pick=s.public
             elseif name=="lock" then pick=s.path
             else pick=6-s.public-s.private end
-            local before=notices
             q.command("act",pick)
-            if name=="badLane" then waitFor(function() return notices&gt;before end,3,"no rejection") end
         end
     elseif name=="fall" then
         waitFor(function() return state().step=="lift" end,3,"no lift")
@@ -118161,13 +118235,14 @@ rpc.OnClientEvent:Connect(function(id,name,i,arg)
     if id==-1 then finish(i);return end
     if active or ended then return end
     active=true
-    bar.Text="P1 / 03 R2    •    C"..i.."    /    "..name
+    bar.Text="P1 / 03 R2 FIX    •    C"..i.."    /    "..name
     local ok,value=pcall(op,name,i,arg)
     active=false
+    rejection=nil
     if not ended then rpc:FireServer(id,ok,tostring(value):gsub("[\r\n]"," "):sub(1,300)) end
 end)
 rpc:FireServer(0)
-task.delay(270,function() finish("Timeout. End Session and check Output.") end)
+task.delay(315,function() finish("Timeout. End Session and check Output.") end)
 </ProtectedString></Properties></Item></Item>
   </Item>
 </roblox>

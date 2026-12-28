@@ -84,6 +84,14 @@ local function single(i,key,arg) return step(key,i,10,arg)[i] end
 local function sync(stage,leg,actor)
     local a=both("sync",10,{stage,leg,actor})
     assert(a[1]==a[2],"clients disagree on epoch / serial / leg / stage")
+    return a[1]
+end
+local function checkRejection(command,expected,actor,leg,before)
+    local result=both(command,22,actor)
+    local who=result[1]==expected and 1 or result[2]==expected and 2
+    assert(who and result[3-who]=="observer","QA 05 invalid rejection report | expected "..expected)
+    assert(sync("choose",leg,actor)==before,"QA 05 changed the choose state")
+    log("QA 05 | "..expected.." | C"..who.." "..actor.." | both unchanged "..before)
 end
 local function bridge(leg,fall)
     local first=leg==1 and "Phase" or "Anchor"
@@ -91,11 +99,10 @@ local function bridge(leg,fall)
     sync("signal",leg,first)
     both("approach")
     both("mark",8,first)
-    sync("choose",leg,second)
+    local before=sync("choose",leg,second)
     if fall then
-        both("badLane",8,second)
-        sync("choose",leg,second)
-        log("Wrong lane rejected on both clients")
+        checkRejection("badPosition","out-of-range",second,leg,before)
+        checkRejection("badLane","wrong-lane",second,leg,before)
     end
     both("choose",8,second)
     if leg==2 then
@@ -124,7 +131,8 @@ local function test()
         if #ps==2 and ready[ps[1]] and ready[ps[2]] then party=ps;return true end
     end,85,"start Server & Clients with exactly 2 clients; verify both HUDs")
     log("Lavaheart P1 / 03 QA R2  |  two Studio clients connected")
-    local start=both("start",16)
+    log("QA revision | model readiness and QA 05")
+    local start=both("start",48)
     assert(start[1]:match("^%a+")~=start[2]:match("^%a+"),"roles are not distinct")
     log("Base avatar, not custom rig | C1 "..start[1].." | C2 "..start[2])
     sync("signal",1,"Phase")
@@ -132,10 +140,12 @@ local function test()
     log("Both clients | private clue fields, moving bubbles, reduced VFX")
     log("FPS / P95 ms / frames >50ms  [3 x 5s per client]")
     for _,mode in ipairs({"MODEL","AVATAR"}) do
+        both("prepareMode",16,mode)
         local sample=both("measure",45,mode)
         for i,v in ipairs(sample) do log("C"..i.." "..mode.."  "..v) end
     end
-    both("model")
+    both("model",16)
+    bridge(1,true)
     local jump=both("jump",13)
     log("Jump requests | C1 "..jump[1].." | C2 "..jump[2])
     local preview=both("preview",54)
@@ -145,7 +155,6 @@ local function test()
     single(2,"ping","go")
     both("heard",6,"go")
     log("Wait / go | sent and received both ways")
-    bridge(1,true)
     bridge(1,false)
     bridge(2,false)
     single(1,"vote")
@@ -155,6 +164,6 @@ local function test()
     sync("signal",1,"Phase")
     log("Replay | two votes required, new round synchronized")
 end
-task.delay(260,function() endRun(false,"watchdog timeout") end)
+task.delay(300,function() endRun(false,"watchdog timeout") end)
 local ok,why=pcall(test)
 endRun(ok,why)

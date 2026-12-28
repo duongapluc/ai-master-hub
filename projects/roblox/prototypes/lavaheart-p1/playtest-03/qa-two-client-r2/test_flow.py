@@ -33,7 +33,11 @@ if not args.four:
     cases["missing_report"]=["jump C2","invalid cue report"]
     cases["fall_combined"]=["fall C1","Lift expected=0 actual=1","Land expected=1 actual=2"]
     cases.update(missing=["start Server & Clients"],extra=["more than two clients"],
-        drift_2=["clients disagree"],early_2=["early clue"],frozen_2=["no motion 1"],ok=[],reversed=[])
+        drift_2=["clients disagree"],early_2=["early clue"],frozen_2=["no motion 1"],
+        model_delay_2=[],model_missing_2=["start C2", "Phase=ready Anchor=missing"],
+        bad_lane_out_of_range=["badLane", "QA 05 expected wrong-lane received out-of-range"],
+        bad_lane_other=["badLane", "QA 05 expected wrong-lane received unexpected-message"],
+        bad_lane_silent=["badLane", "QA 05 no rejection"],ok=[],reversed=[])
 failures=0
 with tempfile.TemporaryDirectory() as tmp:
     d=Path(tmp)
@@ -51,7 +55,7 @@ with tempfile.TemporaryDirectory() as tmp:
         if parts:
             success=verdict=='STOP' and 'INCOMPLETE |' in report and 'STOP |' in report and all(x in report for x in parts)
         else:
-            tokens=["C1 MODEL","C2 MODEL","C1 AVATAR","C2 AVATAR","Wrong lane rejected",
+            tokens=["C1 MODEL","C2 MODEL","C1 AVATAR","C2 AVATAR","QA 05 | out-of-range", "QA 05 | wrong-lane",
                 "reset, roles retained","two votes required","Lift=0 Effort=0 Land=1",
                 "C1 Anchor" if case=="reversed" else "C1 Phase"]
             success=verdict=='COMPLETE' and 'STOP |' not in report and all(x in report for x in tokens)

@@ -6,11 +6,11 @@ Thực hiện khi chủ dự án yêu cầu thử R2. Mục tiêu là một lư�
 
 - Gọi `list_roblox_studios` để nhận diện Studio trước khi điều khiển. Nếu không có công cụ, kiểm tra MCP cục bộ ở chế độ chỉ đọc và khả năng điều khiển giao diện Windows. Dùng phiên đăng nhập sẵn có. Nếu cần đăng nhập, để người dùng thao tác trên giao diện chính thức.
 - Đọc các quy tắc đang áp dụng trên máy và tại `main` của `duongapluc/ai-master-hub`, gồm hai AGENTS.md, trạng thái, việc tiếp theo và [bàn giao R2](../../../../../handoffs/2026-12-28-lavaheart-03-qa-r2.md). Đối chiếu [mô tả QA](../README.md) và hai script Diagnostics ở bản nguồn. Giữ nguyên cấu hình, mã game, plugin, ID tài sản và tệp làm việc của người dùng. Không Publish, không cài thêm phần mềm, không dùng Rojo để đồng bộ vào bản QA.
-- Bản nguồn cố định ở [91e6987](https://github.com/duongapluc/ai-master-hub/commit/91e698740a17ccbf4d0127c4fea1b485d22e7bf5). Tìm `Lavaheart-P1-03-QA-R2.rbxlx` trong Downloads hoặc [thư mục R2](../). Nếu thiếu hoặc sai băm, lấy blob nguyên byte từ đúng commit qua Git đã xác thực. Không dùng chuyển hướng dạng văn bản của PowerShell cho blob. Đối chiếu [SHA256SUMS](../SHA256SUMS) và giá trị dưới đây. Không mở file chưa khớp.
+- Lấy bản `Lavaheart-P1-03-QA-R2.rbxlx` và [SHA256SUMS](../SHA256SUMS) từ cùng commit. Bản trước sửa vẫn truy cập được tại [91e6987](https://github.com/duongapluc/ai-master-hub/commit/91e698740a17ccbf4d0127c4fea1b485d22e7bf5). Nếu bản cục bộ thiếu hoặc sai băm, lấy blob nguyên byte qua Git đã xác thực. Không dùng chuyển hướng dạng văn bản của PowerShell cho blob. Chỉ mở file khi băm khớp.
 - Tái sử dụng đúng cửa sổ nếu xác minh được tệp R2 trong Edit, không có sửa đổi. Không chạm vào phiên khác hoặc tài liệu chưa lưu. Chỉ mở bản sao khi chưa có R2 và chưa có lượt thử. Ví dụ PowerShell bên dưới cần `$source` là đường dẫn nguồn tuyệt đối và liên kết mở .rbxlx đã xác nhận là Roblox Studio.
 
 ```powershell
-$expected = '0c3dd3d24b502366365195ab8262c65c7ce65816e660a4cf8cac421a7ddf3a2b'
+$expected = 'cf85dfb2cea0fbceecf669ba97c32d03cef0cdf9471207956fa0a62f5d40d84f'
 if ((Get-FileHash -LiteralPath $source -Algorithm SHA256 -ErrorAction Stop).Hash -ne $expected) { throw 'QA R2 SHA-256 mismatch' }
 $work = Join-Path $env:TEMP ('Lavaheart-R2-' + [guid]::NewGuid().ToString('N'))
 New-Item -Path $work -ItemType Directory -ErrorAction Stop | Out-Null
@@ -20,7 +20,7 @@ if ((Get-FileHash -LiteralPath $copy -Algorithm SHA256 -ErrorAction Stop).Hash -
 Start-Process -FilePath $copy -ErrorAction Stop
 ```
 
-Gọi lại danh sách Studio nếu có MCP. Đối chiếu tên tệp, Edit, `Workspace.Lavaheart`, hai `P1Diagnostics03` trong `ServerScriptService` và `StarterPlayer.StarterPlayerScripts`. R1 cũng có các tên này. Kiểm tra chuỗi `Lavaheart P1 / 03 QA R2` phía server và `P1 / 03 R2` phía client trong XML đã xác minh, đồng thời kiểm tra trong Studio nếu đọc được. Nếu chưa phân biệt được cửa sổ đích, dừng trước khi phát lệnh.
+Gọi lại danh sách Studio nếu có MCP. Đối chiếu tên tệp, Edit, `Workspace.Lavaheart`, hai `P1Diagnostics03` trong `ServerScriptService` và `StarterPlayer.StarterPlayerScripts`. R1 cũng có các tên này. Kiểm tra chuỗi `QA revision | model readiness and QA 05` phía server và `P1 / 03 R2 FIX` phía client trong XML đã xác minh, đồng thời kiểm tra trong Studio nếu đọc được. Nếu chưa phân biệt được cửa sổ đích, dừng trước khi phát lệnh.
 
 ## 2. Khởi chạy duy nhất một lượt
 
@@ -28,7 +28,7 @@ Gọi lại danh sách Studio nếu có MCP. Đối chiếu tên tệp, Edit, `W
 2. Chọn đúng một đường khởi chạy có thể kiểm chứng. Dùng công cụ multiplayer hỗ trợ chỉ định đúng hai client, hoặc dùng giao diện [Server & Clients](https://create.roblox.com/docs/studio/testing-modes) → **2 Clients** → **F7 đúng một lần**. Có thể thay bằng nút **P1 / 03 × 2** nếu [plugin](../LavaheartQA.plugin.lua) đã được cấp phép, cài sẵn và xác minh đúng mã. Đường plugin dùng [StudioTestService](https://create.roblox.com/docs/reference/engine/classes/StudioTestService) và tham số có chủ đích `Lavaheart-P1-03-QA`. Không tự cài hoặc chèn plugin. Không dùng Play Solo.
 3. Nếu Codex không có công cụ phát lệnh tương ứng, nhờ chủ máy thực hiện duy nhất bước chọn Server & Clients, 2 Clients rồi F7 một lần. Khi tiếp tục, kiểm tra phiên đã mở và sử dụng mốc log ban đầu. Sau khi có bất kỳ yêu cầu khởi chạy nào, kể cả khi công cụ hết thời gian chờ, không đổi cách và không chạy lần nữa.
 4. Xác minh server, hai client phân biệt và dòng `Lavaheart P1 / 03 QA R2  |  two Studio clients connected`. Kiểm tra HUD C1 và C2 khi quan sát được. Giữ hai cửa sổ có cùng kích thước nếu có thể, hiển thị ổn định. Ghi cửa sổ có tiêu điểm. Không bấm phím điều khiển game, không thu nhỏ, đổi tiêu điểm hoặc thay đổi độ phân giải khi đang lấy mẫu.
-5. Theo dõi trực tiếp. Server đợi hai client sẵn sàng tối đa 85 giây, có bộ hẹn giờ 260 giây tính từ lúc Diagnostics chạy. Client có mốc 270 giây riêng. Không cộng ba thời hạn. Nếu không có tiến triển hoặc mất kết nối, giữ lỗi đầu và xử lý kết thúc. Đường plugin có thể tự kết thúc khoảng 2 giây sau báo cáo. Giữ cả báo cáo nhiều dòng từ plugin và dữ liệu từng client.
+5. Theo dõi trực tiếp. Server đợi hai client sẵn sàng tối đa 85 giây, có bộ hẹn giờ 300 giây tính từ lúc Diagnostics chạy. Client có mốc 315 giây riêng. Không cộng ba thời hạn. Nếu không có tiến triển hoặc mất kết nối, giữ lỗi đầu và xử lý kết thúc. Đường plugin có thể tự kết thúc khoảng 2 giây sau báo cáo. Giữ cả báo cáo nhiều dòng từ plugin và dữ liệu từng client.
 6. Luôn thu bằng chứng rồi kết thúc trong khối `finally`. Nếu phiên do tác vụ mở còn chạy, chọn **End Session**. Xác minh hai client và server thử nghiệm đã dừng, Studio chính trở lại **Edit**. Không đóng Studio chính, không ép tắt, không ghi đè, không can thiệp phiên khác. Nếu không thể tự dừng, báo ngay và yêu cầu đúng thao tác còn thiếu. Không tuyên bố Edit khi chưa quan sát được.
 
 ## 3. Phân tích lượt chạy
@@ -40,7 +40,7 @@ Theo dõi các mốc `[P1QA] BEGIN`, lỗi đầu tiên và stack trace liên qu
 | Khởi động, hiệu ứng | Hai vai Phase và Anchor khác nhau, trường gợi ý riêng, bong bóng chuyển động, chế độ giảm VFX |
 | Đo | C1 và C2, mỗi bên MODEL rồi AVATAR, chờ 3 giây mỗi chế độ, đo 3 khoảng cho mỗi chế độ, mỗi khoảng ít nhất 5 giây |
 | Nhảy thật và 11 đoạn xem thử | Cả C1 và C2. Tách lần nhảy thật và đoạn số 5. Mỗi lần cần Lift=1 Effort=1 Land=1. Theo dõi bốn hướng lăn và sáu hiệu ứng bất lợi |
-| Phối hợp | Tín hiệu chờ và đi hai chiều, từ chối làn sai, hai phía đồng bộ trạng thái |
+| Phối hợp | Tín hiệu chờ và đi hai chiều. QA 05 tách `out-of-range` và `wrong-lane`, rồi kiểm tra hai client vẫn ở cùng bước chọn sau từng ca |
 | Rơi lúc nâng cầu | Chỉ C1 rơi. Cả hai giữ vai sau reset. C1 cần Lift=0 Effort=0 Land=1. Phân biệt thiếu chạm đất sau tối đa 1,6 giây và lặp yêu cầu đáp trong 0,85 giây theo dõi tiếp |
 | Qua cầu và chơi lại | Relay chờ cả hai rồi Anchor bắt đầu, khóa đúng, CP1 yêu cầu đủ hai người, hai phiếu chơi lại và lượt mới đồng bộ |
 

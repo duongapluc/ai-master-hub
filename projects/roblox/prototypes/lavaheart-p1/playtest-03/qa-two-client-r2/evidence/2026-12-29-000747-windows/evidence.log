@@ -1,0 +1,109 @@
+Lavaheart P1 / 03 QA R2 FIX | Windows | 2026-12-29T00:07:47.3476431+07:00
+Studio 0.751.0.7511605 | one F7 | Server & Clients = 2
+Server output (UTC; single report)
+2026-12-28T17:07:56.549Z [P1][rules] PASS 144 / 9648 (simulation only)
+2026-12-28T17:08:10.260Z [P1][server] epoch=1 serial=1 leg=1 stage=signal event=reset
+2026-12-28T17:08:10.745Z [P1QA] Lavaheart P1 / 03 QA R2  |  two Studio clients connected
+2026-12-28T17:08:10.745Z [P1QA] QA revision | model readiness and QA 05
+2026-12-28T17:08:10.746Z [P1QA] BEGIN start
+2026-12-28T17:08:21.971Z [P1QA] Base avatar, not custom rig | C1 Anchor R15 0/16 IDs | avatars=2/2 models=2/2 modelWait=0.46s | C2 Phase R15 0/16 IDs | avatars=2/2 models=2/2 modelWait=11.15s
+2026-12-28T17:08:21.971Z [P1QA] BEGIN sync
+2026-12-28T17:08:22.123Z [P1QA] BEGIN fx
+2026-12-28T17:08:23.561Z [P1QA] Both clients | private clue fields, moving bubbles, reduced VFX
+2026-12-28T17:08:23.561Z [P1QA] FPS / P95 ms / frames >50ms  [3 x 5s per client]
+2026-12-28T17:08:23.561Z [P1QA] BEGIN prepareMode
+2026-12-28T17:08:23.985Z [P1QA] BEGIN measure
+2026-12-28T17:08:42.162Z [P1QA] C1 MODEL  962x646 54.2/38.7/2  45.4/43.7/7  45.6/46.8/8
+2026-12-28T17:08:42.162Z [P1QA] C2 MODEL  962x646 47.3/38.5/5  43.2/41.5/5  46.2/36.3/3
+2026-12-28T17:08:42.163Z [P1QA] BEGIN prepareMode
+2026-12-28T17:08:42.357Z [P1QA] BEGIN measure
+2026-12-28T17:09:00.540Z [P1QA] C1 AVATAR  962x646 42.9/45.8/8  35.9/63.1/22  42.4/52.5/12
+2026-12-28T17:09:00.540Z [P1QA] C2 AVATAR  962x646 43.0/42.0/3  37.4/60.5/23  38.9/55.2/12
+2026-12-28T17:09:00.541Z [P1QA] BEGIN model
+2026-12-28T17:09:00.680Z [P1QA] BEGIN sync
+2026-12-28T17:09:00.768Z [P1QA] BEGIN approach
+2026-12-28T17:09:02.141Z [P1QA] BEGIN mark
+2026-12-28T17:09:02.428Z [P1][server] epoch=1 serial=2 leg=1 stage=choose event=mark
+2026-12-28T17:09:02.430Z [P1QA] BEGIN sync
+2026-12-28T17:09:02.517Z [P1QA] BEGIN badPosition
+2026-12-28T17:09:04.647Z [P1QA] BEGIN sync
+2026-12-28T17:09:04.763Z [P1QA] QA 05 | out-of-range | C1 Anchor | both unchanged 1/2/choose/1
+2026-12-28T17:09:04.763Z [P1QA] BEGIN badLane
+2026-12-28T17:09:05.162Z [P1QA] BEGIN sync
+2026-12-28T17:09:05.249Z [P1QA] QA 05 | wrong-lane | C1 Anchor | both unchanged 1/2/choose/1
+2026-12-28T17:09:05.249Z [P1QA] BEGIN choose
+2026-12-28T17:09:05.593Z [P1][server] epoch=1 serial=3 leg=1 stage=lift event=lift
+2026-12-28T17:09:05.652Z [P1QA] BEGIN fall
+2026-12-28T17:09:06.505Z [P1][server] epoch=2 serial=4 leg=1 stage=signal event=reset
+2026-12-28T17:09:07.424Z [P1QA] BEGIN sync
+2026-12-28T17:09:07.517Z [P1QA] Fall during lift | reset, roles retained | C1 Lift=0 Effort=0 Land=1
+2026-12-28T17:09:07.517Z [P1QA] BEGIN jump
+2026-12-28T17:09:08.746Z [P1QA] Jump requests | C1 Lift=1 Effort=1 Land=1 | C2 Lift=1 Effort=1 Land=1
+2026-12-28T17:09:08.747Z [P1QA] BEGIN preview
+2026-12-28T17:09:44.190Z [P1QA] 11 previews | jump requests | C1 Lift=1 Effort=1 Land=1 | C2 Lift=1 Effort=1 Land=1
+2026-12-28T17:09:44.190Z [P1QA] BEGIN ping
+2026-12-28T17:09:44.275Z [P1QA] BEGIN heard
+2026-12-28T17:09:44.360Z [P1QA] BEGIN ping
+2026-12-28T17:09:44.439Z [P1QA] BEGIN heard
+2026-12-28T17:09:44.538Z [P1QA] Wait / go | sent and received both ways
+2026-12-28T17:09:44.538Z [P1QA] BEGIN sync
+2026-12-28T17:09:44.686Z [P1QA] BEGIN approach
+2026-12-28T17:09:46.010Z [P1QA] BEGIN mark
+2026-12-28T17:09:46.315Z [P1][server] epoch=2 serial=5 leg=1 stage=choose event=mark
+2026-12-28T17:09:46.318Z [P1QA] BEGIN sync
+2026-12-28T17:09:46.535Z [P1QA] BEGIN choose
+2026-12-28T17:09:46.854Z [P1][server] epoch=2 serial=6 leg=1 stage=lift event=lift
+2026-12-28T17:09:46.970Z [P1QA] BEGIN sync
+2026-12-28T17:09:48.289Z [P1][server] epoch=2 serial=7 leg=1 stage=walk event=walk
+2026-12-28T17:09:48.385Z [P1QA] BEGIN cross
+2026-12-28T17:09:51.506Z [P1QA] BEGIN enter
+2026-12-28T17:09:52.808Z [P1QA] BEGIN sync
+2026-12-28T17:09:52.887Z [P1QA] BEGIN enter
+2026-12-28T17:09:53.252Z [P1][server] epoch=2 serial=8 leg=2 stage=signal event=relay
+2026-12-28T17:09:53.611Z [P1QA] BEGIN sync
+2026-12-28T17:09:53.699Z [P1QA] Relay | waited for both, Anchor now starts
+2026-12-28T17:09:53.699Z [P1QA] BEGIN sync
+2026-12-28T17:09:53.799Z [P1QA] BEGIN approach
+2026-12-28T17:09:54.395Z [P1QA] BEGIN mark
+2026-12-28T17:09:54.733Z [P1][server] epoch=2 serial=9 leg=2 stage=choose event=mark
+2026-12-28T17:09:54.741Z [P1QA] BEGIN sync
+2026-12-28T17:09:54.839Z [P1QA] BEGIN choose
+2026-12-28T17:09:55.126Z [P1][server] epoch=2 serial=10 leg=2 stage=lock event=mark
+2026-12-28T17:09:55.182Z [P1QA] BEGIN sync
+2026-12-28T17:09:55.266Z [P1QA] BEGIN lock
+2026-12-28T17:09:55.568Z [P1][server] epoch=2 serial=11 leg=2 stage=lift event=lift
+2026-12-28T17:09:55.651Z [P1QA] BEGIN sync
+2026-12-28T17:09:57.003Z [P1][server] epoch=2 serial=12 leg=2 stage=walk event=walk
+2026-12-28T17:09:57.124Z [P1QA] BEGIN cross
+2026-12-28T17:10:00.975Z [P1QA] BEGIN enter
+2026-12-28T17:10:02.819Z [P1QA] BEGIN sync
+2026-12-28T17:10:02.910Z [P1QA] BEGIN enter
+2026-12-28T17:10:03.711Z [P1][server] epoch=2 serial=13 leg=2 stage=won event=won
+2026-12-28T17:10:04.111Z [P1QA] BEGIN sync
+2026-12-28T17:10:04.191Z [P1QA] CP1 | both crossed, one arrival insufficient
+2026-12-28T17:10:04.191Z [P1QA] BEGIN vote
+2026-12-28T17:10:04.289Z [P1][server] epoch=2 serial=13 leg=2 stage=won event=vote
+2026-12-28T17:10:04.290Z [P1QA] BEGIN oneVote
+2026-12-28T17:10:04.374Z [P1QA] BEGIN vote
+2026-12-28T17:10:04.483Z [P1][server] epoch=3 serial=14 leg=1 stage=signal event=reset
+2026-12-28T17:10:04.577Z [P1QA] BEGIN newRound
+2026-12-28T17:10:04.672Z [P1QA] BEGIN sync
+2026-12-28T17:10:04.756Z [P1QA] Replay | two votes required, new round synchronized
+2026-12-28T17:10:04.757Z [P1QA] COMPLETE | scripted checks only
+2026-12-28T17:10:04.757Z [P1QA] Audio playback, custom R15 and visual quality: NOT VERIFIED
+C1 measurement output (UTC)
+2026-12-28T17:08:32.597Z [P1QA] C1 MODEL n=271 dt=5.003 54.2/38.7/2
+2026-12-28T17:08:37.614Z [P1QA] C1 MODEL n=228 dt=5.018 45.4/43.7/7
+2026-12-28T17:08:42.636Z [P1QA] C1 MODEL n=229 dt=5.022 45.6/46.8/8
+2026-12-28T17:08:50.979Z [P1QA] C1 AVATAR n=216 dt=5.033 42.9/45.8/8
+2026-12-28T17:08:55.991Z [P1QA] C1 AVATAR n=180 dt=5.012 35.9/63.1/22
+2026-12-28T17:09:00.993Z [P1QA] C1 AVATAR n=212 dt=5.003 42.4/52.5/12
+C2 measurement output (UTC)
+2026-12-28T17:08:32.647Z [P1QA] C2 MODEL n=237 dt=5.009 47.3/38.5/5
+2026-12-28T17:08:37.650Z [P1QA] C2 MODEL n=216 dt=5.004 43.2/41.5/5
+2026-12-28T17:08:42.652Z [P1QA] C2 MODEL n=231 dt=5.001 46.2/36.3/3
+2026-12-28T17:08:51.028Z [P1QA] C2 AVATAR n=216 dt=5.022 43.0/42.0/3
+2026-12-28T17:08:56.056Z [P1QA] C2 AVATAR n=188 dt=5.028 37.4/60.5/23
+2026-12-28T17:09:01.094Z [P1QA] C2 AVATAR n=196 dt=5.037 38.9/55.2/12
+Closeout | End Session | server and both clients closed | fixed place Edit
+Fixed QA SHA-256 | cf85dfb2cea0fbceecf669ba97c32d03cef0cdf9471207956fa0a62f5d40d84f
