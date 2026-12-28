@@ -1,4 +1,6 @@
 # Việc cần làm tiếp — PHASE SHIFT
+- [x] Duyệt và lưu [Motion 03](projects/roblox/reviews/2026-12-28-motion-03/).
+- [ ] Ưu tiên hoàn thiện riêng Lavaheart P1 với cảnh chi tiết, dung nham sôi. Thử âm trạng thái bất lợi và nhảy có tiếng đáp. Giữ bộ 02 làm đối chứng.
 - [x] Dựng [place độc lập P1 / 02](projects/roblox/prototypes/lavaheart-p1/playtest-02/) với trang phục thử, động tác, bảng đo và tín hiệu âm. Đã kiểm tra mô phỏng.
 - [ ] Mở đúng Lavaheart-P1-02.rbxlx bằng Roblox Studio. Chạy Server & Clients với 2 client, so sánh hiệu năng Mẫu 02 và Avatar, quan sát đến CP1, lưu bằng chứng theo [bàn giao](projects/roblox/handoffs/2026-12-28-lavaheart-playtest-02.md). Chưa thể xác nhận âm trong Studio khi thiếu ID.
 - [x] Lưu [chuyển động 02 và âm thanh tách riêng](projects/roblox/reviews/2026-12-28-motion-02/) cùng kết quả kiểm tra.

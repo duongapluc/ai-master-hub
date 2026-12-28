@@ -1,5 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-28
+- Lưu [Motion 03](projects/roblox/reviews/2026-12-28-motion-03/) đã duyệt, gồm hai rig Blender, tám đoạn lăn sát đất, hình kiểm tra và trọn bộ MP4, ZIP. Đã ghép lại và đối chiếu SHA-256. Chưa chuyển sang R15.
 - Dựng [P1 / 02](projects/roblox/prototypes/lavaheart-p1/playtest-02/) từ bản độc lập cũ, giữ nguyên bản đối chứng. Kiểm tra 144 kịch bản, logic phiên/HUD, dữ liệu khớp và đo thời gian khung hình bằng dữ liệu tổng hợp. Chưa chạy Studio, chưa sửa kho game hoặc phát hành.
 - Chủ dự án duyệt bộ chuyển động 02 và yêu cầu bắt đầu thử map 1 trong Roblox Studio. Trạng thái này thay thế phần chờ duyệt trong bàn giao 02.
 - Thêm [bộ chuyển động 02](projects/roblox/reviews/2026-12-28-motion-02/) và [bàn giao](projects/roblox/handoffs/2026-12-28-motion-02.md). Mỗi nhân vật có 11 đoạn. Bảng nghe tách 30 lượt phát từ 9 map. Đã kiểm tra tệp và mô phỏng điều khiển bảng nghe. Chưa thử trên Roblox hoặc trình duyệt Windows.

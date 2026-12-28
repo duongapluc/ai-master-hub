@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-28.
 ## PHASE SHIFT
 
+**2026-12-28 · [Motion 03](projects/roblox/reviews/2026-12-28-motion-03/) đã duyệt.** Hai model chi tiết hơn, tám chuyển động lăn qua vai sát đất. Chỉ thay thế bốn hướng lộn của mỗi nhân vật ở cấp bản mẫu. Chưa tích hợp vào Studio. [Bàn giao](projects/roblox/handoffs/2026-12-28-motion-03.md).
+
 **2026-12-28 · [Lavaheart P1 / 02](projects/roblox/prototypes/lavaheart-p1/playtest-02/) · PARTIALLY VERIFIED.** Bản thử độc lập cho hai client Studio. Đã dựng và mô phỏng ngoại tuyến, chưa có số đo trên thiết bị thật. Hai client thực BLOCKED do phiên hiện tại chưa có đường điều khiển Studio trên máy Windows. Xem [bàn giao](projects/roblox/handoffs/2026-12-28-lavaheart-playtest-02.md).
 
 **2026-12-28 · [Chuyển động và âm thanh 02](projects/roblox/reviews/2026-12-28-motion-02/) đã được chủ dự án duyệt toàn bộ để thử trên map 1.** Hai GLB với 11 đoạn mỗi tệp, Blender, phim 33 giây, bảng nghe theo sự kiện cho 9 map và 20 WAV. [Bàn giao mới](projects/roblox/handoffs/2026-12-28-motion-02.md). Bộ 01 giữ nguyên phê duyệt. Chưa chạy Studio.

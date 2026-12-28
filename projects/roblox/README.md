@@ -1,5 +1,7 @@
 # RobloxGame — PHASE SHIFT
 
+[Motion 03](reviews/2026-12-28-motion-03/) đã duyệt. [Bàn giao](handoffs/2026-12-28-motion-03.md). Tám đoạn lăn sát đất thay các động tác lộn trên không trong mẫu nhân vật.
+
 [Bản thử map 1 P1 / 02](prototypes/lavaheart-p1/playtest-02/) · [Bàn giao kiểm thử](handoffs/2026-12-28-lavaheart-playtest-02.md). Cần thử với đúng hai client Studio.
 
 [Chuyển động và âm thanh 02](reviews/2026-12-28-motion-02/) đã được duyệt cho thử nghiệm. [Bàn giao 02](handoffs/2026-12-28-motion-02.md).

@@ -1,5 +1,7 @@
 # PHASE SHIFT — Nhân vật, tùy biến và phản ứng môi trường
 
+**2026-12-28 · [Motion 03](reviews/2026-12-28-motion-03/) đã duyệt.** Ưu tiên lăn qua vai, lưng và hông, thu chân và đứng lên. Hai model chỉnh tóc, áo, găng, giáp gối, đai và giày. Mẫu Blender độc lập. Giữ các chuyển động khác ở bộ 02 cho tới khi có bản mới được duyệt.
+
 **2026-12-28 · [Bộ chuyển động 02](reviews/2026-12-28-motion-02/) đã duyệt toàn bộ cho thử nghiệm.** Lộn bốn hướng dùng chung âm, nhảy và đáp có mốc riêng. Nóng có một giọt mồ hôi trên trán mỗi người. Tách phản ứng trang trí và các biểu hiện trạng thái. Chưa ấn định tác động lên gameplay.
 
 Ngày: 2026-12-26 (Việt Nam). Thiết kế, không phải tính năng đã triển khai. Nguồn: chủ dự án phê duyệt hướng Hybrid và bổ sung yêu cầu trong cuộc trao đổi này.

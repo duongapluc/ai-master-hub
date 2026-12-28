@@ -1,4 +1,8 @@
 # Các quyết định hiện hành
+## PHASE SHIFT · 2026-12-28 · [Motion 03](projects/roblox/reviews/2026-12-28-motion-03/)
+
+Chủ dự án duyệt bản lăn trước, sau, trái, phải trên mặt đất của Phase và Anchor. Giữ nguyên bộ 02 để đối chiếu. Tiếp theo chỉ làm map đầu Lavaheart, bổ sung tiếng dung nham sôi, hoàn thiện âm trạng thái bất lợi và xem động tác nhảy có tiếng tiếp đất. Bản mới cần duyệt riêng.
+
 ## Hub
 - 2026-12-28 · Chủ dự án yêu cầu lưu tệp, quyết định và kết quả sau **mỗi** thay đổi vào Master Hub, kiểm tra lại trên main và báo commit. Nếu thiếu quyền hoặc chưa xác minh được, phải báo rõ. Xem [quy trình](AGENTS.md#đồng-bộ-sau-mỗi-thay-đổi).
 - Kho GitHub private `duongapluc/ai-master-hub`, main, làm bộ nhớ chung ChatGPT/Codex; quyền theo kết nối thực tế, không lưu bí mật. User xác nhận MASTER PROJECT ở hai tài khoản.
