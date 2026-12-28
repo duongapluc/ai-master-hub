@@ -1,0 +1,9 @@
+client,mode,window,resolution,frames,seconds,fps,p95_ms,frames_gt_50ms,flags,source,window_end_utc
+C1,MODEL,1,,254,5.01,51,46.8,7,camera_focus_unknown,hud_fallback,2026-12-28T16:51:31.238Z
+C1,MODEL,2,,177,5.02,35,62.0,20,camera_focus_unknown,hud_fallback,2026-12-28T16:51:36.260Z
+C1,MODEL,3,,164,5.01,33,67.0,36,camera_focus_unknown,hud_fallback,2026-12-28T16:51:41.275Z
+C1,AVATAR,,,,,,,,not_measured,,
+C2,MODEL,1,,249,5.00,50,36.3,4,camera_focus_unknown,hud_fallback,2026-12-28T16:51:31.502Z
+C2,MODEL,2,,229,5.05,45,53.7,13,camera_focus_unknown,hud_fallback,2026-12-28T16:51:36.553Z
+C2,MODEL,3,,181,5.02,36,64.0,22,camera_focus_unknown,hud_fallback,2026-12-28T16:51:41.573Z
+C2,AVATAR,,,,,,,,not_measured,,

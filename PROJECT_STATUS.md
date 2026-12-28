@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-28.
 ## PHASE SHIFT
 
+**2026-12-28 · [Lavaheart P1 / 03 QA R2](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/evidence/2026-12-28-234952-windows/REPORT.md) · PARTIALLY VERIFIED.** Một server và đúng hai client trên Windows. Kịch bản dừng tại `start C2 | model transition`. Có sáu mẫu FPS/P95 từ HUD Mẫu 03, chưa đo AVATAR. QA 05 tái hiện trong Luau cô lập ở Edit, phiên hai client chưa tới bước đó. Đã End Session và xác nhận Edit. [Bàn giao](projects/roblox/handoffs/2026-12-28-234952-lavaheart-03-r2-windows.md).
+
 **2026-12-28 · [Lavaheart P1 / 03 QA R2](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/evidence/2026-12-28-232940-windows/REPORT.md) · BLOCKED trước khi mở Studio.** Đã xác minh SHA-256. Phiên Linux chưa truy cập được Studio trên Windows. Chưa có số đo FPS hoặc P95. Đã tái hiện ngoại tuyến lỗi badLane có thể báo đạt khi đứng sai vị trí. [Bàn giao](projects/roblox/handoffs/2026-12-28-232940-lavaheart-03-r2-preflight.md).
 
 **2026-12-28 · [Lệnh QA R2 trên Windows](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/windows/) · Sẵn sàng chạy trên máy người dùng.** Đã thử công cụ đọc log với 16 đầu vào mô phỏng. Chưa có kết quả Studio hoặc FPS/P95 thực tế. [Bàn giao](projects/roblox/handoffs/2026-12-28-lavaheart-03-qa-r2-windows.md).

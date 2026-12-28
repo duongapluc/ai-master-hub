@@ -1,0 +1,26 @@
+Lavaheart P1 / 03 QA R2 | Windows | 2026-12-28T23:49:52.6887534+07:00
+Studio 0.751.0.7511605 | one F7 | Server & Clients = 2
+Server (one report, UTC)
+2026-12-28T16:50:48.004Z [P1][rules] PASS 144 / 9648 (simulation only)
+2026-12-28T16:51:04.475Z [P1][server] epoch=1 serial=1 leg=1 stage=signal event=reset
+2026-12-28T16:51:06.179Z [P1QA] Lavaheart P1 / 03 QA R2  |  two Studio clients connected
+2026-12-28T16:51:06.179Z [P1QA] BEGIN start
+2026-12-28T16:51:12.405Z [P1QA] STOP | start C2 | P1Diagnostics03:53: model transition
+2026-12-28T16:51:12.405Z [P1QA] INCOMPLETE | see the last checkpoint
+2026-12-28T16:51:12.405Z [P1QA] Audio playback, custom R15 and visual quality: NOT VERIFIED
+C1 Phase (Studio client, UTC)
+2026-12-28T16:51:07.943Z [P1][state] role=Phase epoch=1 serial=1 leg=1 stage=signal
+2026-12-28T16:51:31.238Z [P1][client] Phase mode=MẪU 03 epoch=1 stage=signal n=254 dt=5.01 51 FPS  ·  P95 46.8 ms  ·  >50 ms: 7  ·  Âm 0/16
+2026-12-28T16:51:36.260Z [P1][client] Phase mode=MẪU 03 epoch=1 stage=signal n=177 dt=5.02 35 FPS  ·  P95 62.0 ms  ·  >50 ms: 20  ·  Âm 0/16
+2026-12-28T16:51:41.275Z [P1][client] Phase mode=MẪU 03 epoch=1 stage=signal n=164 dt=5.01 33 FPS  ·  P95 67.0 ms  ·  >50 ms: 36  ·  Âm 0/16
+C2 Anchor (Studio client, UTC)
+2026-12-28T16:51:07.095Z [P1][state] role=Anchor epoch=1 serial=1 leg=1 stage=signal
+2026-12-28T16:51:31.502Z [P1][client] Anchor mode=MẪU 03 epoch=1 stage=signal n=249 dt=5.00 50 FPS  ·  P95 36.3 ms  ·  >50 ms: 4  ·  Âm 0/16
+2026-12-28T16:51:36.553Z [P1][client] Anchor mode=MẪU 03 epoch=1 stage=signal n=229 dt=5.05 45 FPS  ·  P95 53.7 ms  ·  >50 ms: 13  ·  Âm 0/16
+2026-12-28T16:51:41.573Z [P1][client] Anchor mode=MẪU 03 epoch=1 stage=signal n=181 dt=5.02 36 FPS  ·  P95 64.0 ms  ·  >50 ms: 22  ·  Âm 0/16
+QA05 (isolated Edit Luau, Rules and server handler from verified R2)
+{"message":"Chưa khớp. Đọc lại vết nứt và vòng neo.","selectorNotices":1,"badLanePredicate":true,"bothStayChoose":true,"otherNotices":0,"case":"wrong-lane at valid pad"}
+{"message":"Đến gần mép cầu, bên trong hai cột sáng.","selectorNotices":1,"badLanePredicate":true,"bothStayChoose":true,"otherNotices":0,"case":"same lane outside pad"}
+{"message":"","selectorNotices":0,"badLanePredicate":false,"bothStayChoose":true,"otherNotices":0,"case":"no action"}
+Closeout | End Session | server and both test clients absent | QA R2 Edit only
+SHA-256 before and after | 0c3dd3d24b502366365195ab8262c65c7ce65816e660a4cf8cac421a7ddf3a2b
