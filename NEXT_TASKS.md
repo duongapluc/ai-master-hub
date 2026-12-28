@@ -1,4 +1,6 @@
 # Việc cần làm tiếp — PHASE SHIFT
+- [x] Dựng [place độc lập P1 / 02](projects/roblox/prototypes/lavaheart-p1/playtest-02/) với trang phục thử, động tác, bảng đo và tín hiệu âm. Đã kiểm tra mô phỏng.
+- [ ] Mở đúng Lavaheart-P1-02.rbxlx bằng Roblox Studio. Chạy Server & Clients với 2 client, so sánh hiệu năng Mẫu 02 và Avatar, quan sát đến CP1, lưu bằng chứng theo [bàn giao](projects/roblox/handoffs/2026-12-28-lavaheart-playtest-02.md). Chưa thể xác nhận âm trong Studio khi thiếu ID.
 - [x] Lưu [chuyển động 02 và âm thanh tách riêng](projects/roblox/reviews/2026-12-28-motion-02/) cùng kết quả kiểm tra.
 - [x] Phê duyệt toàn bộ bộ 02 tại [6d8347e2](https://github.com/duongapluc/ai-master-hub/tree/6d8347e2adaeb583cf8375a347e60c2083509449/projects/roblox/reviews/2026-12-28-motion-02/) cho thử nghiệm, gồm cả rét run và nhiễm điện.
 - [ ] Kiểm tra bảng HTML trên trình duyệt Windows.

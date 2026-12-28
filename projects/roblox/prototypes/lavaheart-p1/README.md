@@ -2,7 +2,11 @@
 
 Bản thử độc lập từ cổng Obsidian tới CP1, nhánh Giữ. Cập nhật ngày 2026-12-27. Chưa đồng bộ sang RobloxGame trên Windows hay phát hành trên Roblox.
 
-## Bản đang dùng
+## Bản thử 02 ngày 2026-12-28
+
+[Mở bản thử có mẫu 02 và bảng đo khung hình](playtest-02/). Chưa xác minh trong Studio. Bản bên dưới được giữ nguyên để đối chiếu.
+
+## Bản đối chứng ngày 2026-12-27
 
 - [Mở bản Studio](Lavaheart-P1.rbxlx) hoặc tải [bộ đầy đủ](Lavaheart-P1.zip) gồm mã nguồn, kiểm tra, mô hình Blender, năm WAV và hướng dẫn. Cần điền ID âm thanh có quyền sử dụng để nghe trong Studio.
 - [Xem video có tiếng](Lavaheart-P1.mp4). Đây là bản xem nhẹ 24 giây, 1280 × 720, giữ nguyên luồng âm thanh. Hình dựng ngoài Studio chỉ minh họa môi trường.

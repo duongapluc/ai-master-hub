@@ -1,5 +1,7 @@
 # RobloxGame — PHASE SHIFT
 
+[Bản thử map 1 P1 / 02](prototypes/lavaheart-p1/playtest-02/) · [Bàn giao kiểm thử](handoffs/2026-12-28-lavaheart-playtest-02.md). Cần thử với đúng hai client Studio.
+
 [Chuyển động và âm thanh 02](reviews/2026-12-28-motion-02/) đã được duyệt cho thử nghiệm. [Bàn giao 02](handoffs/2026-12-28-motion-02.md).
 
 Cập nhật 2026-12-28. [Bộ duyệt Phase và Anchor 01](reviews/2026-12-28-phase-anchor/) **đã được duyệt toàn bộ để thử trong Roblox Studio**. [Bàn giao sau phê duyệt](handoffs/2026-12-28-phase-anchor-approved.md). [Đồng bộ Hub sau mỗi thay đổi](../../AGENTS.md#đồng-bộ-sau-mỗi-thay-đổi).
