@@ -1,5 +1,7 @@
 # RobloxGame — PHASE SHIFT
 
+[QA R2 cho hai client](prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/) là bản kiểm thử mới nhất. Dùng R2 cho phiên Studio kế tiếp. [Kết quả và bàn giao](handoffs/2026-12-28-lavaheart-03-qa-r2.md).
+
 [Bản QA hai client](prototypes/lavaheart-p1/playtest-03/qa-two-client/) dành cho Studio. Chưa có kết quả chạy thật. [Bằng chứng ngoại tuyến](handoffs/2026-12-28-lavaheart-03-qa-two-client.md).
 
 [Lavaheart P1 / 03](prototypes/lavaheart-p1/playtest-03/) · [Bàn giao](handoffs/2026-12-28-lavaheart-playtest-03.md). Bản thử mới nhất của map đầu tiên, chờ duyệt. Bộ Motion 03 đã duyệt được lưu riêng.

@@ -1,0 +1,60 @@
+ARCHIVED QA — expected failures from four deliberately incorrect inputs
+FAIL fall_missing COMPLETE
+FAIL fall_duplicate COMPLETE
+FAIL fall_lift COMPLETE
+FAIL preview_missing_Effort_2 COMPLETE
+0/4 expectations met (synthetic only, no Studio)
+R2 — expected outcomes on the same four inputs
+PASS fall_missing STOP | fall C1 | Land expected=1 actual=0
+PASS fall_duplicate STOP | fall C1 | Land expected=1 actual=2
+PASS fall_lift STOP | fall C1 | Lift expected=0 actual=1
+PASS preview_missing_Effort_2 STOP | preview C2 | Effort expected=1 actual=0
+4/4 expectations met (synthetic only, no Studio)
+R2 — full simulated suite (includes the four inputs above)
+PASS fall_missing STOP | fall C1 | Land expected=1 actual=0
+PASS fall_duplicate STOP | fall C1 | Land expected=1 actual=2
+PASS fall_lift STOP | fall C1 | Lift expected=0 actual=1
+PASS preview_missing_Effort_2 STOP | preview C2 | Effort expected=1 actual=0
+PASS fall_late_duplicate STOP | fall C1 | Land expected=1 actual=2
+PASS fall_effort STOP | fall C1 | Effort expected=0 actual=1
+PASS preview_missing_Lift_1 STOP | preview C1 | Lift expected=1 actual=0
+PASS preview_duplicate_Lift_1 STOP | preview C1 | Lift expected=1 actual=2
+PASS jump_missing_Lift_1 STOP | jump C1 | Lift expected=1 actual=0
+PASS preview_missing_Effort_1 STOP | preview C1 | Effort expected=1 actual=0
+PASS preview_duplicate_Effort_1 STOP | preview C1 | Effort expected=1 actual=2
+PASS jump_missing_Effort_1 STOP | jump C1 | Effort expected=1 actual=0
+PASS preview_missing_Land_1 STOP | preview C1 | Land expected=1 actual=0
+PASS preview_duplicate_Land_1 STOP | preview C1 | Land expected=1 actual=2
+PASS jump_missing_Land_1 STOP | jump C1 | Land expected=1 actual=0
+PASS jump_duplicate_Land_1 STOP | jump C1 | Land expected=1 actual=2
+PASS preview_missing_Lift_2 STOP | preview C2 | Lift expected=1 actual=0
+PASS preview_duplicate_Lift_2 STOP | preview C2 | Lift expected=1 actual=2
+PASS jump_missing_Lift_2 STOP | jump C2 | Lift expected=1 actual=0
+PASS preview_duplicate_Effort_2 STOP | preview C2 | Effort expected=1 actual=2
+PASS jump_missing_Effort_2 STOP | jump C2 | Effort expected=1 actual=0
+PASS preview_missing_Land_2 STOP | preview C2 | Land expected=1 actual=0
+PASS preview_duplicate_Land_2 STOP | preview C2 | Land expected=1 actual=2
+PASS jump_missing_Land_2 STOP | jump C2 | Land expected=1 actual=0
+PASS jump_duplicate_Land_2 STOP | jump C2 | Land expected=1 actual=2
+PASS fall_no_ground STOP | fall C1 | Diagnostics.client.lua:53: return to ground not observed after fall
+PASS missing_report STOP | jump C2 | invalid cue report | expected Lift=1 Effort=1 Land=1 | received ok
+PASS fall_combined STOP | fall C1 | Lift expected=0 actual=1, Land expected=1 actual=2
+PASS missing STOP | Diagnostics.server.lua:46: start Server & Clients with exactly 2 clients; verify both HUDs
+PASS extra STOP | Diagnostics.server.lua:123: more than two clients
+PASS drift_2 STOP | Diagnostics.server.lua:86: clients disagree on epoch / serial / leg / stage
+PASS early_2 STOP | sync C2 | Diagnostics.client.lua:125: early clue
+PASS frozen_2 STOP | preview C2 | Diagnostics.client.lua:183: no motion 1
+PASS ok COMPLETE
+PASS reversed COMPLETE
+35/35 expectations met (synthetic only, no Studio)
+R2 — structure and embedded code using service doubles
+PASS QA XML and 16 scripts + plugin parse. 2 added, only Playtest and HUD wrapped. Original server unchanged.
+PASS only the two QA scripts changed vs previous QA
+PASS  144 deterministic role/route scenarios, 9648 assertions
+PASS  server + HUD service doubles, reset, stale action, CP1, role draw, death, 3rd/4th seats, disconnect
+PASS fake IDs only: Lava and Cavern loops, mute, distance, reduced motion
+PASS  server + HUD service doubles, reset, stale action, CP1, role draw, death, 3rd/4th seats, disconnect
+PASS visual doubles: 2 models, 11 clips each, 435 parts, cue counts, health, toggle, role swap, guest, cleanup
+PASS frame metrics 2 synthetic windows, sample isolation, invalid dt
+PASS embedded Playtest preview 1/1/1, jump 1/1/1, freefall + reset 0/0/1, repeated Landed ignored
+Roblox Studio / real two-client run / FPS / P95 / playback: NOT RUN
