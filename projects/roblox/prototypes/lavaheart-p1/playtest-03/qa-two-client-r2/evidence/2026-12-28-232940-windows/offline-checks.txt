@@ -1,0 +1,53 @@
+OFFLINE ONLY. These checks provide no Studio performance or gameplay evidence.
+
+Source files parsed	16
+model	A	base parts	173	gear parts	69	clips	11	frames per clip	25,25,25,25,73,25,25,25,25,25,25
+model	B	base parts	166	gear parts	27	clips	11	frames per clip	25,25,25,25,73,25,25,25,25,25,25
+
+R2 diagnostic regression. The four faults below are injected by the existing test harness.
+PASS fall_missing STOP | fall C1 | Land expected=1 actual=0
+PASS fall_duplicate STOP | fall C1 | Land expected=1 actual=2
+PASS fall_lift STOP | fall C1 | Lift expected=0 actual=1
+PASS preview_missing_Effort_2 STOP | preview C2 | Effort expected=1 actual=0
+4/4 expectations met (synthetic only, no Studio)
+
+Offline check of badLane. Only the harness adapter changes.
+ok
+PROBE actor C2
+PROBE notice: Chưa khớp. Đọc lại vết nứt và vòng neo.
+Wrong lane rejected on both clients
+COMPLETE | scripted checks only
+silent
+PROBE actor C2
+STOP | badLane C2 | ./Diagnostics.client.lua:53: no rejection
+INCOMPLETE | see the last checkpoint
+outside
+PROBE actor C2
+PROBE notice: Đến gần mép cầu, bên trong hai cột sáng.
+Wrong lane rejected on both clients
+COMPLETE | scripted checks only
+
+CSV parser tests on isolated fixtures
+test_aborted (test_read_metrics.ReadMetrics.test_aborted) ... ok
+test_invalid (test_read_metrics.ReadMetrics.test_invalid) ... ok
+test_partial (test_read_metrics.ReadMetrics.test_partial) ... ok
+test_same_windows_count_twice_but_summary_once (test_read_metrics.ReadMetrics.test_same_windows_count_twice_but_summary_once) ... ok
+test_summary_only_and_incomplete (test_read_metrics.ReadMetrics.test_summary_only_and_incomplete) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+
+Input validation with a preflight log containing no Studio measurements
+usage: read_metrics.py [-h] input output
+read_metrics.py: error: expected a single R2 report, check for missing or mirrored logs
+exit=2
+No CSV created.
+
+Source and harness checksums
+0c3dd3d24b502366365195ab8262c65c7ce65816e660a4cf8cac421a7ddf3a2b  Lavaheart-P1-03-QA-R2.rbxlx
+3088554cfc48a0e56d2e81b3867b1503b1fd4d3397048013f8f8857d8b3843c6  harness.lua
+f8be9c7fa16771cec830ea67591672b1c1134db3bf8684a7cd1801337729c3b9  test_flow.py
+087d1cc386c7c7cb9cba1ba5a99f45e82021eaeb604953a9013836a59e84ca0b  Lavaheart-P1/tests/session.lua
+886981b8b06ba3171fdfd2abbb772c41f2efede6118692aa4c8538cc3e809dd0  windows/read_metrics.py

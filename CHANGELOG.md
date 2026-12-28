@@ -1,5 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-28
+- Lưu [kết quả kiểm tra trước khi chạy R2](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/evidence/2026-12-28-232940-windows/REPORT.md). Đã xác minh place và tái hiện ngoại tuyến lỗi xác định nguyên nhân từ chối làn. Chưa có lượt Studio từ phiên này, không sửa game.
 - Thêm [quy trình Codex trên Windows](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/windows/) và công cụ đọc log cho Lavaheart P1 / 03 QA R2. Đã kiểm tra bằng dữ liệu mô phỏng. Chờ lượt Studio với đúng hai client.
 - [QA R2 cho Lavaheart P1 / 03](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/) phát hiện đủ bốn lỗi đếm tín hiệu từng bị bỏ sót. 35/35 trường hợp mô phỏng đạt kỳ vọng. Giữ bản QA cũ và chờ chạy Studio.
 - [Kiểm tra 20869b5](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client/evidence/2026-12-28-20869b5/) bằng mô phỏng. Tái hiện trường hợp COMPLETE bỏ sót số lần phát tiếng khi rơi và thiếu Effort khi xem thử. Chưa truy cập được Studio trên Windows. Không thay đổi place.

@@ -1,0 +1,29 @@
+2026-12-28 23:29:40 +07:00  |  Lavaheart P1 / 03 QA R2  |  Windows target
+Scope: environment and repository only. No Studio session log.
+GitHub repo: duongapluc/ai-master-hub
+Repository snapshot: 003cd44ccfcba7cda226470097d41c825c1e71b7
+Branches: main
+Recursive tree: 165 entries, truncated=false
+R2 evidence directory at snapshot: absent
+Commit history under R2 evidence at snapshot: empty
+Open pull requests: 0
+Actions runs: 0
+Execution host: Linux
+Roblox Studio plugin in directory: installed, enabled
+list_roblox_studios in this session: not exposed, not called
+codex mcp list on this host: No MCP servers configured yet.
+Windows desktop control on this host: unavailable
+Windows Studio and Quick Connect state: not observed
+Game revision: 91e698740a17ccbf4d0127c4fea1b485d22e7bf5
+Download: GitHub file content, base64 decoded
+File: Lavaheart-P1-03-QA-R2.rbxlx
+Bytes: 4950743
+Git blob: 061c1dfc88d7a2b2b6b8ae728fb5acd218d9efa6
+SHA-256: 0c3dd3d24b502366365195ab8262c65c7ce65816e660a4cf8cac421a7ddf3a2b
+Match to SHA256SUMS and existing QA R2 copy: yes
+Embedded Diagnostics client and server source matched repository: yes
+Launch commands sent: 0
+Clients launched by this session: 0
+Windows clients, window focus, test state, Studio version and Edit confirmation: unknown
+Runtime frame samples received: none
+Result: BLOCKED before Studio. No publish, no game changes.
