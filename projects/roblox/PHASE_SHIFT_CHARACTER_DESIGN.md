@@ -1,6 +1,6 @@
 # PHASE SHIFT — Nhân vật, tùy biến và phản ứng môi trường
 
-**2026-12-28 · [Bộ chuyển động 02](reviews/2026-12-28-motion-02/) chờ duyệt.** Lộn bốn hướng dùng chung âm, nhảy và đáp có mốc riêng. Nóng có một giọt mồ hôi trên trán mỗi người. Tách phản ứng trang trí và các biểu hiện trạng thái. Chưa ấn định tác động lên gameplay.
+**2026-12-28 · [Bộ chuyển động 02](reviews/2026-12-28-motion-02/) đã duyệt toàn bộ cho thử nghiệm.** Lộn bốn hướng dùng chung âm, nhảy và đáp có mốc riêng. Nóng có một giọt mồ hôi trên trán mỗi người. Tách phản ứng trang trí và các biểu hiện trạng thái. Chưa ấn định tác động lên gameplay.
 
 Ngày: 2026-12-26 (Việt Nam). Thiết kế, không phải tính năng đã triển khai. Nguồn: chủ dự án phê duyệt hướng Hybrid và bổ sung yêu cầu trong cuộc trao đổi này.
 

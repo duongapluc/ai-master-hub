@@ -1,5 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-28
+- Chủ dự án duyệt bộ chuyển động 02 và yêu cầu bắt đầu thử map 1 trong Roblox Studio. Trạng thái này thay thế phần chờ duyệt trong bàn giao 02.
 - Thêm [bộ chuyển động 02](projects/roblox/reviews/2026-12-28-motion-02/) và [bàn giao](projects/roblox/handoffs/2026-12-28-motion-02.md). Mỗi nhân vật có 11 đoạn. Bảng nghe tách 30 lượt phát từ 9 map. Đã kiểm tra tệp và mô phỏng điều khiển bảng nghe. Chưa thử trên Roblox hoặc trình duyệt Windows.
 - Lưu [bộ duyệt Phase và Anchor](projects/roblox/reviews/2026-12-28-phase-anchor/) với gói gốc 28 tệp chia thành ba phần, bản xem nhẹ, ảnh, âm thanh, mẫu 3D và kết quả kiểm tra. Tại thời điểm lưu, bộ này còn chờ duyệt. Đã chạy lại mô phỏng P1, chưa playtest Studio.
 - Chủ dự án phê duyệt tất cả hạng mục của bộ nhân vật 01 tại [62b56f53](https://github.com/duongapluc/ai-master-hub/tree/62b56f53ca9ede813d2b65b7ace63763a7199f02/projects/roblox/reviews/2026-12-28-phase-anchor) và cho phép thử trong Roblox Studio. Cập nhật [quyết định](DECISIONS.md), trạng thái và [bàn giao](projects/roblox/handoffs/2026-12-28-phase-anchor-approved.md). Giữ nguyên tài sản gốc và kết quả kiểm tra.

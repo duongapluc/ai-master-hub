@@ -1,6 +1,7 @@
 # Việc cần làm tiếp — PHASE SHIFT
 - [x] Lưu [chuyển động 02 và âm thanh tách riêng](projects/roblox/reviews/2026-12-28-motion-02/) cùng kết quả kiểm tra.
-- [ ] Xét duyệt 4 hướng lộn, nhảy, phản ứng trạng thái, VFX và âm mới của bộ 02 trước khi đưa chúng vào Roblox. Kiểm tra bảng HTML trên trình duyệt Windows. Giữ phạm vi thử nghiệm bộ 01 đã duyệt.
+- [x] Phê duyệt toàn bộ bộ 02 tại [6d8347e2](https://github.com/duongapluc/ai-master-hub/tree/6d8347e2adaeb583cf8375a347e60c2083509449/projects/roblox/reviews/2026-12-28-motion-02/) cho thử nghiệm, gồm cả rét run và nhiễm điện.
+- [ ] Kiểm tra bảng HTML trên trình duyệt Windows.
 - [x] Lưu bản gốc và [bản thử P1 phân vai 50/50](projects/roblox/prototypes/lavaheart-p1/). Đã kiểm tra bằng mô phỏng.
 - [x] Lưu [bộ duyệt nhân vật 01 và kết quả kiểm tra](projects/roblox/reviews/2026-12-28-phase-anchor/).
 - [x] Chủ dự án đã duyệt tất cả hạng mục của [bộ 01 tại 62b56f53](https://github.com/duongapluc/ai-master-hub/tree/62b56f53ca9ede813d2b65b7ace63763a7199f02/projects/roblox/reviews/2026-12-28-phase-anchor) và cho phép thử trong Roblox Studio ngày 2026-12-28.

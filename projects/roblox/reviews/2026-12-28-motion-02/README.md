@@ -1,6 +1,6 @@
 # PHASE SHIFT · Chuyển động và âm thanh 02
 
-**2026-12-28 · Chờ duyệt.** Bản 02 dùng lại tạo hình [bộ 01](../2026-12-28-phase-anchor/) đã duyệt. Phạm vi mới gồm chuyển động, VFX trạng thái và các âm minh họa. Chưa chạy trong Roblox Studio.
+**2026-12-28 · Chủ dự án đã duyệt toàn bộ để thử trong Roblox Studio.** Bản 02 dùng lại tạo hình [bộ 01](../2026-12-28-phase-anchor/) đã duyệt. Phạm vi mới gồm chuyển động, VFX trạng thái và các âm minh họa. Chưa chạy trong Roblox Studio.
 
 ## Xem và nghe
 

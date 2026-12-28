@@ -1,6 +1,6 @@
 # RobloxGame — PHASE SHIFT
 
-[Chuyển động và âm thanh 02](reviews/2026-12-28-motion-02/) đang chờ duyệt. [Bàn giao 02](handoffs/2026-12-28-motion-02.md).
+[Chuyển động và âm thanh 02](reviews/2026-12-28-motion-02/) đã được duyệt cho thử nghiệm. [Bàn giao 02](handoffs/2026-12-28-motion-02.md).
 
 Cập nhật 2026-12-28. [Bộ duyệt Phase và Anchor 01](reviews/2026-12-28-phase-anchor/) **đã được duyệt toàn bộ để thử trong Roblox Studio**. [Bàn giao sau phê duyệt](handoffs/2026-12-28-phase-anchor-approved.md). [Đồng bộ Hub sau mỗi thay đổi](../../AGENTS.md#đồng-bộ-sau-mỗi-thay-đổi).
 
