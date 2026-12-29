@@ -1,0 +1,18 @@
+{
+  "sha256": "1be3dbb5d3d50a25208adc08bbab832e283a8093cb2e882e463bd3b0e5579e4d",
+  "input_sha256": "09ef4b2ad4ea834c4c999368313f1a71c4dcbc01d16aa841132845bb2e4470b2",
+  "crystal_prisms": 238,
+  "veins": 6,
+  "rock_cluster_roots": 48,
+  "paths": {
+    "south_gate_from_anchor": 81,
+    "inside_grotto_between_doors": 114,
+    "north_gate_to_anchor": 81,
+    "rift_alcove_approach": 69
+  },
+  "walkability_samples": 345,
+  "prior_object_frame_states": 1014,
+  "return_doors": 2,
+  "middle_partition_samples": 9,
+  "default_frame": 204
+}

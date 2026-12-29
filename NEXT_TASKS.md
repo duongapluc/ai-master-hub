@@ -1,9 +1,10 @@
 # Việc cần làm tiếp — PHASE SHIFT
+- [x] Nâng Crystal Grotto, kiểm hai cửa và tuyến đến bia Rift trong [Blender](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-06-crystal-grotto/README.md).
 - [x] Chỉnh hình học thác lava, bảng màu hồ và vỏ đá nguội theo ảnh mẫu trong [Blender](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-05-lava-spillways/README.md).
 - [x] Nâng phòng van Anchor và hành lang Phase, kiểm hoạt ảnh van, nước và hơi trong [Blender](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-04-galleries/README.md).
 - [x] Tạo chi tiết vòm và hiệu ứng giọt nước, gợn lan, chuyển động trên ống hồi theo [bản Blender](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-03-cave-seepage/README.md).
 - [x] Nâng phần hình ảnh của khoang magma và CP2 trong [Cooling Sanctum](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-02-volcanic-art/README.md).
-- [ ] Tiếp tục nâng nhánh tinh thể và cửa nối CP1 theo [bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-cooling-sanctum-volcanic-art.md).
+- [ ] Tiếp tục nâng cửa nối CP1 theo [bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-cooling-sanctum-volcanic-art.md).
 - [x] Dựng và kiểm cảnh Blender thử thách 2 [Cooling Sanctum](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-01/README.md).
 - [ ] Duyệt tuyến Phase/Anchor, khả năng hiểu đồng hồ và bố cục nhánh Crystal Grotto trước khi chốt phạm vi thử nghiệm Roblox. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-cooling-sanctum.md).
 - [x] Dựng, render và đối chiếu [dung nham Lavaheart P1 trong Blender](projects/roblox/prototypes/lavaheart-p1/playtest-03/blender-kilauea/README.md).
