@@ -1,0 +1,44 @@
+{
+  "sha256": "1eb9c5ca7d8d401ecb5e2fba71f5a5bc3e28d89e0564178ac992e14b545faf02",
+  "baseline_sha256": "f5a4cd5df3b0500d3f63989c2e58afe030106891dd4c57859d037cd62ee63e96",
+  "walkable_floor_samples": 1260,
+  "continuous_clearance_rays": 35,
+  "clear_width": 6.3,
+  "clear_height": 4.25,
+  "path_world_x": [
+    18.2,
+    95.0
+  ],
+  "floor_height_range": [
+    0.047,
+    0.123
+  ],
+  "preserved_object_frame_records": 546,
+  "checked_frames": [
+    84,
+    103,
+    157,
+    204,
+    239,
+    280
+  ],
+  "light_positions_x": [
+    22.0,
+    33.400001525878906,
+    45.0,
+    56.79999923706055,
+    68.5999984741211,
+    80.4000015258789,
+    89.9000015258789
+  ],
+  "light_colors_r_minus_b": [
+    0.927,
+    0.812,
+    0.5,
+    -0.1,
+    -0.63,
+    -0.8,
+    -0.82
+  ],
+  "default_frame": 204
+}
