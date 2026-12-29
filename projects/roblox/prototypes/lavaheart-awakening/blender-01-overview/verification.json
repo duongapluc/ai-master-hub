@@ -1,0 +1,63 @@
+{
+  "input_sha256": "4441012a176bc3ad84a4eb23bd860da6d1f415e36bb2e04719b11eec18ed70e3",
+  "sha256": "0123d2a3d0700062f28fab33e3032a17af43b9659da53bbe62497de8bac112e3",
+  "existing_cp2_records": 335,
+  "preserved_frames": [
+    84,
+    157,
+    204,
+    239,
+    280
+  ],
+  "cp2_open_clearance_rays": 9,
+  "walkway_sample_count": 513,
+  "walkway_height_max_deviation": {
+    "cp2_join": 0.012,
+    "shared_first": 0.0,
+    "long_1_1": 0,
+    "long_1_2": 0.367,
+    "long_1_3": 0.065,
+    "long_2_1": 0.0,
+    "long_2_2": 0.0,
+    "long_2_3": 0.065,
+    "long_3_1": 0,
+    "long_3_2": 0.0,
+    "long_3_3": 0,
+    "long_4_1": 0,
+    "long_4_2": 0.0,
+    "long_4_3": 0,
+    "shortcut_approach": 0,
+    "shortcut_exit": 0.0,
+    "shortcut_level_arrival": 0,
+    "last_ascent": 0.0,
+    "ancient_lookout": 0.253
+  },
+  "team_lift_samples": {
+    "397": {
+      "lift_z": 8.4,
+      "lava_z": 4.42
+    },
+    "426": {
+      "lift_z": 15.451,
+      "lava_z": 14.1
+    },
+    "448": {
+      "lift_z": 20.8,
+      "lava_z": 10.99
+    }
+  },
+  "refuge_levels": [
+    8.4,
+    17.8,
+    25.4,
+    32.5
+  ],
+  "warning_frames": [
+    333,
+    402,
+    464
+  ],
+  "dual_exit_storyboard": true,
+  "verified_in": "Blender 5.3.1",
+  "default_frame": 352
+}

@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-29.
 ## PHASE SHIFT
 
+**2026-12-29 · [Lavaheart · The Awakening](projects/roblox/prototypes/lavaheart-awakening/blender-01-overview/README.md) · Bản tổng quan Blender thử thách 3.** Nối CP2 tới cổng thoát qua hai tuyến lên cao và các tầng nghỉ. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-the-awakening-overview.md).
+
 **2026-12-29 · [Cooling Sanctum · Hành lang CP1](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-07-cp1-passage/README.md) · Đã dựng và kiểm trong Blender.** Vách basalt, mạch khoáng và ánh sáng chuyển ấm sang lạnh trên tuyến vào. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-cp1-passage.md).
 
 **2026-12-29 · [Cooling Sanctum · Crystal Grotto](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-06-crystal-grotto/README.md) · Đã dựng và kiểm trong Blender.** Tinh thể có chân bám trong mạch basalt, ánh lava nhẹ, hai đường về Anchor. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-crystal-grotto.md).
