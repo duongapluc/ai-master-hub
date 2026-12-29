@@ -1,0 +1,44 @@
+{
+  "frame": 204,
+  "objects": 989,
+  "batches": [
+    {
+      "name": "Corridor_stone_01",
+      "vertices": 1790,
+      "triangles": 2850
+    },
+    {
+      "name": "Galleries_stone_02",
+      "vertices": 2288,
+      "triangles": 2749
+    },
+    {
+      "name": "CP2_stone_03",
+      "vertices": 1427,
+      "triangles": 2049
+    },
+    {
+      "name": "Crossing_stone_04",
+      "vertices": 1288,
+      "triangles": 1699
+    },
+    {
+      "name": "Rift_stone_05",
+      "vertices": 1548,
+      "triangles": 2100
+    },
+    {
+      "name": "Lava_lava_06",
+      "vertices": 822,
+      "triangles": 1449
+    },
+    {
+      "name": "Upgrade_stone_07",
+      "vertices": 1142,
+      "triangles": 1884
+    }
+  ],
+  "triangles": 14780,
+  "source_triangles": 87190,
+  "blender_art_batch_count": 5
+}

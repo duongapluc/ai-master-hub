@@ -1,0 +1,9 @@
+scene,role,samples,seconds,fps,p95_frame_ms,viewport_width,viewport_height
+Corridor,Phase,1,5.1012,0.20,16.70,1091,646
+Corridor,Anchor,340,5.0125,67.83,29.90,962,646
+Overload,Phase,156,5.0118,31.13,49.66,962,646
+Overload,Anchor,243,5.0149,48.46,47.17,962,646
+CP2,Phase,175,5.0068,34.95,44.62,962,646
+CP2,Anchor,263,5.0096,52.50,42.09,962,646
+CP2Active,Anchor,236,5.0318,46.90,46.32,962,646
+CP2Active,Phase,227,5.0009,45.39,48.94,962,646

@@ -1,0 +1,14 @@
+RULES PASS 3 layouts, valve gates, CP2 presence, health and attempt
+CONNECTED exactly=2
+ART,Phase,7,7,7,14780
+ART,Anchor,7,7,7,14780
+PASS bridge dry-collider 0 of 5 before locks and CP2 gate blocks
+PASS concurrent pre-CP2 fall gives one reset and both return to CP1 with roles retained
+PASS clue visible to Phase only until intentional ping
+PASS wrong valve warns red on both clients then vents and retries in place
+PASS correct valve with Phase near coolant opens five real bridge colliders
+PASS two real characters cross with bridge collision
+PASS Phase then Anchor with no overlap does not confirm CP2
+PASS simultaneous live pair confirms CP2 and releases gate
+PASS respawn at CP2 after confirmation
+COMPLETE two-client gameplay QA; press K in each focused client for the CP2Active measurement

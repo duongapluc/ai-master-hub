@@ -1,4 +1,6 @@
 # Việc cần làm tiếp — PHASE SHIFT
+
+- [x] Dựng [Cooling Sanctum Roblox 01](projects/roblox/prototypes/lavaheart-cooling-sanctum/roblox-01/README.md) và kiểm collider, CP2, hồi sinh, FPS với đúng 2 client. [Kết quả](projects/roblox/prototypes/lavaheart-cooling-sanctum/roblox-01/REPORT.md).
 - [x] Dựng [tổng quan The Awakening](projects/roblox/prototypes/lavaheart-awakening/blender-01-overview/README.md) từ CP2 tới cổng thoát trong Blender.
 - [ ] Duyệt nhịp lava, chỗ nghỉ, lựa chọn đường và thang nâng hai người trong The Awakening. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-the-awakening-overview.md).
 - [x] Nâng và kiểm dấu mốc thị giác, mặt sàn và khoảng trống trên [hành lang CP1](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-07-cp1-passage/README.md).

@@ -1,4 +1,8 @@
 # Các quyết định hiện hành
+
+## PHASE SHIFT · 2026-12-30 · Cooling Sanctum Roblox 01
+
+Chủ dự án duyệt bản thử Roblox độc lập từ Blender gồm van A/B/C, collider và CP2. Dùng đúng hai client Studio và giữ phạm vi chạy cục bộ. [Bản thử và QA](projects/roblox/prototypes/lavaheart-cooling-sanctum/roblox-01/README.md).
 ## PHASE SHIFT · 2026-12-29 · R15 Motion 03
 
 Chủ dự án duyệt rig Phase và Anchor, kiểm tra bốn hướng lăn theo từng khung và chỉnh tiếp đất trên bản Lavaheart P1 độc lập. Giới hạn đúng hai client Studio. Không sửa gameplay hoặc Publish. [Bàn giao kiểm thử](projects/roblox/handoffs/2026-12-29-lavaheart-r15-roll-contact.md).

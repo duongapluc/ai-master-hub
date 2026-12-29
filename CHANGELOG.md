@@ -1,4 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
+## 2026-12-30
+- [Cooling Sanctum · Roblox 01](projects/roblox/prototypes/lavaheart-cooling-sanctum/roblox-01/README.md) có place độc lập, van A/B/C, art Blender cho Studio, đèn dẫn đường và QA hai client. Mẫu FPS/P95 và kiểm tra collider, CP2 nằm trong báo cáo.
 ## 2026-12-29
 - [Cooling Sanctum · Nâng hình ảnh low-poly](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-08-low-poly-upgrade/README.md) bổ sung sương, vân đá, chi tiết hang và tín hiệu van A/B/C. Lưu Blender, FBX, kiểm tra tuyến CP1 và đặc tả hiệu ứng CP2.
 - [The Awakening](projects/roblox/prototypes/lavaheart-awakening/blender-01-overview/README.md) có bản tổng quan Blender với cửa nối CP2, hai đường lên cao, thang nâng, tầng nghỉ, Gác đá cổ và cổng cuối.
