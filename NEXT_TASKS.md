@@ -1,4 +1,5 @@
 # Việc cần làm tiếp — PHASE SHIFT
+- [x] Chỉnh hình học thác lava, bảng màu hồ và vỏ đá nguội theo ảnh mẫu trong [Blender](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-05-lava-spillways/README.md).
 - [x] Nâng phòng van Anchor và hành lang Phase, kiểm hoạt ảnh van, nước và hơi trong [Blender](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-04-galleries/README.md).
 - [x] Tạo chi tiết vòm và hiệu ứng giọt nước, gợn lan, chuyển động trên ống hồi theo [bản Blender](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-03-cave-seepage/README.md).
 - [x] Nâng phần hình ảnh của khoang magma và CP2 trong [Cooling Sanctum](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-02-volcanic-art/README.md).

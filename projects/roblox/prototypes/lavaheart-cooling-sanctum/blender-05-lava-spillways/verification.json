@@ -1,0 +1,43 @@
+{
+  "input_sha256": "67ad6fdfc93c94333374c9d669ce09ee5732ed66b18e2b138ea3361cae4920fb",
+  "sha256": "09ef4b2ad4ea834c4c999368313f1a71c4dcbc01d16aa841132845bb2e4470b2",
+  "fall_geometry": [
+    {
+      "fall": 1,
+      "height": 17.67,
+      "lateral_drift": 0.217,
+      "lip_contact_samples": 30,
+      "pool_contact_frames": [
+        145,
+        204,
+        280
+      ]
+    },
+    {
+      "fall": 2,
+      "height": 14.73,
+      "lateral_drift": 0.217,
+      "lip_contact_samples": 30,
+      "pool_contact_frames": [
+        145,
+        204,
+        280
+      ]
+    }
+  ],
+  "original_object_frame_records": 1494,
+  "checked_frames": [
+    84,
+    103,
+    126,
+    145,
+    157,
+    177,
+    204,
+    239,
+    280
+  ],
+  "lake_level_plates": 48,
+  "clearance_samples": 20,
+  "default_frame": 204
+}

@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-29.
 ## PHASE SHIFT
 
+**2026-12-29 · [Cooling Sanctum · Thác lava qua gờ basalt](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-05-lava-spillways/README.md) · Đã dựng và kiểm trong Blender.** Hai thác đổ từ miệng đá gần thẳng xuống hồ, với khe nóng và các mảng vỏ nguội. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-lava-spillways.md).
+
 **2026-12-29 · [Cooling Sanctum · Phòng van và hành lang Phase](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-04-galleries/README.md) · Đã dựng và kiểm trong Blender.** Cả bánh van xoay, có cửa quan sát nước, hiệu ứng hơi xả và vách basalt ướt. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-anchor-phase-galleries.md).
 
 **2026-12-29 · [Cooling Sanctum · Vòm hang và giọt nước](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-03-cave-seepage/README.md) · Đã dựng và kiểm trong Blender.** Thêm nước rỉ, gợn va chạm và chuyển động dọc ống hồi. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-cave-seepage.md).
