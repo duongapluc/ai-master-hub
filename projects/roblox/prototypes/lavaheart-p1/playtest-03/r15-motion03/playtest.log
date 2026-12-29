@@ -1,0 +1,142 @@
+Lavaheart P1 | Motion 03 R15 | Windows | 2026-12-29
+First attempt | dynamic GLB | one server, two Studio clients | ended
+2026-12-29T05:30:51.747Z [P1QA] STOP | start C1 | ReplicatedStorage.Playtest:87: visual layer unavailable
+2026-12-29T05:30:51.747Z [P1QA] INCOMPLETE | see the last checkpoint
+2026-12-29T05:30:41.889Z Warning: [R15] Visual fallback: ReplicatedStorage.Showcase:34: R15 editable mesh budget
+2026-12-29T05:30:39.981Z Warning: [R15] Visual fallback: ReplicatedStorage.Showcase:34: R15 editable mesh budget
+Second attempt | GLB-derived rig | one server, two Studio clients | filtered output (UTC)
+2026-12-29T05:35:34.784Z [P1][rules] PASS 144 / 9648 (simulation only)
+2026-12-29T05:35:52.613Z [P1QA] Lavaheart P1 / 03 QA R2  |  two Studio clients connected
+2026-12-29T05:35:52.613Z [P1QA] R15 Motion 03 revision | custom appearance, unchanged gameplay
+2026-12-29T05:35:52.613Z [P1QA] BEGIN start
+2026-12-29T05:35:53.887Z [P1][server] epoch=1 serial=1 leg=1 stage=signal event=reset
+2026-12-29T05:36:04.283Z [P1QA] Base avatar, not custom rig | C1 Phase R15 0/16 IDs | avatars=2/2 models=2/2 modelWait=0.17s | C2 Anchor R15 0/16 IDs | avatars=2/2 models=2/2 modelWait=10.11s
+2026-12-29T05:36:04.283Z [P1QA] BEGIN sync
+2026-12-29T05:36:06.494Z [P1QA] BEGIN rigStructure
+2026-12-29T05:36:07.004Z [P1QA] R15 custom segments and mounts | C1 P1_Phase=15/285 P1_Anchor=15/270 | C2 P1_Phase=15/285 P1_Anchor=15/270
+2026-12-29T05:36:07.006Z [P1QA] BEGIN rigWalk
+2026-12-29T05:36:07.525Z [P1QA] R15 native stride | C1 walk 4.40 studs | skin offset 0.000 | speed 16 | C2 walk 4.14 studs | skin offset 0.000 | speed 16
+2026-12-29T05:36:07.526Z [P1QA] BEGIN fx
+2026-12-29T05:36:08.961Z [P1QA] Both clients | private clue fields, moving bubbles, reduced VFX
+2026-12-29T05:36:08.962Z [P1QA] FPS / P95 ms / frames >50ms  [3 x 5s per client]
+2026-12-29T05:36:08.962Z [P1QA] BEGIN prepareMode
+2026-12-29T05:36:09.103Z [P1QA] BEGIN measure
+2026-12-29T05:36:27.196Z [P1QA] C1 MODEL  962x646 47.4/46.6/7  45.1/48.9/10  45.0/48.8/9
+2026-12-29T05:36:27.196Z [P1QA] C2 MODEL  962x646 28.1/52.4/13  29.2/51.3/11  29.0/55.1/14
+2026-12-29T05:36:27.196Z [P1QA] BEGIN prepareMode
+2026-12-29T05:36:27.311Z [P1QA] BEGIN measure
+2026-12-29T05:36:45.499Z [P1QA] C1 AVATAR  962x646 41.0/57.8/17  41.3/54.5/16  39.8/57.7/25
+2026-12-29T05:36:45.499Z [P1QA] C2 AVATAR  962x646 25.5/63.3/21  27.9/54.3/14  26.0/63.3/20
+2026-12-29T05:36:45.500Z [P1QA] BEGIN model
+2026-12-29T05:36:45.621Z [P1QA] BEGIN sync
+2026-12-29T05:36:45.719Z [P1QA] BEGIN approach
+2026-12-29T05:36:46.676Z [P1QA] BEGIN mark
+2026-12-29T05:36:47.000Z [P1][server] epoch=1 serial=2 leg=1 stage=choose event=mark
+2026-12-29T05:36:47.074Z [P1QA] BEGIN sync
+2026-12-29T05:36:47.172Z [P1QA] BEGIN badPosition
+2026-12-29T05:36:49.505Z [P1QA] BEGIN sync
+2026-12-29T05:36:49.618Z [P1QA] QA 05 | out-of-range | C2 Anchor | both unchanged 1/2/choose/1
+2026-12-29T05:36:49.618Z [P1QA] BEGIN badLane
+2026-12-29T05:36:50.081Z [P1QA] BEGIN sync
+2026-12-29T05:36:50.231Z [P1QA] QA 05 | wrong-lane | C2 Anchor | both unchanged 1/2/choose/1
+2026-12-29T05:36:50.232Z [P1QA] BEGIN choose
+2026-12-29T05:36:50.573Z [P1][server] epoch=1 serial=3 leg=1 stage=lift event=lift
+2026-12-29T05:36:50.574Z [P1QA] BEGIN fall
+2026-12-29T05:36:51.408Z [P1][server] epoch=2 serial=4 leg=1 stage=signal event=reset
+2026-12-29T05:36:52.392Z [P1QA] BEGIN sync
+2026-12-29T05:36:52.474Z [P1QA] Fall during lift | reset, roles retained | C1 Lift=0 Effort=0 Land=1
+2026-12-29T05:36:52.474Z [P1QA] BEGIN jump
+2026-12-29T05:36:53.870Z [P1QA] Jump requests | C1 Lift=1 Effort=1 Land=1 | C2 Lift=1 Effort=1 Land=1
+2026-12-29T05:36:53.871Z [P1QA] BEGIN preview
+2026-12-29T05:37:29.443Z [P1QA] 11 previews | jump requests | C1 Lift=1 Effort=1 Land=1 | C2 Lift=1 Effort=1 Land=1
+2026-12-29T05:37:29.444Z [P1QA] BEGIN ping
+2026-12-29T05:37:29.538Z [P1QA] BEGIN heard
+2026-12-29T05:37:29.620Z [P1QA] BEGIN ping
+2026-12-29T05:37:29.710Z [P1QA] BEGIN heard
+2026-12-29T05:37:29.799Z [P1QA] Wait / go | sent and received both ways
+2026-12-29T05:37:29.799Z [P1QA] BEGIN sync
+2026-12-29T05:37:29.881Z [P1QA] BEGIN approach
+2026-12-29T05:37:31.162Z [P1QA] BEGIN mark
+2026-12-29T05:37:31.454Z [P1][server] epoch=2 serial=5 leg=1 stage=choose event=mark
+2026-12-29T05:37:31.503Z [P1QA] BEGIN sync
+2026-12-29T05:37:31.624Z [P1QA] BEGIN choose
+2026-12-29T05:37:31.912Z [P1][server] epoch=2 serial=6 leg=1 stage=lift event=lift
+2026-12-29T05:37:31.958Z [P1QA] BEGIN sync
+2026-12-29T05:37:33.312Z [P1][server] epoch=2 serial=7 leg=1 stage=walk event=walk
+2026-12-29T05:37:33.446Z [P1QA] BEGIN cross
+2026-12-29T05:37:36.565Z [P1QA] BEGIN enter
+2026-12-29T05:37:37.898Z [P1QA] BEGIN sync
+2026-12-29T05:37:37.990Z [P1QA] BEGIN enter
+2026-12-29T05:37:38.364Z [P1][server] epoch=2 serial=8 leg=2 stage=signal event=relay
+2026-12-29T05:37:38.748Z [P1QA] BEGIN sync
+2026-12-29T05:37:38.831Z [P1QA] Relay | waited for both, Anchor now starts
+2026-12-29T05:37:38.831Z [P1QA] BEGIN rigHeat
+2026-12-29T05:37:39.197Z [P1QA] R15 natural Relay heat | C1 Phase 0.682 s / Anchor 0.683 s | speed 16 health 100 | C2 Phase 0.669 s / Anchor 0.669 s | speed 16 health 100
+2026-12-29T05:37:39.197Z [P1QA] BEGIN sync
+2026-12-29T05:37:39.285Z [P1QA] BEGIN approach
+2026-12-29T05:37:39.892Z [P1QA] BEGIN mark
+2026-12-29T05:37:40.189Z [P1][server] epoch=2 serial=9 leg=2 stage=choose event=mark
+2026-12-29T05:37:40.254Z [P1QA] BEGIN sync
+2026-12-29T05:37:40.347Z [P1QA] BEGIN choose
+2026-12-29T05:37:40.710Z [P1][server] epoch=2 serial=10 leg=2 stage=lock event=mark
+2026-12-29T05:37:40.711Z [P1QA] BEGIN sync
+2026-12-29T05:37:40.795Z [P1QA] BEGIN lock
+2026-12-29T05:37:41.137Z [P1][server] epoch=2 serial=11 leg=2 stage=lift event=lift
+2026-12-29T05:37:41.138Z [P1QA] BEGIN sync
+2026-12-29T05:37:42.555Z [P1][server] epoch=2 serial=12 leg=2 stage=walk event=walk
+2026-12-29T05:37:42.643Z [P1QA] BEGIN cross
+2026-12-29T05:37:46.308Z [P1QA] BEGIN enter
+2026-12-29T05:37:48.039Z [P1QA] BEGIN sync
+2026-12-29T05:37:48.121Z [P1QA] BEGIN enter
+2026-12-29T05:37:48.829Z [P1][server] epoch=2 serial=13 leg=2 stage=won event=won
+2026-12-29T05:37:49.357Z [P1QA] BEGIN sync
+2026-12-29T05:37:49.446Z [P1QA] CP1 | both crossed, one arrival insufficient
+2026-12-29T05:37:49.446Z [P1QA] BEGIN vote
+2026-12-29T05:37:49.533Z [P1][server] epoch=2 serial=13 leg=2 stage=won event=vote
+2026-12-29T05:37:49.535Z [P1QA] BEGIN oneVote
+2026-12-29T05:37:49.620Z [P1QA] BEGIN vote
+2026-12-29T05:37:49.689Z [P1][server] epoch=3 serial=14 leg=1 stage=signal event=reset
+2026-12-29T05:37:49.718Z [P1QA] BEGIN newRound
+2026-12-29T05:37:49.893Z [P1QA] BEGIN sync
+2026-12-29T05:37:49.976Z [P1QA] Replay | two votes required, new round synchronized
+2026-12-29T05:37:49.976Z [P1QA] COMPLETE | scripted checks only
+2026-12-29T05:37:49.977Z [P1QA] Audio playback and subjective visual quality: NOT VERIFIED
+2026-12-29T05:38:25.140Z [P1][server] epoch=4 serial=15 leg=1 stage=wait event=reset
+2026-12-29T05:38:25.140Z [P1][server] epoch=5 serial=16 leg=1 stage=wait event=reset
+Client C2
+2026-12-29T05:36:17.296Z [P1QA] C2 MODEL n=141 dt=5.018 28.1/52.4/13
+2026-12-29T05:36:22.325Z [P1QA] C2 MODEL n=147 dt=5.028 29.2/51.3/11
+2026-12-29T05:36:27.326Z [P1QA] C2 MODEL n=145 dt=5.002 29.0/55.1/14
+2026-12-29T05:36:35.578Z [P1QA] C2 AVATAR n=129 dt=5.050 25.5/63.3/21
+2026-12-29T05:36:40.589Z [P1QA] C2 AVATAR n=140 dt=5.013 27.9/54.3/14
+2026-12-29T05:36:45.625Z [P1QA] C2 AVATAR n=131 dt=5.033 26.0/63.3/20
+2026-12-29T05:36:54.126Z [P1][local demo] Lộn trước
+2026-12-29T05:36:57.366Z [P1][local demo] Lộn sau
+2026-12-29T05:37:00.581Z [P1][local demo] Lộn trái
+2026-12-29T05:37:03.806Z [P1][local demo] Lộn phải
+2026-12-29T05:37:07.044Z [P1][local demo] Nhảy
+2026-12-29T05:37:10.309Z [P1][local demo] Choáng
+2026-12-29T05:37:13.545Z [P1][local demo] Suy yếu
+2026-12-29T05:37:16.746Z [P1][local demo] Nhiễm độc
+2026-12-29T05:37:19.960Z [P1][local demo] Quá nóng
+2026-12-29T05:37:23.164Z [P1][local demo] Rét run
+2026-12-29T05:37:26.379Z [P1][local demo] Nhiễm điện
+Client C1
+2026-12-29T05:36:17.331Z [P1QA] C1 MODEL n=237 dt=5.001 47.4/46.6/7
+2026-12-29T05:36:22.338Z [P1QA] C1 MODEL n=226 dt=5.006 45.1/48.9/10
+2026-12-29T05:36:27.355Z [P1QA] C1 MODEL n=226 dt=5.018 45.0/48.8/9
+2026-12-29T05:36:35.513Z [P1QA] C1 AVATAR n=205 dt=5.000 41.0/57.8/17
+2026-12-29T05:36:40.529Z [P1QA] C1 AVATAR n=207 dt=5.017 41.3/54.5/16
+2026-12-29T05:36:45.557Z [P1QA] C1 AVATAR n=200 dt=5.027 39.8/57.7/25
+2026-12-29T05:36:54.107Z [P1][local demo] Lộn trước
+2026-12-29T05:36:57.347Z [P1][local demo] Lộn sau
+2026-12-29T05:37:00.579Z [P1][local demo] Lộn trái
+2026-12-29T05:37:03.800Z [P1][local demo] Lộn phải
+2026-12-29T05:37:07.053Z [P1][local demo] Nhảy
+2026-12-29T05:37:10.266Z [P1][local demo] Choáng
+2026-12-29T05:37:13.456Z [P1][local demo] Suy yếu
+2026-12-29T05:37:16.673Z [P1][local demo] Nhiễm độc
+2026-12-29T05:37:19.873Z [P1][local demo] Quá nóng
+2026-12-29T05:37:23.106Z [P1][local demo] Rét run
+2026-12-29T05:37:26.326Z [P1][local demo] Nhiễm điện
+End Session | server and two client windows closed | R15 Lite place Edit

@@ -2,6 +2,10 @@
 Cập nhật: 2026-12-29.
 ## PHASE SHIFT
 
+**2026-12-29 · [Lavaheart P1 · Roll Contact R15](projects/roblox/prototypes/lavaheart-p1/playtest-03/r15-roll-contact/REPORT.md) · PASS kiểm tra tiếp đất.** Phase và Anchor qua bốn hướng lăn với 2.304 phép đo trên hai client, hở sàn 0,009–0,024 stud. P1 hoàn tất kịch bản và đã trở về Edit. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-r15-roll-contact.md).
+
+**2026-12-29 · [Motion 03 R15 Lite](projects/roblox/prototypes/lavaheart-p1/playtest-03/r15-motion03/PLAYTEST.md) · PASS theo kịch bản.** Rig 15 phần mỗi nhân vật, đi, nhảy, lăn xem thử và Relay trên đúng hai client. Bản lưới động vướng giới hạn EditableMesh trên hai client. Bản Lite dùng hình khối gắn vào thân R15.
+
 **2026-12-29 · [Lavaheart P1 / 03 QA R2, bản sửa](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/evidence/2026-12-29-000747-windows/REPORT.md) · PASS trong phạm vi QA.** Một phiên hai client. C2 đủ model sau 11,15 giây. QA 05 phân biệt ngoài vùng với sai làn. Đủ 12 khoảng FPS/P95, kịch bản hoàn tất và đã xác nhận Edit. [Bàn giao](projects/roblox/handoffs/2026-12-29-000747-lavaheart-03-r2-fix.md).
 
 **2026-12-28 · [Lavaheart P1 / 03 QA R2](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/evidence/2026-12-28-234952-windows/REPORT.md) · PARTIALLY VERIFIED.** Một server và đúng hai client trên Windows. Kịch bản dừng tại `start C2 | model transition`. Có sáu mẫu FPS/P95 từ HUD Mẫu 03, chưa đo AVATAR. QA 05 tái hiện trong Luau cô lập ở Edit, phiên hai client chưa tới bước đó. Đã End Session và xác nhận Edit. [Bàn giao](projects/roblox/handoffs/2026-12-28-234952-lavaheart-03-r2-windows.md).

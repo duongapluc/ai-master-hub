@@ -1,4 +1,8 @@
 # Các quyết định hiện hành
+## PHASE SHIFT · 2026-12-29 · R15 Motion 03
+
+Chủ dự án duyệt rig Phase và Anchor, kiểm tra bốn hướng lăn theo từng khung và chỉnh tiếp đất trên bản Lavaheart P1 độc lập. Giới hạn đúng hai client Studio. Không sửa gameplay hoặc Publish. [Bàn giao kiểm thử](projects/roblox/handoffs/2026-12-29-lavaheart-r15-roll-contact.md).
+
 ## PHASE SHIFT · 2026-12-28 · [Motion 03](projects/roblox/reviews/2026-12-28-motion-03/)
 
 Chủ dự án duyệt bản lăn trước, sau, trái, phải trên mặt đất của Phase và Anchor. Giữ nguyên bộ 02 để đối chiếu. Tiếp theo chỉ làm map đầu Lavaheart, bổ sung tiếng dung nham sôi, hoàn thiện âm trạng thái bất lợi và xem động tác nhảy có tiếng tiếp đất. Bản mới cần duyệt riêng.

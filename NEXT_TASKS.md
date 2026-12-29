@@ -1,4 +1,5 @@
 # Việc cần làm tiếp — PHASE SHIFT
+- [x] Kiểm từng khung bốn hướng lăn trên hai client Studio. Xem [bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-r15-roll-contact.md).
 - [x] Hoàn thành [kiểm tra trước khi chạy và thu lượt R2 trên Windows](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/evidence/2026-12-28-234952-windows/REPORT.md). Một phiên, đúng hai client, đã End Session và xác nhận Edit.
 - [x] Sửa và kiểm lại C2 model transition và QA 05 trong [lượt hai client](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/evidence/2026-12-29-000747-windows/REPORT.md). Đã lưu 12 khoảng MODEL/AVATAR, log và xác nhận Edit. Âm, rig tùy chỉnh, chất lượng tạo dáng và reconnect đúng UserId còn chờ kiểm chứng.
 - [x] Sửa bốn trường hợp bị bỏ sót khi đếm Lift, Effort và Land. Đã đối chiếu bản cũ và R2 bằng [cùng đầu vào mô phỏng](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/results.txt).
@@ -14,7 +15,8 @@
 - [x] Lưu [bộ duyệt nhân vật 01 và kết quả kiểm tra](projects/roblox/reviews/2026-12-28-phase-anchor/).
 - [x] Chủ dự án đã duyệt tất cả hạng mục của [bộ 01 tại 62b56f53](https://github.com/duongapluc/ai-master-hub/tree/62b56f53ca9ede813d2b65b7ace63763a7199f02/projects/roblox/reviews/2026-12-28-phase-anchor) và cho phép thử trong Roblox Studio ngày 2026-12-28.
 - [ ] Kiểm thử riêng bản P1 phân vai hiện có bằng đúng 2 client Studio, giữ nguyên tài sản của P1. Kiểm tra vai bổ sung, không tự chọn, giữ vai khi rơi và bốc thăm khi cả hai chơi lại. Ghi phản hồi trước khi tích hợp vào RobloxGame.
-- [ ] Chuẩn bị rig R15 và chuyển động của hai nhân vật trên bản thử riêng cho Lavaheart P1. Dựng lại VFX và gắn âm thanh theo bản duyệt. Đối chiếu cả hai màn hình với video mẫu, kiểm tra nhận diện vai, va chạm, quyền điều khiển và đồng bộ. Ghi kết quả vào Hub theo [bàn giao](projects/roblox/handoffs/2026-12-28-phase-anchor-approved.md).
+- [x] Kiểm thử [rig R15 Motion 03 Lite](projects/roblox/prototypes/lavaheart-p1/playtest-03/r15-motion03/PLAYTEST.md) trong Lavaheart P1. Đã xác minh đi, nhảy và phản ứng nóng.
+- [ ] Còn chờ kiểm thử âm thực tế sau khi có ID và phản hồi của chủ dự án về chất lượng tạo dáng. Reconnect đúng UserId sau CP1 giữ BLOCKED.
 - [x] Ghi nhớ baseline gameplay mới.
 - [x] User duyệt Hybrid C+A+B cho character art direction.
 - [x] Lưu hai ảnh gốc của Phase và Anchor V1.0 tại Rift Station. Duyệt hướng tạo hình Astral Scout và Ember Nomad.
