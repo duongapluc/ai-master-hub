@@ -1,4 +1,6 @@
 # Việc cần làm tiếp — PHASE SHIFT
+- [x] Dựng, render và đối chiếu [dung nham Lavaheart P1 trong Blender](projects/roblox/prototypes/lavaheart-p1/playtest-03/blender-kilauea/README.md).
+- [ ] Duyệt hình ảnh dòng dung nham trong Blender trước khi xác định phạm vi cho bản Roblox. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-kilauea-blender.md).
 - [x] Kiểm từng khung bốn hướng lăn trên hai client Studio. Xem [bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-r15-roll-contact.md).
 - [x] Hoàn thành [kiểm tra trước khi chạy và thu lượt R2 trên Windows](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/evidence/2026-12-28-234952-windows/REPORT.md). Một phiên, đúng hai client, đã End Session và xác nhận Edit.
 - [x] Sửa và kiểm lại C2 model transition và QA 05 trong [lượt hai client](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/evidence/2026-12-29-000747-windows/REPORT.md). Đã lưu 12 khoảng MODEL/AVATAR, log và xác nhận Edit. Âm, rig tùy chỉnh, chất lượng tạo dáng và reconnect đúng UserId còn chờ kiểm chứng.

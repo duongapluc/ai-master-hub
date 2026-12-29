@@ -1,0 +1,16 @@
+{
+  "source_sha256": "f1bcf6dfee3ae7c7a631798dea8fb039f09a747ac7bc6b10e5dcbf898ee5558d",
+  "blend_sha256": "1ff7ee162875e37402f8ed7023982e704119b8d1b624ed88139f1d7e8fba27e0",
+  "objects_checked": 1018,
+  "layout_frames": [
+    1,
+    145,
+    289,
+    575
+  ],
+  "river_faces": 24960,
+  "source_match": true,
+  "shader_motion_verified": true,
+  "raft_motion_verified": true,
+  "external_assets": false
+}

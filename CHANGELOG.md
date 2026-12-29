@@ -1,5 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-29
+- [Dung nham Kīlauea trong Blender](projects/roblox/prototypes/lavaheart-p1/playtest-03/blender-kilauea/README.md) bổ sung vỏ basalt chuyển động, hai lòng chảy và sáu thác trong cảnh gốc Lavaheart P1. Lưu tệp Blender, render và kiểm tra bảo toàn bố cục.
 - [Motion 03 R15 Lite](projects/roblox/prototypes/lavaheart-p1/playtest-03/r15-motion03/PLAYTEST.md) đạt lượt thử hai client. Lưu tệp dựng, bản Studio và log.
 - [Roll Contact R15](projects/roblox/prototypes/lavaheart-p1/playtest-03/r15-roll-contact/REPORT.md) bổ sung 144 khung gốc mỗi hướng và kiểm 2.304 phép đo trong Studio. Xác nhận Edit sau lượt cuối và lưu bàn giao.
 - Sửa bộ QA R2 để chờ đủ hai model và phân biệt sai làn với sai vị trí. [Lượt Studio hai client](projects/roblox/prototypes/lavaheart-p1/playtest-03/qa-two-client-r2/evidence/2026-12-29-000747-windows/REPORT.md) đạt các ca QA, có đủ 12 khoảng FPS/P95 và đã trở về Edit. Không đổi gameplay.
