@@ -1,5 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-29
+- [Cooling Sanctum · Hành lang CP1](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-07-cp1-passage/README.md) có vân basalt, mạch khoáng, lintel và bảy nhịp chuyển ánh sáng từ cam tới xanh.
 - [Cooling Sanctum · Crystal Grotto](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-06-crystal-grotto/README.md) có tinh thể mọc theo mạch basalt, ánh lava hắt từ cửa và hai đường kiểm chứng quay về Anchor.
 - [Cooling Sanctum · Thác và mặt hồ lava](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-05-lava-spillways/README.md) dùng hai miệng chảy có gờ basalt, phần rơi gần thẳng và khe dung nham sáng xen với vỏ nguội.
 - [Cooling Sanctum · Hai hành lang](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-04-galleries/README.md) bổ sung bánh van xoay, đồng hồ áp suất chuyển động, ống quan sát dòng nước, hơi xả cục bộ và vách basalt ướt.

@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-29.
 ## PHASE SHIFT
 
+**2026-12-29 · [Cooling Sanctum · Hành lang CP1](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-07-cp1-passage/README.md) · Đã dựng và kiểm trong Blender.** Vách basalt, mạch khoáng và ánh sáng chuyển ấm sang lạnh trên tuyến vào. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-cp1-passage.md).
+
 **2026-12-29 · [Cooling Sanctum · Crystal Grotto](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-06-crystal-grotto/README.md) · Đã dựng và kiểm trong Blender.** Tinh thể có chân bám trong mạch basalt, ánh lava nhẹ, hai đường về Anchor. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-crystal-grotto.md).
 
 **2026-12-29 · [Cooling Sanctum · Thác lava qua gờ basalt](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-05-lava-spillways/README.md) · Đã dựng và kiểm trong Blender.** Hai thác đổ từ miệng đá gần thẳng xuống hồ, với khe nóng và các mảng vỏ nguội. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-lava-spillways.md).
