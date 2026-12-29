@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-29.
 ## PHASE SHIFT
 
+**2026-12-29 · [Lavaheart · Cooling Sanctum](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-01/README.md) · Bản dựng Blender thử thách 2.** Nối CP1 qua hai phòng vai, khoang làm nguội và CP2. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-cooling-sanctum.md).
+
 **2026-12-29 · [Lavaheart P1 · Dung nham Kīlauea](projects/roblox/prototypes/lavaheart-p1/playtest-03/blender-kilauea/README.md) · Đã dựng và kiểm trong Blender.** Bản chỉnh dùng hai lòng chảy dưới cầu, vỏ basalt và thác theo mẫu dung nham thật. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-kilauea-blender.md).
 
 **2026-12-29 · [Lavaheart P1 · Roll Contact R15](projects/roblox/prototypes/lavaheart-p1/playtest-03/r15-roll-contact/REPORT.md) · PASS kiểm tra tiếp đất.** Phase và Anchor qua bốn hướng lăn với 2.304 phép đo trên hai client, hở sàn 0,009–0,024 stud. P1 hoàn tất kịch bản và đã trở về Edit. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-r15-roll-contact.md).

@@ -1,4 +1,6 @@
 # Việc cần làm tiếp — PHASE SHIFT
+- [x] Dựng và kiểm cảnh Blender thử thách 2 [Cooling Sanctum](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-01/README.md).
+- [ ] Duyệt tuyến Phase/Anchor, khả năng hiểu đồng hồ và bố cục nhánh Crystal Grotto trước khi chốt phạm vi thử nghiệm Roblox. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-cooling-sanctum.md).
 - [x] Dựng, render và đối chiếu [dung nham Lavaheart P1 trong Blender](projects/roblox/prototypes/lavaheart-p1/playtest-03/blender-kilauea/README.md).
 - [ ] Duyệt hình ảnh dòng dung nham trong Blender trước khi xác định phạm vi cho bản Roblox. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-kilauea-blender.md).
 - [x] Kiểm từng khung bốn hướng lăn trên hai client Studio. Xem [bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-r15-roll-contact.md).

@@ -1,5 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-29
+- [Cooling Sanctum](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-01/README.md) mở rộng cảnh Lavaheart từ CP1 đến CP2 với puzzle Van làm nguội, đường thử lại và nhánh tinh thể. Bản Blender có hoạt ảnh dấu mốc theo vai, render và kiểm tra hình học.
 - [Dung nham Kīlauea trong Blender](projects/roblox/prototypes/lavaheart-p1/playtest-03/blender-kilauea/README.md) bổ sung vỏ basalt chuyển động, hai lòng chảy và sáu thác trong cảnh gốc Lavaheart P1. Lưu tệp Blender, render và kiểm tra bảo toàn bố cục.
 - [Motion 03 R15 Lite](projects/roblox/prototypes/lavaheart-p1/playtest-03/r15-motion03/PLAYTEST.md) đạt lượt thử hai client. Lưu tệp dựng, bản Studio và log.
 - [Roll Contact R15](projects/roblox/prototypes/lavaheart-p1/playtest-03/r15-roll-contact/REPORT.md) bổ sung 144 khung gốc mỗi hướng và kiểm 2.304 phép đo trong Studio. Xác nhận Edit sau lượt cuối và lưu bàn giao.
