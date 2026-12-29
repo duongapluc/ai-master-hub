@@ -1,4 +1,5 @@
 # Việc cần làm tiếp — PHASE SHIFT
+- [x] Tạo chi tiết vòm và hiệu ứng giọt nước, gợn lan, chuyển động trên ống hồi theo [bản Blender](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-03-cave-seepage/README.md).
 - [x] Nâng phần hình ảnh của khoang magma và CP2 trong [Cooling Sanctum](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-02-volcanic-art/README.md).
 - [ ] Tiếp tục nâng phòng van, hành lang ký hiệu, nhánh tinh thể và cửa nối CP1 theo [bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-cooling-sanctum-volcanic-art.md).
 - [x] Dựng và kiểm cảnh Blender thử thách 2 [Cooling Sanctum](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-01/README.md).

@@ -1,0 +1,20 @@
+{
+  "original_object_frame_records": 750,
+  "frames": [
+    84,
+    103,
+    157,
+    204,
+    239,
+    280
+  ],
+  "falling_drops": 12,
+  "impact_ripples": 24,
+  "splash_particles": 36,
+  "animated_coolant_glints": 10,
+  "catch_pools": 3,
+  "matched_drop_collisions": 12,
+  "passage_rays": 12,
+  "default_frame": 204,
+  "sha256": "23ab43d91c0adf490750a5cdd0681ba3a428dbabd10df87c8845b43a7b8ad505"
+}

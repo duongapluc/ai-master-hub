@@ -1,5 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-29
+- [Cooling Sanctum · Nước rỉ từ vòm hang](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-03-cave-seepage/README.md) có vòm basalt liền mạch, mạch khoáng, nước rơi, gợn lan và lớp chuyển động trên ống hồi.
 - [Đợt tạo hình hang núi lửa của Cooling Sanctum](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-02-volcanic-art/README.md) thêm địa tầng basalt, nhũ đá, thác magma, hơi và ánh phản chiếu từ bệ hội tụ đến CP2. Lưu render, bằng chứng và bàn giao phần hình ảnh còn lại.
 - [Cooling Sanctum](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-01/README.md) mở rộng cảnh Lavaheart từ CP1 đến CP2 với puzzle Van làm nguội, đường thử lại và nhánh tinh thể. Bản Blender có hoạt ảnh dấu mốc theo vai, render và kiểm tra hình học.
 - [Dung nham Kīlauea trong Blender](projects/roblox/prototypes/lavaheart-p1/playtest-03/blender-kilauea/README.md) bổ sung vỏ basalt chuyển động, hai lòng chảy và sáu thác trong cảnh gốc Lavaheart P1. Lưu tệp Blender, render và kiểm tra bảo toàn bố cục.

@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-29.
 ## PHASE SHIFT
 
+**2026-12-29 · [Cooling Sanctum · Vòm hang và giọt nước](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-03-cave-seepage/README.md) · Đã dựng và kiểm trong Blender.** Thêm nước rỉ, gợn va chạm và chuyển động dọc ống hồi. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-cave-seepage.md).
+
 **2026-12-29 · [Cooling Sanctum · Hình ảnh hang núi lửa](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-02-volcanic-art/README.md) · Đã dựng và kiểm trong Blender.** Khoang magma và CP2 có lớp basalt, thác magma và ánh hắt mới. [Bàn giao tiếp phần art](projects/roblox/handoffs/2026-12-29-lavaheart-cooling-sanctum-volcanic-art.md).
 
 **2026-12-29 · [Lavaheart · Cooling Sanctum](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-01/README.md) · Bản dựng Blender thử thách 2.** Nối CP1 qua hai phòng vai, khoang làm nguội và CP2. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-cooling-sanctum.md).
