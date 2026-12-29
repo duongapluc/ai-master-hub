@@ -1,4 +1,6 @@
 # Việc cần làm tiếp — PHASE SHIFT
+- [x] Nâng phần hình ảnh của khoang magma và CP2 trong [Cooling Sanctum](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-02-volcanic-art/README.md).
+- [ ] Tiếp tục nâng phòng van, hành lang ký hiệu, nhánh tinh thể và cửa nối CP1 theo [bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-cooling-sanctum-volcanic-art.md).
 - [x] Dựng và kiểm cảnh Blender thử thách 2 [Cooling Sanctum](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-01/README.md).
 - [ ] Duyệt tuyến Phase/Anchor, khả năng hiểu đồng hồ và bố cục nhánh Crystal Grotto trước khi chốt phạm vi thử nghiệm Roblox. [Bàn giao](projects/roblox/handoffs/2026-12-29-lavaheart-cooling-sanctum.md).
 - [x] Dựng, render và đối chiếu [dung nham Lavaheart P1 trong Blender](projects/roblox/prototypes/lavaheart-p1/playtest-03/blender-kilauea/README.md).

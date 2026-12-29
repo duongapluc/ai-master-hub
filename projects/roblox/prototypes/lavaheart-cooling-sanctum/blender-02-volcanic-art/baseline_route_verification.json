@@ -1,0 +1,43 @@
+{
+  "baseline_and_build_sha256": [
+    "1ff7ee162875e37402f8ed7023982e704119b8d1b624ed88139f1d7e8fba27e0",
+    "c088525d08728083ecb8e5e9bfb5708ee7ce52814abfe1cab263348e6f10012f"
+  ],
+  "original_layout_objects_checked": 1018,
+  "original_layout_frames": [
+    1,
+    145,
+    289
+  ],
+  "reversible_cp1_doorway_cuts": [
+    "Basalt.071",
+    "Basalt.072",
+    "Basalt.090",
+    "Basalt.091",
+    "Basalt.109",
+    "Basalt.110",
+    "Chute.007",
+    "Column.015",
+    "Column.016",
+    "Fracture.072",
+    "Heat haze at cascade 4",
+    "Parapet.046",
+    "Parapet.047",
+    "Parapet.048",
+    "Veil.001"
+  ],
+  "cp1_walkable_surface_samples": 261,
+  "cp1_forward_clearance_rays": 12,
+  "crystal_grotto_open_connections": 2,
+  "trench_pre_cooling_samples": 57,
+  "trench_after_cooling_samples": 63,
+  "storyboard_markers_verified": [
+    "wrong_valve_84",
+    "local_steam_103",
+    "retry_126",
+    "phase_alone_239",
+    "both_280"
+  ],
+  "rule_examples": "3 puzzle presets and 64 CP2 boolean combinations verified in Python",
+  "packaging": "Native Blender. No linked libraries or missing images."
+}

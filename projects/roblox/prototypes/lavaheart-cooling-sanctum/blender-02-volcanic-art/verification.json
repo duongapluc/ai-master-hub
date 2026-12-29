@@ -1,0 +1,47 @@
+{
+  "source_sha256": "c79a3be778633dec343dd021c08cb535ffcbc9edd5970e1711fc37854685d1d6",
+  "art_sha256": "c088525d08728083ecb8e5e9bfb5708ee7ce52814abfe1cab263348e6f10012f",
+  "original_objects_checked": 4335,
+  "original_meshes_checked": 4106,
+  "checked_frames": [
+    1,
+    84,
+    103,
+    126,
+    157,
+    204,
+    239,
+    280
+  ],
+  "added_art_objects": 287,
+  "clearance_probes": 59,
+  "existing_meshes_transforms_and_visibility_match": true,
+  "scoped_lava_material_change": true,
+  "crossing_and_cp2": {
+    "145": {
+      "bridge_z": -3.42,
+      "phase_pad": false,
+      "anchor_pad": false,
+      "team_cp2": false
+    },
+    "204": {
+      "bridge_z": -0.31,
+      "phase_pad": false,
+      "anchor_pad": false,
+      "team_cp2": false
+    },
+    "239": {
+      "bridge_z": -0.31,
+      "phase_pad": true,
+      "anchor_pad": false,
+      "team_cp2": false
+    },
+    "280": {
+      "bridge_z": -0.31,
+      "phase_pad": true,
+      "anchor_pad": true,
+      "team_cp2": true
+    }
+  },
+  "external_image_or_library_dependencies": false
+}
