@@ -1,5 +1,7 @@
 # Việc cần làm tiếp — PHASE SHIFT
 
+- [ ] Kiểm lại luồng vật lý và FPS của cả ba thử thách trên [Volcanic Art V3](projects/roblox/prototypes/lavaheart-volcanic-art/REPORT.md).
+
 - [x] Chỉnh sàn cabin và kiểm lại hai chiều với đúng 2 client trong [The Awakening Docking R2](projects/roblox/prototypes/lavaheart-awakening/roblox-02-docking/REPORT.md).
 
 - [x] Dựng và kiểm khởi động [The Awakening Roblox 01](projects/roblox/prototypes/lavaheart-awakening/roblox-01/REPORT.md) với đúng 2 client.

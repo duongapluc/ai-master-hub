@@ -1,0 +1,127 @@
+{
+  "blender": "5.3.1",
+  "studio": "0.751.0.7511608",
+  "date": "2026-12-30",
+  "molten": [
+    {
+      "players": 2,
+      "meshes": [
+        {
+          "collision": false,
+          "touch": false,
+          "name": "MoltenBasaltRafts",
+          "query": false
+        },
+        {
+          "collision": false,
+          "touch": false,
+          "name": "MoltenCascades",
+          "query": false
+        },
+        {
+          "collision": false,
+          "touch": false,
+          "name": "MoltenRiver",
+          "query": false
+        }
+      ],
+      "batches": 3,
+      "triangles": 11528
+    },
+    {
+      "players": 2,
+      "meshes": [
+        {
+          "collision": false,
+          "touch": false,
+          "name": "MoltenBasaltRafts",
+          "query": false
+        },
+        {
+          "collision": false,
+          "touch": false,
+          "name": "MoltenRiver",
+          "query": false
+        },
+        {
+          "collision": false,
+          "touch": false,
+          "name": "MoltenCascades",
+          "query": false
+        }
+      ],
+      "batches": 3,
+      "triangles": 11528
+    }
+  ],
+  "coolingAwakening": [
+    {
+      "players": 2,
+      "baseExpected": 8,
+      "skinOffset": 0.21250009536743164,
+      "meshes": [
+        {
+          "collision": false,
+          "touch": false,
+          "name": "AwakeningLavaSkin",
+          "query": false
+        },
+        {
+          "collision": false,
+          "touch": false,
+          "name": "SanctumSeepage",
+          "query": false
+        }
+      ],
+      "baseTriangles": 17408,
+      "baseBatches": 8,
+      "batches": 2,
+      "triangles": 3384
+    },
+    {
+      "players": 2,
+      "baseExpected": 8,
+      "skinOffset": 0.21250009536743164,
+      "meshes": [
+        {
+          "collision": false,
+          "touch": false,
+          "name": "SanctumSeepage",
+          "query": false
+        },
+        {
+          "collision": false,
+          "touch": false,
+          "name": "AwakeningLavaSkin",
+          "query": false
+        }
+      ],
+      "baseTriangles": 17408,
+      "baseBatches": 8,
+      "batches": 2,
+      "triangles": 3384
+    }
+  ],
+  "lavaVisualProbe": {
+    "sourceBefore": -5.1,
+    "target": -2.1,
+    "clients": [
+      {
+        "offset": 0.2124999761581421,
+        "sourceY": -2.0999999046325684,
+        "ambient": 0.4117647111415863,
+        "clock": 19.450000762939453,
+        "skinY": -1.8874999284744263
+      },
+      {
+        "offset": 0.2124999761581421,
+        "sourceY": -2.0999999046325684,
+        "ambient": 0.4117647111415863,
+        "clock": 19.450000762939453,
+        "skinY": -1.8874999284744263
+      }
+    ]
+  },
+  "finishedInEdit": true,
+  "published": false
+}

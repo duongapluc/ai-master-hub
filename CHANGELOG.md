@@ -1,5 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-30
+- [Lavaheart Cavern · Volcanic Art V3](projects/roblox/prototypes/lavaheart-volcanic-art/REPORT.md) lưu hai place thử, hình học xuất từ ba cảnh Blender và bằng chứng hiển thị với đúng hai client mỗi lượt.
 - [The Awakening · Docking R2](projects/roblox/prototypes/lavaheart-awakening/roblox-02-docking/REPORT.md) giữ sàn cabin ngang, dời collider dốc khỏi hành trình thang và đánh dấu mép hai bến. Lưu place và bằng chứng kiểm lại với hai client.
 - [The Awakening · Kiểm thang nâng](projects/roblox/prototypes/lavaheart-awakening/roblox-01/evidence/2026-12-30-lift-two-client/REPORT.md) lưu quan sát hai client. Xác nhận lỗi lọt khe khi Anchor trở vào cabin tại bến trên.
 - [The Awakening · Roblox 01](projects/roblox/prototypes/lavaheart-awakening/roblox-01/README.md) nối CP2 với thử thách 3, có art Blender, hai tuyến và thang hai người. Lưu place, kiểm khởi động 2 client và checklist vật lý.

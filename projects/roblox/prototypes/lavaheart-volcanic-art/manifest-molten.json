@@ -1,0 +1,20 @@
+[
+  {
+    "name": "MoltenRiver",
+    "style": "lava",
+    "triangles": 5616,
+    "vertices": 2915
+  },
+  {
+    "name": "MoltenCascades",
+    "style": "lava",
+    "triangles": 3456,
+    "vertices": 1020
+  },
+  {
+    "name": "MoltenBasaltRafts",
+    "style": "stone",
+    "triangles": 2456,
+    "vertices": 1792
+  }
+]

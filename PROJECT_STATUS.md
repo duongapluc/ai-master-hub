@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-30.
 ## PHASE SHIFT
 
+**2026-12-30 · [Lavaheart Cavern · Volcanic Art V3](projects/roblox/prototypes/lavaheart-volcanic-art/REPORT.md) · PASS hiển thị hai client.** Nâng hình ảnh cả ba thử thách trên hai place cục bộ, thêm sông lava, nước rỉ và mặt magma bám mực dâng. CP1 là điểm chuyển giữa hai tệp.
+
 **2026-12-30 · [The Awakening · Docking R2](projects/roblox/prototypes/lavaheart-awakening/roblox-02-docking/REPORT.md) · PASS hồi quy thang hai chiều với đúng 2 client.** Anchor đi lại qua điểm từng lọt khe. Cả hai hoàn thành đường vòng cyan, Gác Đá Cổ và cổng cuối.
 
 **2026-12-30 · [The Awakening · Kiểm thang nâng](projects/roblox/prototypes/lavaheart-awakening/roblox-01/evidence/2026-12-30-lift-two-client/REPORT.md) · FAIL khi trở vào cabin từ bến trên.** Chuyến lên đủ hai vai và gọi cabin trống hai bến đạt. Anchor lọt khe lúc trở vào cabin và hồi sinh tại CP2.
