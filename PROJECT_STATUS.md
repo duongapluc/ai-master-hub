@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-30.
 ## PHASE SHIFT
 
+**2026-12-30 · [The Awakening · Docking R2](projects/roblox/prototypes/lavaheart-awakening/roblox-02-docking/REPORT.md) · PASS hồi quy thang hai chiều với đúng 2 client.** Anchor đi lại qua điểm từng lọt khe. Cả hai hoàn thành đường vòng cyan, Gác Đá Cổ và cổng cuối.
+
 **2026-12-30 · [The Awakening · Kiểm thang nâng](projects/roblox/prototypes/lavaheart-awakening/roblox-01/evidence/2026-12-30-lift-two-client/REPORT.md) · FAIL khi trở vào cabin từ bến trên.** Chuyến lên đủ hai vai và gọi cabin trống hai bến đạt. Anchor lọt khe lúc trở vào cabin và hồi sinh tại CP2.
 
 **2026-12-30 · [The Awakening · Roblox 01](projects/roblox/prototypes/lavaheart-awakening/roblox-01/README.md) · PASS khởi động với đúng 2 client.** Bản thử nối Cooling Sanctum sau CP2 với thử thách 3. Phase và Anchor tải đủ art và HUD. Chủ dự án kiểm vật lý theo checklist. [Báo cáo](projects/roblox/prototypes/lavaheart-awakening/roblox-01/REPORT.md).
