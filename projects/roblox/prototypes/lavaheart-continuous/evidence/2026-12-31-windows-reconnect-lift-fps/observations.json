@@ -1,0 +1,504 @@
+{
+  "dateLocal": "2026-12-31",
+  "localTimezone": "+07:00",
+  "hubBaseline": "fdec09876af19d375f2288146bbcde6ec2b07b9f",
+  "placeSHA256": "679b22356d645b68f20c357a2280034dbd7b2256c01994e9a9ee7ffb5d084210",
+  "reconnect": {
+    "status": "BLOCKED",
+    "stage": "CP1 confirmed before Cooling handoff",
+    "windowSeconds": 60,
+    "attempt1": {
+      "QAReconnectLeaveId": -2,
+      "QAReconnectPeak": 2,
+      "QAReconnectJoinId": -3,
+      "ids": [
+        -1,
+        -3
+      ],
+      "QAReconnectLeave": 1798651040.979747,
+      "QAReconnectAdd": "AddPlayers: can only be called from the server DataModel of a running Studio test session",
+      "QAReconnectElapsed": 81.02479600906372,
+      "n": 2
+    },
+    "attempt2": {
+      "QAReconnect2JoinId": -4,
+      "QAReconnectPeak": 2,
+      "ids": [
+        -3,
+        -4
+      ],
+      "QAReconnectElapsed": 81.02479600906372,
+      "QAReconnect2Leave": 1798651258.166561,
+      "QAReconnect2Elapsed": 21.72898817062378,
+      "QAReconnectAdd": "AddPlayers: can only be called from the server DataModel of a running Studio test session",
+      "QAReconnect2LeaveId": -1,
+      "QAReconnectLeave": 1798651040.979747,
+      "QAReconnectLeaveId": -2,
+      "QAReconnectJoinId": -3,
+      "n": 2
+    },
+    "graceHud": "Giữ CP1 tối đa 60 giây để đồng đội trở lại máy chủ.",
+    "wrongUserDuringGrace": {
+      "players": {
+        "Player4": {
+          "y": 2.99688720703125,
+          "health": 100,
+          "z": 20,
+          "floor": "Lavaheart/Landing",
+          "x": 0
+        },
+        "Player3": {
+          "y": 2.998046875,
+          "health": 100,
+          "z": -87.958740234375,
+          "floor": "Temple/Floor",
+          "x": -1.638671875
+        }
+      },
+      "cp1Closed": false,
+      "clients": 2,
+      "baseArt": 8,
+      "art": 5,
+      "stage": "Molten",
+      "decks": {
+        "leg2": 1
+      }
+    },
+    "afterTimeout": {
+      "players": {
+        "Player4": {
+          "y": 2.998046875,
+          "health": 100,
+          "z": 20,
+          "floor": "Lavaheart/Landing",
+          "x": -2.5999755859375
+        },
+        "Player3": {
+          "y": 2.998046875,
+          "health": 100,
+          "z": 20,
+          "floor": "Lavaheart/Landing",
+          "x": 2.5999755859375
+        }
+      },
+      "cp1Closed": true,
+      "clients": 2,
+      "baseArt": 8,
+      "art": 5,
+      "stage": "Molten",
+      "decks": []
+    }
+  },
+  "emptyCabin": {
+    "status": "PASS",
+    "prompts": [
+      [
+        "Gọi cabin trống về bến trên",
+        ""
+      ],
+      [
+        "Gọi cabin trống về bến dưới",
+        ""
+      ]
+    ],
+    "serverWaypoints": [
+      {
+        "state": "Lower",
+        "t": 1798651754.077392,
+        "deck": {
+          "y": 8.069918632507324,
+          "x": 14.999960899353027,
+          "up": 1,
+          "z": 181.14984130859375
+        },
+        "players": [
+          {
+            "y": 24.13671875,
+            "role": "Phase",
+            "x": 19.080059051513672,
+            "z": 211.7900390625
+          },
+          {
+            "y": 11.3984375,
+            "role": "Anchor",
+            "x": 17.012680053710938,
+            "z": 173.0693359375
+          }
+        ]
+      },
+      {
+        "state": "ToUpper",
+        "t": 1798651770.146256,
+        "deck": {
+          "y": 8.069918632507324,
+          "x": 14.999960899353027,
+          "up": 1,
+          "z": 181.14984130859375
+        },
+        "players": [
+          {
+            "y": 24.13671875,
+            "role": "Phase",
+            "x": 19.080059051513672,
+            "z": 211.7900390625
+          },
+          {
+            "y": 11.3984375,
+            "role": "Anchor",
+            "x": 17.012680053710938,
+            "z": 173.0693359375
+          }
+        ]
+      },
+      {
+        "state": "Upper",
+        "t": 1798651774.576672,
+        "deck": {
+          "y": 20.335674285888672,
+          "x": 18.511526107788086,
+          "up": 1,
+          "z": 204.44488525390625
+        },
+        "players": [
+          {
+            "y": 24.13671875,
+            "role": "Phase",
+            "x": 19.080059051513672,
+            "z": 211.7900390625
+          },
+          {
+            "y": 11.3984375,
+            "role": "Anchor",
+            "x": 17.012680053710938,
+            "z": 173.0693359375
+          }
+        ]
+      },
+      {
+        "state": "ToLower",
+        "t": 1798651788.461034,
+        "deck": {
+          "y": 20.470012664794922,
+          "x": 18.549983978271484,
+          "up": 1,
+          "z": 204.70004272460938
+        },
+        "players": [
+          {
+            "y": 24.13671875,
+            "role": "Phase",
+            "x": 19.080059051513672,
+            "z": 211.7900390625
+          },
+          {
+            "y": 11.3984375,
+            "role": "Anchor",
+            "x": 17.012680053710938,
+            "z": 173.0693359375
+          }
+        ]
+      },
+      {
+        "state": "Lower",
+        "t": 1798651792.924186,
+        "deck": {
+          "y": 8.111032485961914,
+          "x": 15.011731147766113,
+          "up": 1,
+          "z": 181.22793579101562
+        },
+        "players": [
+          {
+            "y": 24.13671875,
+            "role": "Phase",
+            "x": 19.080059051513672,
+            "z": 211.7900390625
+          },
+          {
+            "y": 11.3984375,
+            "role": "Anchor",
+            "x": 17.012680053710938,
+            "z": 173.0693359375
+          }
+        ]
+      }
+    ],
+    "upBothClients": [
+      {
+        "state": "Upper",
+        "players": 2,
+        "y": 20.4697265625,
+        "z": -392.7001953125
+      },
+      {
+        "state": "Upper",
+        "players": 2,
+        "y": 20.4697265625,
+        "z": -392.7001953125
+      }
+    ],
+    "downBothClients": [
+      {
+        "state": "Lower",
+        "players": 2,
+        "y": 8.0703125,
+        "z": -369.150390625
+      },
+      {
+        "state": "Lower",
+        "players": 2,
+        "y": 8.0703125,
+        "z": -369.150390625
+      }
+    ]
+  },
+  "coolingCP2": {
+    "players": {
+      "Phase": {
+        "y": 3,
+        "x": -2.59,
+        "name": "Player3",
+        "z": 95.16,
+        "hp": 100,
+        "floor": "CP2Terrace"
+      },
+      "Anchor": {
+        "y": 3,
+        "x": 2.62,
+        "name": "Player4",
+        "z": 95.21,
+        "hp": 100,
+        "floor": "CP2Terrace"
+      }
+    },
+    "clients": 2,
+    "lift": "Lower",
+    "attempt": 1,
+    "bridge": true,
+    "exitCollides": true,
+    "exit": false,
+    "wave": "Chờ",
+    "cooling": "CP2 confirmed",
+    "holding": true,
+    "cp2Collides": false,
+    "lava": -5.099999904632568,
+    "cp2": true,
+    "stage": "Cooling",
+    "liftLevel": 1
+  },
+  "awakeningStart": {
+    "players": {
+      "Phase": {
+        "y": 11.4,
+        "x": -1.3,
+        "name": "Player3",
+        "z": 162.07,
+        "hp": 100,
+        "floor": "First true refuge"
+      },
+      "Anchor": {
+        "y": 11.4,
+        "x": 1.3,
+        "name": "Player4",
+        "z": 161.26,
+        "hp": 100,
+        "floor": "First true refuge"
+      }
+    },
+    "clients": 2,
+    "lift": "Lower",
+    "attempt": 1,
+    "bridge": true,
+    "exitCollides": true,
+    "exit": false,
+    "wave": "Cảnh báo",
+    "cooling": "CP2 confirmed",
+    "holding": true,
+    "cp2Collides": false,
+    "lava": -5.099999904632568,
+    "cp2": true,
+    "stage": "Cooling",
+    "liftLevel": 1
+  },
+  "awakeningEnd": {
+    "players": {
+      "Phase": {
+        "y": 11.4,
+        "x": -1.3,
+        "name": "Player3",
+        "z": 162.07,
+        "hp": 100,
+        "floor": "First true refuge"
+      },
+      "Anchor": {
+        "y": 11.4,
+        "x": 1.3,
+        "name": "Player4",
+        "z": 161.26,
+        "hp": 100,
+        "floor": "First true refuge"
+      }
+    },
+    "clients": 2,
+    "lift": "Lower",
+    "attempt": 1,
+    "bridge": true,
+    "exitCollides": true,
+    "exit": false,
+    "wave": "Lava dâng",
+    "cooling": "CP2 confirmed",
+    "holding": true,
+    "cp2Collides": false,
+    "lava": 4.82702112197876,
+    "cp2": true,
+    "stage": "Cooling",
+    "liftLevel": 1
+  },
+  "metrics": [
+    {
+      "name": "Player2",
+      "height": 646.4000244140625,
+      "count": 2,
+      "userId": -2,
+      "width": 962.4000244140625,
+      "role": "Anchor",
+      "zone": "Molten",
+      "camera": [
+        0,
+        7,
+        12
+      ],
+      "look": [
+        0,
+        1,
+        -35
+      ],
+      "n": 394,
+      "sum": 10.011890496592969,
+      "p95": 57.34030157327652,
+      "fps": 39.35320708252628
+    },
+    {
+      "name": "Player1",
+      "height": 646.4000244140625,
+      "count": 2,
+      "userId": -1,
+      "width": 962.4000244140625,
+      "role": "Phase",
+      "zone": "Molten",
+      "camera": [
+        0,
+        7,
+        12
+      ],
+      "look": [
+        0,
+        1,
+        -35
+      ],
+      "n": 367,
+      "sum": 10.039223296567798,
+      "p95": 63.561201095581055,
+      "fps": 36.55661291301985
+    },
+    {
+      "name": "Player4",
+      "height": 646.4000244140625,
+      "count": 2,
+      "userId": -4,
+      "width": 962.4000244140625,
+      "role": "Anchor",
+      "zone": "Cooling",
+      "camera": [
+        8,
+        7,
+        -243
+      ],
+      "look": [
+        0,
+        1,
+        -279
+      ],
+      "n": 372,
+      "sum": 10.011946298647672,
+      "p95": 61.76229938864708,
+      "fps": 37.155612795310994
+    },
+    {
+      "name": "Player3",
+      "height": 646.4000244140625,
+      "count": 2,
+      "userId": -3,
+      "width": 962.4000244140625,
+      "role": "Phase",
+      "zone": "Cooling",
+      "camera": [
+        8,
+        7,
+        -243
+      ],
+      "look": [
+        0,
+        1,
+        -279
+      ],
+      "n": 400,
+      "sum": 10.003843994345516,
+      "p95": 55.0713986158371,
+      "fps": 39.98462993086382
+    },
+    {
+      "name": "Player4",
+      "height": 646.4000244140625,
+      "count": 2,
+      "userId": -4,
+      "width": 962.4000244140625,
+      "role": "Anchor",
+      "zone": "Awakening",
+      "camera": [
+        0,
+        17,
+        -336
+      ],
+      "look": [
+        0,
+        12,
+        -386
+      ],
+      "n": 512,
+      "sum": 10.021546583622694,
+      "p95": 44.49870064854622,
+      "fps": 51.08991867948957
+    },
+    {
+      "name": "Player3",
+      "height": 646.4000244140625,
+      "count": 2,
+      "userId": -3,
+      "width": 962.4000244140625,
+      "role": "Phase",
+      "zone": "Awakening",
+      "camera": [
+        0,
+        17,
+        -336
+      ],
+      "look": [
+        0,
+        12,
+        -386
+      ],
+      "n": 514,
+      "sum": 10.028433707542717,
+      "p95": 43.045300990343094,
+      "fps": 51.254265121521776
+    }
+  ],
+  "closed": {
+    "endSession": true,
+    "qaTabClosed": true,
+    "remainingPlace": "Lavaheart-Cavern-Continuous.rbxlx",
+    "remainingMode": "Edit",
+    "playInstances": 0
+  }
+}

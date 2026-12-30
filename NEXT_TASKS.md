@@ -1,5 +1,8 @@
 # Việc cần làm tiếp — PHASE SHIFT
 
+- [x] Kiểm gọi cabin trống ở hai bến và thu FPS/P95 cho cả ba thử thách trong bản Lavaheart liền mạch với hai client. [Kết quả](projects/roblox/prototypes/lavaheart-continuous/evidence/2026-12-31-windows-reconnect-lift-fps/REPORT.md).
+- [ ] Reconnect đúng UserId tại CP1 trong 60 giây vẫn BLOCKED. Studio cấp UserId mới khi thêm client vào cùng server. [Bằng chứng](projects/roblox/prototypes/lavaheart-continuous/evidence/2026-12-31-windows-reconnect-lift-fps/REPORT.md).
+
 - [x] Nối hai place V3 tại CP1 và kiểm từ Obsidian Gate tới sau cổng cuối với đúng hai client. [Kết quả](projects/roblox/prototypes/lavaheart-continuous/REPORT.md).
 
 - [ ] Kiểm lại luồng vật lý và FPS của cả ba thử thách trên [Volcanic Art V3](projects/roblox/prototypes/lavaheart-volcanic-art/REPORT.md).

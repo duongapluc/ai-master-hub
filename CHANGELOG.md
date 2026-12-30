@@ -1,4 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
+## 2026-12-31
+- [Lavaheart liền mạch · QA hai client](projects/roblox/prototypes/lavaheart-continuous/evidence/2026-12-31-windows-reconnect-lift-fps/REPORT.md) ghi hai lượt gọi cabin trống, reconnect tại CP1 và sáu mẫu FPS/P95 của ba thử thách. Đã End Session và đóng bản thử.
 ## 2026-12-30
 - [Lavaheart Cavern liền mạch](projects/roblox/prototypes/lavaheart-continuous/REPORT.md) ghép hai place Volcanic Art V3, cho cùng hai người đi từ Obsidian Gate tới cổng cuối trong một phiên cục bộ.
 - [Lavaheart Cavern · Volcanic Art V3](projects/roblox/prototypes/lavaheart-volcanic-art/REPORT.md) lưu hai place thử, hình học xuất từ ba cảnh Blender và bằng chứng hiển thị với đúng hai client mỗi lượt.

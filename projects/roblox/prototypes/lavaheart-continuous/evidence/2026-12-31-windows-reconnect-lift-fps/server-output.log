@@ -1,0 +1,42 @@
+[P1][rules] PASS 144 / 9648 (simulation only)
+[AWA] server ready, CP2 gate comes from Cooling
+[P1][server] epoch=1 serial=1 leg=1 stage=signal event=reset
+[P1][server] epoch=1 serial=2 leg=1 stage=choose event=mark
+[P1][server] epoch=1 serial=3 leg=1 stage=lift event=lift
+[P1][server] epoch=1 serial=4 leg=1 stage=walk event=walk
+[Lavaheart] attempt=1 zone=Relay elapsed=102.39s firstWait=7.54s
+[P1][server] epoch=1 serial=5 leg=2 stage=signal event=relay
+[P1][server] epoch=1 serial=6 leg=2 stage=choose event=mark
+[P1][server] epoch=1 serial=7 leg=2 stage=lock event=mark
+[P1][server] epoch=1 serial=8 leg=2 stage=lift event=lift
+[P1][server] epoch=1 serial=9 leg=2 stage=walk event=walk
+[Lavaheart] attempt=1 zone=CP1 elapsed=154.87s firstWait=7.50s
+[P1][server] epoch=1 serial=10 leg=2 stage=won event=won
+[P1][server] epoch=1 serial=11 leg=2 stage=won event=nil
+[P1][server] epoch=2 serial=12 leg=1 stage=wait event=reset
+[P1][server] epoch=3 serial=13 leg=1 stage=signal event=reset
+[P1][server] epoch=3 serial=14 leg=1 stage=choose event=mark
+[P1][server] epoch=3 serial=15 leg=1 stage=lift event=lift
+[P1][server] epoch=3 serial=16 leg=1 stage=walk event=walk
+[Lavaheart] attempt=3 zone=Relay elapsed=63.44s firstWait=7.62s
+[P1][server] epoch=3 serial=17 leg=2 stage=signal event=relay
+[P1][server] epoch=3 serial=18 leg=2 stage=choose event=mark
+[P1][server] epoch=3 serial=19 leg=2 stage=lock event=mark
+[P1][server] epoch=3 serial=20 leg=2 stage=lift event=lift
+[P1][server] epoch=3 serial=21 leg=2 stage=walk event=walk
+[Lavaheart] attempt=3 zone=CP1 elapsed=109.88s firstWait=7.94s
+[P1][server] epoch=3 serial=22 leg=2 stage=won event=won
+[P1][server] epoch=3 serial=23 leg=2 stage=won event=nil
+[P1][server] epoch=4 serial=24 leg=1 stage=wait event=reset
+[P1][server] epoch=5 serial=25 leg=1 stage=signal event=reset
+[P1][server] epoch=5 serial=26 leg=1 stage=choose event=mark
+[P1][server] epoch=5 serial=27 leg=1 stage=lift event=lift
+[P1][server] epoch=5 serial=28 leg=1 stage=walk event=walk
+[Lavaheart] attempt=5 zone=Relay elapsed=91.43s firstWait=26.53s
+[P1][server] epoch=5 serial=29 leg=2 stage=signal event=relay
+[P1][server] epoch=5 serial=30 leg=2 stage=choose event=mark
+[P1][server] epoch=5 serial=31 leg=2 stage=lock event=mark
+[P1][server] epoch=5 serial=32 leg=2 stage=lift event=lift
+[P1][server] epoch=5 serial=33 leg=2 stage=walk event=walk
+[Lavaheart] attempt=5 zone=CP1 elapsed=144.67s firstWait=7.14s
+[P1][server] epoch=5 serial=34 leg=2 stage=won event=won
