@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-30.
 ## PHASE SHIFT
 
+**2026-12-30 · [Lavaheart Cavern liền mạch](projects/roblox/prototypes/lavaheart-continuous/REPORT.md) · PASS tuyến chính với hai client.** Một place nối ba thử thách tại CP1 và CP2. Cả hai qua cổng cuối, đã về Edit.
+
 **2026-12-30 · [Lavaheart Cavern · Volcanic Art V3](projects/roblox/prototypes/lavaheart-volcanic-art/REPORT.md) · PASS hiển thị hai client.** Nâng hình ảnh cả ba thử thách trên hai place cục bộ, thêm sông lava, nước rỉ và mặt magma bám mực dâng. CP1 là điểm chuyển giữa hai tệp.
 
 **2026-12-30 · [The Awakening · Docking R2](projects/roblox/prototypes/lavaheart-awakening/roblox-02-docking/REPORT.md) · PASS hồi quy thang hai chiều với đúng 2 client.** Anchor đi lại qua điểm từng lọt khe. Cả hai hoàn thành đường vòng cyan, Gác Đá Cổ và cổng cuối.
