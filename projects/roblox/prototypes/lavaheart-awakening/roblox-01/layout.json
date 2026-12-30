@@ -1,0 +1,497 @@
+{
+  "route": [
+    {
+      "name": "Ancient Lookout ledge",
+      "kind": "deck",
+      "top": [
+        -25.6,
+        26.7,
+        233.9
+      ],
+      "width": 8.200000762939453,
+      "length": 9.0,
+      "depth": 2.0
+    },
+    {
+      "name": "Ancient Lookout side alcove",
+      "kind": "ramp",
+      "start": [
+        -13.6,
+        25.4,
+        223.6
+      ],
+      "end": [
+        -24.0,
+        26.7,
+        232.2
+      ],
+      "width": 5.05,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Approach to the two-person lift",
+      "kind": "ramp",
+      "start": [
+        8.65,
+        8.4,
+        165.0
+      ],
+      "end": [
+        15.0,
+        8.4,
+        175.6
+      ],
+      "width": 6.5,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "CP2 approach under the original exit arch",
+      "kind": "ramp",
+      "start": [
+        0.0,
+        0.05,
+        107.4
+      ],
+      "end": [
+        0.0,
+        2.0,
+        126.2
+      ],
+      "width": 7.45,
+      "depth": 1.059999991208315
+    },
+    {
+      "name": "CP2 arrival shelf",
+      "kind": "deck",
+      "top": [
+        0.0,
+        2.0,
+        133.0
+      ],
+      "width": 16.5,
+      "length": 15.20001220703125,
+      "depth": 2.100000001490116
+    },
+    {
+      "name": "Exit foothold beyond the final seal",
+      "kind": "deck",
+      "top": [
+        0.0,
+        32.5,
+        264.4
+      ],
+      "width": 11.600006103515625,
+      "length": 9.100006103515625,
+      "depth": 1.8500003814697266
+    },
+    {
+      "name": "Final exit terrace",
+      "kind": "deck",
+      "top": [
+        0.0,
+        32.5,
+        251.8
+      ],
+      "width": 18.199996948242188,
+      "length": 21.100006103515625,
+      "depth": 2.700000762939453
+    },
+    {
+      "name": "First true refuge",
+      "kind": "deck",
+      "top": [
+        0.0,
+        8.4,
+        160.6
+      ],
+      "width": 22.0,
+      "length": 15.399993896484375,
+      "depth": 2.3999996185302734
+    },
+    {
+      "name": "Last shared ascent",
+      "kind": "ramp",
+      "start": [
+        0.0,
+        25.4,
+        228.2
+      ],
+      "end": [
+        0.0,
+        32.5,
+        241.15
+      ],
+      "width": 8.5,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Level arrival on the exit terrace",
+      "kind": "ramp",
+      "start": [
+        0.0,
+        32.5,
+        241.15
+      ],
+      "end": [
+        0.0,
+        32.5,
+        243.0
+      ],
+      "width": 8.5,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Level shortcut arrival on refuge 2",
+      "kind": "ramp",
+      "start": [
+        15.3,
+        25.4,
+        214.9
+      ],
+      "end": [
+        13.0,
+        25.4,
+        220.0
+      ],
+      "width": 6.6,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Long route basalt resting shelf 1",
+      "kind": "deck",
+      "top": [
+        -22.0,
+        12.8,
+        171.0
+      ],
+      "width": 8.399993896484375,
+      "length": 8.20001220703125,
+      "depth": 1.9000005722045898
+    },
+    {
+      "name": "Long route basalt resting shelf 2",
+      "kind": "deck",
+      "top": [
+        -29.0,
+        17.8,
+        187.0
+      ],
+      "width": 8.39999771118164,
+      "length": 8.20001220703125,
+      "depth": 1.8999996185302734
+    },
+    {
+      "name": "Long route basalt resting shelf 3",
+      "kind": "deck",
+      "top": [
+        -24.0,
+        22.5,
+        203.0
+      ],
+      "width": 8.39999771118164,
+      "length": 8.20001220703125,
+      "depth": 1.8999996185302734
+    },
+    {
+      "name": "Long route climbing segment 1",
+      "kind": "ramp",
+      "start": [
+        -11.533,
+        8.4,
+        164.2712
+      ],
+      "end": [
+        -18.2568,
+        12.8,
+        168.5936
+      ],
+      "width": 6.35,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Long route climbing segment 2",
+      "kind": "ramp",
+      "start": [
+        -23.6834,
+        12.8,
+        174.8479
+      ],
+      "end": [
+        -27.2164,
+        17.8,
+        182.9231
+      ],
+      "width": 6.35,
+      "depth": 1.0600004196166992
+    },
+    {
+      "name": "Long route climbing segment 3",
+      "kind": "ramp",
+      "start": [
+        -27.7472,
+        17.8,
+        191.0088
+      ],
+      "end": [
+        -25.3273,
+        22.5,
+        198.7526
+      ],
+      "width": 6.35,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Long route climbing segment 4",
+      "kind": "ramp",
+      "start": [
+        -21.361,
+        22.5,
+        206.2673
+      ],
+      "end": [
+        -16.2961,
+        25.4,
+        212.5382
+      ],
+      "width": 6.35,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Long route level arrival 1",
+      "kind": "ramp",
+      "start": [
+        -18.2568,
+        12.8,
+        168.5936
+      ],
+      "end": [
+        -22.0,
+        12.8,
+        171.0
+      ],
+      "width": 6.35,
+      "depth": 1.0600004196166992
+    },
+    {
+      "name": "Long route level arrival 2",
+      "kind": "ramp",
+      "start": [
+        -27.2164,
+        17.8,
+        182.9231
+      ],
+      "end": [
+        -29.0,
+        17.8,
+        187.0
+      ],
+      "width": 6.35,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Long route level arrival 3",
+      "kind": "ramp",
+      "start": [
+        -25.3273,
+        22.5,
+        198.7526
+      ],
+      "end": [
+        -24.0,
+        22.5,
+        203.0
+      ],
+      "width": 6.35,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Long route level arrival 4",
+      "kind": "ramp",
+      "start": [
+        -16.2961,
+        25.4,
+        212.5382
+      ],
+      "end": [
+        -13.5,
+        25.4,
+        216.0
+      ],
+      "width": 6.35,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Long route level departure 1",
+      "kind": "ramp",
+      "start": [
+        -8.0,
+        8.4,
+        162.0
+      ],
+      "end": [
+        -11.533,
+        8.4,
+        164.2712
+      ],
+      "width": 6.35,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Long route level departure 2",
+      "kind": "ramp",
+      "start": [
+        -22.0,
+        12.8,
+        171.0
+      ],
+      "end": [
+        -23.6834,
+        12.8,
+        174.8479
+      ],
+      "width": 6.35,
+      "depth": 1.0600004196166992
+    },
+    {
+      "name": "Long route level departure 3",
+      "kind": "ramp",
+      "start": [
+        -29.0,
+        17.8,
+        187.0
+      ],
+      "end": [
+        -27.7472,
+        17.8,
+        191.0088
+      ],
+      "width": 6.35,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Long route level departure 4",
+      "kind": "ramp",
+      "start": [
+        -24.0,
+        22.5,
+        203.0
+      ],
+      "end": [
+        -21.361,
+        22.5,
+        206.2673
+      ],
+      "width": 6.35,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Lower dock with the Anchor console",
+      "kind": "deck",
+      "top": [
+        15.0,
+        8.4,
+        176.3
+      ],
+      "width": 9.449996948242188,
+      "length": 10.600006103515625,
+      "depth": 1.9999995231628418
+    },
+    {
+      "name": "Second refuge and reunion",
+      "kind": "deck",
+      "top": [
+        0.0,
+        25.4,
+        222.6
+      ],
+      "width": 31.899993896484375,
+      "length": 16.0,
+      "depth": 2.3999996185302734
+    },
+    {
+      "name": "Shared ascent to the first refuge",
+      "kind": "ramp",
+      "start": [
+        0.0,
+        2.0,
+        139.7
+      ],
+      "end": [
+        0.0,
+        8.4,
+        153.15
+      ],
+      "width": 8.0,
+      "depth": 1.0600000023841858
+    },
+    {
+      "name": "Shortcut from the upper dock to the reunion",
+      "kind": "ramp",
+      "start": [
+        18.55,
+        20.8,
+        208.1
+      ],
+      "end": [
+        15.3,
+        25.4,
+        214.9
+      ],
+      "width": 6.6,
+      "depth": 1.0599994659423828
+    },
+    {
+      "name": "Upper dock behind the Phase marker",
+      "kind": "deck",
+      "top": [
+        18.55,
+        20.8,
+        208.1
+      ],
+      "width": 10.200004577636719,
+      "length": 9.399993896484375,
+      "depth": 2.0999984741210938
+    }
+  ],
+  "liftLow": [
+    15.0,
+    8.4,
+    181.15
+  ],
+  "liftHigh": [
+    18.55,
+    20.8,
+    204.7
+  ],
+  "pads": {
+    "Phase": [
+      -2.8,
+      32.67,
+      250.5
+    ],
+    "Anchor": [
+      2.8,
+      32.67,
+      250.5
+    ]
+  },
+  "fixtures": {
+    "phaseSign": [
+      -4.25,
+      9.53,
+      160.0
+    ],
+    "anchorConsole": [
+      18.5,
+      9.53,
+      173.0
+    ],
+    "gate": [
+      0.0,
+      42.7,
+      259.7
+    ]
+  },
+  "artTriangles": 2048,
+  "artObjects": 94
+}

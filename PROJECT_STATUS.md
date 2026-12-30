@@ -1,6 +1,8 @@
 # Trạng thái chung
-Cập nhật: 2026-12-29.
+Cập nhật: 2026-12-30.
 ## PHASE SHIFT
+
+**2026-12-30 · [The Awakening · Roblox 01](projects/roblox/prototypes/lavaheart-awakening/roblox-01/README.md) · PASS khởi động với đúng 2 client.** Bản thử nối Cooling Sanctum sau CP2 với thử thách 3. Phase và Anchor tải đủ art và HUD. Chủ dự án kiểm vật lý theo checklist. [Báo cáo](projects/roblox/prototypes/lavaheart-awakening/roblox-01/REPORT.md).
 
 **2026-12-30 · [Cooling Sanctum · Kiểm prompt trực tiếp](projects/roblox/prototypes/lavaheart-cooling-sanctum/roblox-01/evidence/2026-12-30-0941-manual-windows/REPORT.md) · PASS với đúng hai client.** Phím E đã kích hoạt quét, ping, cần nước và các van A/B/C. Cả hai qua năm tấm cầu. Server xác nhận CP2 khi đủ hai bệ đúng vai.
 

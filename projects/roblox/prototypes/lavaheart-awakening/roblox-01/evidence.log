@@ -1,0 +1,9 @@
+Studio 0.751.0.7511608 | Server & Clients | 2026-12-30 UTC
+2026-12-30T03:03:37.271Z [server] [AWA] server ready, CP2 gate comes from Cooling
+2026-12-30T03:03:53.062Z [client A] [AWA] client ready
+2026-12-30T03:03:53.512Z [client A] [COOLART] loaded=8 expected=8 triangles=17408
+2026-12-30T03:03:47.865Z [client B] [AWA] client ready
+2026-12-30T03:03:48.134Z [client B] [COOLART] loaded=8 expected=8 triangles=17408
+[SMOKE] connected=2 Phase=1 Anchor=1 serverReady=true cp2GateInitiallyClosed=true lift=Lower
+[SMOKE] both clients: awakeningArt=true HUD=true batches=8 triangles=17408
+[END] test session stopped; target place=Edit; persistedToCloud=false
