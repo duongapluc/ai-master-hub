@@ -1,0 +1,4 @@
+# Preserve checksummed artifacts on every platform.
+Lavaheart-CP2-The-Awakening.rbxlx -text -diff
+layout.json -text
+evidence.log text eol=lf
