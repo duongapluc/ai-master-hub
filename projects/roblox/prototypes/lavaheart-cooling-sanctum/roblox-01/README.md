@@ -20,3 +20,5 @@ Mở tệp trong Roblox Studio, chọn **Server & Clients → 2 Clients**, rồi
 ## Đọc QA
 
 Sau khi đủ hai máy khách đã tải mesh, script ghi `[COOLQA]` trong Output của server. Mỗi client ghi số khung, tổng giây và P95 của khoảng đo. Các góc đo cố định gồm hành lang CP1, vị trí nhìn về van và khoang CP2. Kịch bản tự động di chuyển đến mốc, gửi tên điểm tương tác từ hai client vào đúng hàm xử lý của ProximityPrompt trên server, rồi điều khiển Humanoid đi qua cầu. Phím K trong cửa sổ client đang hiển thị đo riêng khoảng năm giây ở CP2 sau khi hoàn thành. FPS Studio trong một máy chạy cả server và hai client dùng để đối chiếu trong môi trường này. Xem `REPORT.md` cho kết quả từng ca.
+
+[Kiểm prompt trực tiếp trên hai client](evidence/2026-12-30-0941-manual-windows/REPORT.md).

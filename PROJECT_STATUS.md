@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-29.
 ## PHASE SHIFT
 
+**2026-12-30 · [Cooling Sanctum · Kiểm prompt trực tiếp](projects/roblox/prototypes/lavaheart-cooling-sanctum/roblox-01/evidence/2026-12-30-0941-manual-windows/REPORT.md) · PASS với đúng hai client.** Phím E đã kích hoạt quét, ping, cần nước và các van A/B/C. Cả hai qua năm tấm cầu. Server xác nhận CP2 khi đủ hai bệ đúng vai.
+
 **2026-12-30 · [Cooling Sanctum · Roblox 01](projects/roblox/prototypes/lavaheart-cooling-sanctum/roblox-01/README.md) · PASS QA hai client.** Art 7 lô mesh. Đã kiểm điều kiện CP2, năm collider cầu và hồi sinh. Mẫu tiền cảnh CP2 khoảng 45–47 FPS trên máy thử. [Kết quả](projects/roblox/prototypes/lavaheart-cooling-sanctum/roblox-01/REPORT.md).
 
 **2026-12-29 · [Cooling Sanctum · Nâng hình ảnh low-poly](projects/roblox/prototypes/lavaheart-cooling-sanctum/blender-08-low-poly-upgrade/README.md) · Đã kiểm trong Blender 5.3.1.** Bản xem thêm 1.992 tam giác, đã xuất và nhập lại FBX. Đặc tả hiệu ứng Roblox chờ tích hợp.

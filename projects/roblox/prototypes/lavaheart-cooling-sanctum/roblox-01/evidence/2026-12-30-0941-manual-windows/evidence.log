@@ -1,0 +1,50 @@
+2026-12-30T02:42:00.684Z client-1 [COOLART] loaded=7 expected=7 triangles=14780
+2026-12-30T02:42:02.324Z client-2 [COOLART] loaded=7 expected=7 triangles=14780
+2026-12-30T02:47:09.355Z server [COOLMAN] 1 3 Ready HIGH/NORMAL/NORMAL scan false hold false bridge false pads false false CP2 false steam 0
+2026-12-30T02:47:09.355Z server [COOLMAN] exactClients 2 normalPlace true
+2026-12-30T02:47:20.935Z server [COOLMAN] 1 4 Scanned HIGH/NORMAL/NORMAL scan true hold false bridge false pads false false CP2 false steam 0
+2026-12-30T02:48:02.723Z server [COOLMAN] 1 5 Ping HIGH/NORMAL/NORMAL scan true hold false bridge false pads false false CP2 false steam 0
+2026-12-30T02:49:04.356Z server [COOLMAN] 1 6 Coolant held HIGH/NORMAL/NORMAL scan true hold true bridge false pads false false CP2 false steam 0
+2026-12-30T02:49:35.305Z client-2 [COOLMANVIZ] Phase HIGH
+2026-12-30T02:49:39.300Z client-1 [COOLMANVIZ] Anchor HIGH
+2026-12-30T02:49:44.137Z client-1 [COOLMANVIZ] Anchor OVERLOAD
+2026-12-30T02:49:44.154Z client-2 [COOLMANVIZ] Phase OVERLOAD
+2026-12-30T02:49:44.411Z server [COOLMAN] 1 7 Warning A OVERLOAD/NORMAL/NORMAL scan true hold true bridge false pads false false CP2 false steam 0
+2026-12-30T02:49:44.895Z server [COOLMAN] 1 8 Steam A OVERLOAD/NORMAL/NORMAL scan true hold true bridge false pads false false CP2 false steam 1
+2026-12-30T02:49:45.750Z client-1 [COOLMANVIZ] Anchor HIGH
+2026-12-30T02:49:45.755Z client-2 [COOLMANVIZ] Phase HIGH
+2026-12-30T02:49:46.017Z server [COOLMAN] 1 9 Retry HIGH/NORMAL/NORMAL scan true hold true bridge false pads false false CP2 false steam 1
+2026-12-30T02:50:13.710Z client-2 [COOLMANVIZ] Phase OVERLOAD
+2026-12-30T02:50:13.712Z client-1 [COOLMANVIZ] Anchor OVERLOAD
+2026-12-30T02:50:13.980Z server [COOLMAN] 1 10 Warning B HIGH/OVERLOAD/NORMAL scan true hold true bridge false pads false false CP2 false steam 1
+2026-12-30T02:50:14.467Z server [COOLMAN] 1 11 Steam B HIGH/OVERLOAD/NORMAL scan true hold true bridge false pads false false CP2 false steam 2
+2026-12-30T02:50:15.317Z client-2 [COOLMANVIZ] Phase HIGH
+2026-12-30T02:50:15.321Z client-1 [COOLMANVIZ] Anchor HIGH
+2026-12-30T02:50:15.585Z server [COOLMAN] 1 12 Retry HIGH/NORMAL/NORMAL scan true hold true bridge false pads false false CP2 false steam 2
+2026-12-30T02:50:42.716Z server [COOLMAN] 1 13 Bridge locked HIGH/NORMAL/NORMAL scan true hold true bridge true pads false false CP2 false steam 2
+2026-12-30T02:51:31.716Z server [COOLWALK] Phase Basalt1 65.15
+2026-12-30T02:51:31.985Z server [COOLWALK] Phase Basalt2 69.46
+2026-12-30T02:51:32.317Z server [COOLWALK] Phase Basalt3 73.79
+2026-12-30T02:51:32.595Z server [COOLWALK] Phase Basalt4 77.54
+2026-12-30T02:51:32.855Z server [COOLWALK] Phase Basalt5 81.12
+2026-12-30T02:51:33.807Z server [COOLMAN] 1 14 Bridge locked HIGH/NORMAL/NORMAL scan true hold true bridge true pads true false CP2 false steam 2
+2026-12-30T02:51:47.787Z server [COOLWALK] Anchor Basalt1 66.16
+2026-12-30T02:51:48.023Z server [COOLWALK] Anchor Basalt2 69.37
+2026-12-30T02:51:48.309Z server [COOLWALK] Anchor Basalt3 73.55
+2026-12-30T02:51:48.571Z server [COOLWALK] Anchor Basalt4 77.22
+2026-12-30T02:51:48.901Z server [COOLWALK] Anchor Basalt5 81.51
+2026-12-30T02:51:49.518Z client-2 [COOLMANVIZ] Phase CYAN
+2026-12-30T02:51:49.532Z client-1 [COOLMANVIZ] Anchor CYAN
+2026-12-30T02:51:49.797Z server [COOLMAN] 1 15 CP2 confirmed HIGH/NORMAL/NORMAL scan true hold true bridge true pads true true CP2 true steam 2
+2026-12-30T02:53:31.672Z client-1 [COOLMANVIZ] Anchor HIGH
+2026-12-30T02:53:31.912Z server [COOLMAN] 2 16 Ready NORMAL/NORMAL/HIGH scan false hold false bridge false pads false false CP2 false steam 0
+2026-12-30T02:53:31.932Z server [COOLMAN] 3 17 Ready NORMAL/HIGH/NORMAL scan false hold false bridge false pads false false CP2 false steam 0
+
+Read-only HUD observation after Scanned at revision 4 | Phase private hint present; Anchor hint and ping absent.
+Read-only HUD observation after Ping at revision 5 | Anchor HUD has Phase ping.
+Input route | Game keyboard E down / wait 360 ms / E up for all six interactions.
+Navigation route | Studio client navigation over normal physics. Server origin-to-floor rays sampled all five bridge slabs per role.
+Read-only server observation at revision 14 | Phase pad occupied; Anchor pad empty; gate CanCollide=true.
+Read-only server observation at revision 15 | Both pads occupied; CP2 confirmed; gate CanCollide=false.
+End Session | Studio MCP lists only the local Cooling-Sanctum-P2-Manual.rbxlx place in Edit.
+Local test file SHA-256 before and after | 16e07794883f36557068bf091c964060efff1226f3ae9a00917b640db7db082d
