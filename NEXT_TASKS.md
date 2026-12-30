@@ -1,5 +1,7 @@
 # Việc cần làm tiếp — PHASE SHIFT
 
+- [ ] Duyệt chỉnh độ nghiêng sàn cabin và chỗ tiếp giáp bến trên, rồi kiểm lại thang bằng đúng 2 client. [Ca lỗi](projects/roblox/prototypes/lavaheart-awakening/roblox-01/evidence/2026-12-30-lift-two-client/REPORT.md).
+
 - [x] Dựng và kiểm khởi động [The Awakening Roblox 01](projects/roblox/prototypes/lavaheart-awakening/roblox-01/REPORT.md) với đúng 2 client.
 - [ ] Chủ dự án kiểm vật lý The Awakening theo [checklist](projects/roblox/prototypes/lavaheart-awakening/roblox-01/README.md#kiểm-vật-lý-bằng-tay): nối CP2, hai tuyến, cabin, lava, hồi sinh và cổng cuối.
 

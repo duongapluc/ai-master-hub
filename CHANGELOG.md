@@ -1,5 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-30
+- [The Awakening · Kiểm thang nâng](projects/roblox/prototypes/lavaheart-awakening/roblox-01/evidence/2026-12-30-lift-two-client/REPORT.md) lưu quan sát hai client. Xác nhận lỗi lọt khe khi Anchor trở vào cabin tại bến trên.
 - [The Awakening · Roblox 01](projects/roblox/prototypes/lavaheart-awakening/roblox-01/README.md) nối CP2 với thử thách 3, có art Blender, hai tuyến và thang hai người. Lưu place, kiểm khởi động 2 client và checklist vật lý.
 - [Cooling Sanctum · Kiểm prompt trực tiếp](projects/roblox/prototypes/lavaheart-cooling-sanctum/roblox-01/evidence/2026-12-30-0941-manual-windows/REPORT.md) xác minh lượt nhập phím trên bản chơi với đúng hai client, từng van A/B/C, năm collider cầu và CP2.
 - [Cooling Sanctum · Roblox 01](projects/roblox/prototypes/lavaheart-cooling-sanctum/roblox-01/README.md) có place độc lập, van A/B/C, art Blender cho Studio, đèn dẫn đường và QA hai client. Mẫu FPS/P95 và kiểm tra collider, CP2 nằm trong báo cáo.
