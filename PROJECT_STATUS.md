@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-31.
 ## PHASE SHIFT
 
+**2026-12-31 · [The Awakening · Forge R1](projects/roblox/prototypes/lavaheart-continuous/awakening-forge-r1/REPORT.md).** Bản thử Blender và Roblox cập nhật dốc đá lăn, bốn hốc né, hai cầu đối trọng và ngoại hình Phase/Anchor. Hai client qua đường vòng và kiểm đường tắt đến lối nối cabin. Chờ thử cân bằng với người chơi mới.
+
 **2026-12-31 · [Lavaheart liền mạch · QA cabin, reconnect và FPS](projects/roblox/prototypes/lavaheart-continuous/evidence/2026-12-31-windows-reconnect-lift-fps/REPORT.md).** Hai lượt gọi cabin trống PASS. Cả ba thử thách có FPS/P95 từ hai client. Reconnect đúng UserId BLOCKED vì Studio cấp UserId mới, kể cả khi thêm lại client trong 21,73 giây.
 
 **2026-12-30 · [Lavaheart Cavern liền mạch](projects/roblox/prototypes/lavaheart-continuous/REPORT.md) · PASS tuyến chính với hai client.** Một place nối ba thử thách tại CP1 và CP2. Cả hai qua cổng cuối, đã về Edit.

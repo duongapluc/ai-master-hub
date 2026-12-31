@@ -1,0 +1,9290 @@
+[
+  {
+    "name": "West entry ledge",
+    "pos": [
+      -16.5,
+      7.9,
+      164.7
+    ],
+    "size": [
+      13.8,
+      1,
+      5.5
+    ],
+    "hex": "48404a",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "West entry transition",
+    "pos": [
+      -24.4,
+      8.485499999999998,
+      164.7
+    ],
+    "size": [
+      5.1,
+      0.72,
+      5.495782501203019
+    ],
+    "hex": "4c444b",
+    "solid": true,
+    "kind": "Block",
+    "ax": -0.1696982082078308,
+    "ay": -1.5707963267948966,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run",
+    "pos": [
+      -26.0,
+      16.355,
+      188.0
+    ],
+    "size": [
+      6,
+      1.25,
+      54.97824686748107
+    ],
+    "hex": "31303a",
+    "solid": true,
+    "kind": "Block",
+    "ax": -0.3187475604206445,
+    "ay": 0.0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "West crown",
+    "pos": [
+      -25.5,
+      25.0,
+      218
+    ],
+    "size": [
+      9.2,
+      1.25,
+      8.4
+    ],
+    "hex": "48404a",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "West reunion",
+    "pos": [
+      -16.7,
+      24.9,
+      220
+    ],
+    "size": [
+      12.1,
+      1,
+      6.7
+    ],
+    "hex": "48404a",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 1 landing",
+    "pos": [
+      -31.05,
+      11.530000000000001,
+      173
+    ],
+    "size": [
+      5.1,
+      1,
+      4.9
+    ],
+    "hex": "48404a",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 1 outer wall",
+    "pos": [
+      -33.55,
+      13.180000000000001,
+      173
+    ],
+    "size": [
+      0.7,
+      3.35,
+      5.3
+    ],
+    "hex": "343d49",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 1 wall light",
+    "pos": [
+      -33.1,
+      13.830000000000002,
+      173
+    ],
+    "size": [
+      0.15,
+      0.24,
+      2.6
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Bay 1 plate",
+    "pos": [
+      -31.3,
+      12.06,
+      173
+    ],
+    "size": [
+      3.2,
+      0.08,
+      3.1
+    ],
+    "hex": "3d6371",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 1 basalt gatepost",
+    "pos": [
+      -32.0,
+      13.48,
+      170.75
+    ],
+    "size": [
+      0.85,
+      3.4,
+      0.9
+    ],
+    "hex": "5c4d45",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.1,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay bolt",
+    "pos": [
+      -31.4,
+      14.21,
+      170.8
+    ],
+    "size": [
+      0.27,
+      0.23,
+      0.31
+    ],
+    "hex": "b6a086",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 1 basalt gatepost",
+    "pos": [
+      -32.0,
+      13.48,
+      175.25
+    ],
+    "size": [
+      0.85,
+      3.4,
+      0.9
+    ],
+    "hex": "5c4d45",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.1,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay bolt",
+    "pos": [
+      -31.4,
+      14.21,
+      175.2
+    ],
+    "size": [
+      0.27,
+      0.23,
+      0.31
+    ],
+    "hex": "b6a086",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay number",
+    "pos": [
+      -33.07,
+      13.3,
+      172.59
+    ],
+    "size": [
+      0.08,
+      0.26,
+      0.16
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Bay number",
+    "pos": [
+      -33.07,
+      13.3,
+      173.0
+    ],
+    "size": [
+      0.08,
+      0.26,
+      0.16
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay number",
+    "pos": [
+      -33.07,
+      13.3,
+      173.41
+    ],
+    "size": [
+      0.08,
+      0.26,
+      0.16
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 2 landing",
+    "pos": [
+      -31.05,
+      15.16,
+      184
+    ],
+    "size": [
+      5.1,
+      1,
+      4.9
+    ],
+    "hex": "48404a",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 2 outer wall",
+    "pos": [
+      -33.55,
+      16.81,
+      184
+    ],
+    "size": [
+      0.7,
+      3.35,
+      5.3
+    ],
+    "hex": "343d49",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 2 wall light",
+    "pos": [
+      -33.1,
+      17.46,
+      184
+    ],
+    "size": [
+      0.15,
+      0.24,
+      2.6
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Bay 2 plate",
+    "pos": [
+      -31.3,
+      15.69,
+      184
+    ],
+    "size": [
+      3.2,
+      0.08,
+      3.1
+    ],
+    "hex": "3d6371",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 2 basalt gatepost",
+    "pos": [
+      -32.0,
+      17.11,
+      181.75
+    ],
+    "size": [
+      0.85,
+      3.4,
+      0.9
+    ],
+    "hex": "5c4d45",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.1,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay bolt",
+    "pos": [
+      -31.4,
+      17.84,
+      181.8
+    ],
+    "size": [
+      0.27,
+      0.23,
+      0.31
+    ],
+    "hex": "b6a086",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 2 basalt gatepost",
+    "pos": [
+      -32.0,
+      17.11,
+      186.25
+    ],
+    "size": [
+      0.85,
+      3.4,
+      0.9
+    ],
+    "hex": "5c4d45",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.1,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay bolt",
+    "pos": [
+      -31.4,
+      17.84,
+      186.2
+    ],
+    "size": [
+      0.27,
+      0.23,
+      0.31
+    ],
+    "hex": "b6a086",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay number",
+    "pos": [
+      -33.07,
+      16.93,
+      183.59
+    ],
+    "size": [
+      0.08,
+      0.26,
+      0.16
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Bay number",
+    "pos": [
+      -33.07,
+      16.93,
+      184.0
+    ],
+    "size": [
+      0.08,
+      0.26,
+      0.16
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Bay number",
+    "pos": [
+      -33.07,
+      16.93,
+      184.41
+    ],
+    "size": [
+      0.08,
+      0.26,
+      0.16
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 3 landing",
+    "pos": [
+      -31.05,
+      18.79,
+      195
+    ],
+    "size": [
+      5.1,
+      1,
+      4.9
+    ],
+    "hex": "48404a",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 3 outer wall",
+    "pos": [
+      -33.55,
+      20.439999999999998,
+      195
+    ],
+    "size": [
+      0.7,
+      3.35,
+      5.3
+    ],
+    "hex": "343d49",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 3 wall light",
+    "pos": [
+      -33.1,
+      21.09,
+      195
+    ],
+    "size": [
+      0.15,
+      0.24,
+      2.6
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Bay 3 plate",
+    "pos": [
+      -31.3,
+      19.32,
+      195
+    ],
+    "size": [
+      3.2,
+      0.08,
+      3.1
+    ],
+    "hex": "3d6371",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 3 basalt gatepost",
+    "pos": [
+      -32.0,
+      20.74,
+      192.75
+    ],
+    "size": [
+      0.85,
+      3.4,
+      0.9
+    ],
+    "hex": "5c4d45",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.1,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay bolt",
+    "pos": [
+      -31.4,
+      21.47,
+      192.8
+    ],
+    "size": [
+      0.27,
+      0.23,
+      0.31
+    ],
+    "hex": "b6a086",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 3 basalt gatepost",
+    "pos": [
+      -32.0,
+      20.74,
+      197.25
+    ],
+    "size": [
+      0.85,
+      3.4,
+      0.9
+    ],
+    "hex": "5c4d45",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.1,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay bolt",
+    "pos": [
+      -31.4,
+      21.47,
+      197.2
+    ],
+    "size": [
+      0.27,
+      0.23,
+      0.31
+    ],
+    "hex": "b6a086",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay number",
+    "pos": [
+      -33.07,
+      20.56,
+      194.59
+    ],
+    "size": [
+      0.08,
+      0.26,
+      0.16
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Bay number",
+    "pos": [
+      -33.07,
+      20.56,
+      195.0
+    ],
+    "size": [
+      0.08,
+      0.26,
+      0.16
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Bay number",
+    "pos": [
+      -33.07,
+      20.56,
+      195.41
+    ],
+    "size": [
+      0.08,
+      0.26,
+      0.16
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Bay 4 landing",
+    "pos": [
+      -31.05,
+      22.42,
+      206
+    ],
+    "size": [
+      5.1,
+      1,
+      4.9
+    ],
+    "hex": "48404a",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 4 outer wall",
+    "pos": [
+      -33.55,
+      24.07,
+      206
+    ],
+    "size": [
+      0.7,
+      3.35,
+      5.3
+    ],
+    "hex": "343d49",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 4 wall light",
+    "pos": [
+      -33.1,
+      24.720000000000002,
+      206
+    ],
+    "size": [
+      0.15,
+      0.24,
+      2.6
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Bay 4 plate",
+    "pos": [
+      -31.3,
+      22.950000000000003,
+      206
+    ],
+    "size": [
+      3.2,
+      0.08,
+      3.1
+    ],
+    "hex": "3d6371",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 4 basalt gatepost",
+    "pos": [
+      -32.0,
+      24.37,
+      203.75
+    ],
+    "size": [
+      0.85,
+      3.4,
+      0.9
+    ],
+    "hex": "5c4d45",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.1,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay bolt",
+    "pos": [
+      -31.4,
+      25.1,
+      203.8
+    ],
+    "size": [
+      0.27,
+      0.23,
+      0.31
+    ],
+    "hex": "b6a086",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay 4 basalt gatepost",
+    "pos": [
+      -32.0,
+      24.37,
+      208.25
+    ],
+    "size": [
+      0.85,
+      3.4,
+      0.9
+    ],
+    "hex": "5c4d45",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.1,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay bolt",
+    "pos": [
+      -31.4,
+      25.1,
+      208.2
+    ],
+    "size": [
+      0.27,
+      0.23,
+      0.31
+    ],
+    "hex": "b6a086",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Bay number",
+    "pos": [
+      -33.07,
+      24.19,
+      205.59
+    ],
+    "size": [
+      0.08,
+      0.26,
+      0.16
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Bay number",
+    "pos": [
+      -33.07,
+      24.19,
+      206.0
+    ],
+    "size": [
+      0.08,
+      0.26,
+      0.16
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Bay number",
+    "pos": [
+      -33.07,
+      24.19,
+      206.41
+    ],
+    "size": [
+      0.08,
+      0.26,
+      0.16
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      8.780000000000001,
+      163
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      8.780000000000001,
+      163
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Embedded traction strip",
+    "pos": [
+      -26,
+      8.76,
+      163
+    ],
+    "size": [
+      5.1,
+      0.08,
+      0.115
+    ],
+    "hex": "61555b",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Dike support",
+    "pos": [
+      -22.0,
+      5.98,
+      163
+    ],
+    "size": [
+      2.8,
+      4.7,
+      2.6
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.53,
+    "az": -0.42,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      9.440000000000001,
+      165
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      9.440000000000001,
+      165
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      10.100000000000001,
+      167
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      10.100000000000001,
+      167
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Embedded traction strip",
+    "pos": [
+      -26,
+      10.08,
+      167
+    ],
+    "size": [
+      5.1,
+      0.08,
+      0.115
+    ],
+    "hex": "61555b",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      10.760000000000002,
+      169
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      10.760000000000002,
+      169
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Dike support",
+    "pos": [
+      -22.0,
+      7.960000000000001,
+      169
+    ],
+    "size": [
+      2.8,
+      4.7,
+      2.6
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.53,
+    "az": -0.42,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      11.420000000000002,
+      171
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      11.420000000000002,
+      171
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Embedded traction strip",
+    "pos": [
+      -26,
+      11.4,
+      171
+    ],
+    "size": [
+      5.1,
+      0.08,
+      0.115
+    ],
+    "hex": "61555b",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      12.080000000000002,
+      173
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      12.080000000000002,
+      173
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      12.740000000000002,
+      175
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      12.740000000000002,
+      175
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Embedded traction strip",
+    "pos": [
+      -26,
+      12.72,
+      175
+    ],
+    "size": [
+      5.1,
+      0.08,
+      0.115
+    ],
+    "hex": "61555b",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Dike support",
+    "pos": [
+      -22.0,
+      9.940000000000001,
+      175
+    ],
+    "size": [
+      2.8,
+      4.7,
+      2.6
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.53,
+    "az": -0.42,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      13.400000000000002,
+      177
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      13.400000000000002,
+      177
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      14.060000000000002,
+      179
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      14.060000000000002,
+      179
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Embedded traction strip",
+    "pos": [
+      -26,
+      14.040000000000001,
+      179
+    ],
+    "size": [
+      5.1,
+      0.08,
+      0.115
+    ],
+    "hex": "61555b",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      14.720000000000002,
+      181
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      14.720000000000002,
+      181
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Dike support",
+    "pos": [
+      -22.0,
+      11.920000000000002,
+      181
+    ],
+    "size": [
+      2.8,
+      4.7,
+      2.6
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.53,
+    "az": -0.42,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      15.380000000000003,
+      183
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      15.380000000000003,
+      183
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Embedded traction strip",
+    "pos": [
+      -26,
+      15.360000000000001,
+      183
+    ],
+    "size": [
+      5.1,
+      0.08,
+      0.115
+    ],
+    "hex": "61555b",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      16.040000000000003,
+      185
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      16.040000000000003,
+      185
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      16.7,
+      187
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      16.7,
+      187
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Embedded traction strip",
+    "pos": [
+      -26,
+      16.68,
+      187
+    ],
+    "size": [
+      5.1,
+      0.08,
+      0.115
+    ],
+    "hex": "61555b",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Dike support",
+    "pos": [
+      -22.0,
+      13.899999999999999,
+      187
+    ],
+    "size": [
+      2.8,
+      4.7,
+      2.6
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.53,
+    "az": -0.42,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      17.360000000000003,
+      189
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      17.360000000000003,
+      189
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      18.02,
+      191
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      18.02,
+      191
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Embedded traction strip",
+    "pos": [
+      -26,
+      18.0,
+      191
+    ],
+    "size": [
+      5.1,
+      0.08,
+      0.115
+    ],
+    "hex": "61555b",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      18.680000000000003,
+      193
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      18.680000000000003,
+      193
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Dike support",
+    "pos": [
+      -22.0,
+      15.880000000000003,
+      193
+    ],
+    "size": [
+      2.8,
+      4.7,
+      2.6
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.53,
+    "az": -0.42,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      19.34,
+      195
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      19.34,
+      195
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Embedded traction strip",
+    "pos": [
+      -26,
+      19.32,
+      195
+    ],
+    "size": [
+      5.1,
+      0.08,
+      0.115
+    ],
+    "hex": "61555b",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      20.000000000000004,
+      197
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      20.000000000000004,
+      197
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      20.66,
+      199
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      20.66,
+      199
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Embedded traction strip",
+    "pos": [
+      -26,
+      20.64,
+      199
+    ],
+    "size": [
+      5.1,
+      0.08,
+      0.115
+    ],
+    "hex": "61555b",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Dike support",
+    "pos": [
+      -22.0,
+      17.86,
+      199
+    ],
+    "size": [
+      2.8,
+      4.7,
+      2.6
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.53,
+    "az": -0.42,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      21.320000000000004,
+      201
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      21.320000000000004,
+      201
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      21.98,
+      203
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      21.98,
+      203
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Embedded traction strip",
+    "pos": [
+      -26,
+      21.96,
+      203
+    ],
+    "size": [
+      5.1,
+      0.08,
+      0.115
+    ],
+    "hex": "61555b",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      22.640000000000004,
+      205
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      22.640000000000004,
+      205
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Dike support",
+    "pos": [
+      -22.0,
+      19.840000000000003,
+      205
+    ],
+    "size": [
+      2.8,
+      4.7,
+      2.6
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.53,
+    "az": -0.42,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      23.3,
+      207
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      23.3,
+      207
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Embedded traction strip",
+    "pos": [
+      -26,
+      23.28,
+      207
+    ],
+    "size": [
+      5.1,
+      0.08,
+      0.115
+    ],
+    "hex": "61555b",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      23.960000000000004,
+      209
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      23.960000000000004,
+      209
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      24.62,
+      211
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      24.62,
+      211
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Embedded traction strip",
+    "pos": [
+      -26,
+      24.6,
+      211
+    ],
+    "size": [
+      5.1,
+      0.08,
+      0.115
+    ],
+    "hex": "61555b",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Dike support",
+    "pos": [
+      -22.0,
+      21.82,
+      211
+    ],
+    "size": [
+      2.8,
+      4.7,
+      2.6
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.53,
+    "az": -0.42,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -28.69,
+      25.280000000000005,
+      213
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock run rail marker",
+    "pos": [
+      -23.31,
+      25.280000000000005,
+      213
+    ],
+    "size": [
+      0.095,
+      0.07,
+      0.72
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.319,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Boulder cradle basalt",
+    "pos": [
+      -30,
+      27.3,
+      215
+    ],
+    "size": [
+      1.1,
+      5.1,
+      2.3
+    ],
+    "hex": "45393d",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.16,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Boulder cradle basalt",
+    "pos": [
+      -22,
+      27.3,
+      215
+    ],
+    "size": [
+      1.1,
+      5.1,
+      2.3
+    ],
+    "hex": "45393d",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.16,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Boulder release lintel",
+    "pos": [
+      -26,
+      30.3,
+      215
+    ],
+    "size": [
+      9,
+      1.1,
+      2.3
+    ],
+    "hex": "45393d",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rock warning",
+    "pos": [
+      -22.5,
+      10.9,
+      165.7
+    ],
+    "size": [
+      0.32,
+      0.32,
+      1.65
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Boulder marker",
+    "pos": [
+      -26,
+      27.7,
+      214
+    ],
+    "size": [
+      0.1,
+      0.1,
+      0.1
+    ],
+    "hex": "2a2630",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": "marker"
+  },
+  {
+    "name": "Forge foothold",
+    "pos": [
+      14.3,
+      7.9,
+      158
+    ],
+    "size": [
+      7.0,
+      1,
+      7.2
+    ],
+    "hex": "48404a",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forge spine",
+    "pos": [
+      30.75,
+      7.9,
+      159.4
+    ],
+    "size": [
+      7.5,
+      1,
+      9.1
+    ],
+    "hex": "48404a",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forge receiver deck",
+    "pos": [
+      29.8,
+      7.9,
+      175.2
+    ],
+    "size": [
+      8.0,
+      1,
+      5.6
+    ],
+    "hex": "48404a",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forge dock link",
+    "pos": [
+      23.0,
+      7.9,
+      174.8
+    ],
+    "size": [
+      8,
+      1,
+      4.3
+    ],
+    "hex": "48404a",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "SpanA",
+    "pos": [
+      22.45,
+      8.04,
+      158
+    ],
+    "size": [
+      9.3,
+      0.72,
+      3.65
+    ],
+    "hex": "796559",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": "span"
+  },
+  {
+    "name": "SpanB",
+    "pos": [
+      30.8,
+      8.04,
+      168.23
+    ],
+    "size": [
+      3.8,
+      0.72,
+      9.5
+    ],
+    "hex": "796559",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": "span"
+  },
+  {
+    "name": "ShutterA",
+    "pos": [
+      18.03,
+      10.75,
+      158
+    ],
+    "size": [
+      0.24,
+      4.7,
+      4.3
+    ],
+    "hex": "695247",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "ShutterB",
+    "pos": [
+      30.8,
+      10.75,
+      163.99
+    ],
+    "size": [
+      4.35,
+      4.7,
+      0.24
+    ],
+    "hex": "695247",
+    "solid": true,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "WeightA",
+    "pos": [
+      15.7,
+      8.47,
+      159.45
+    ],
+    "size": [
+      2.75,
+      0.13,
+      2.55
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "WeightB",
+    "pos": [
+      28.75,
+      8.47,
+      160.75
+    ],
+    "size": [
+      2.55,
+      0.13,
+      2.65
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "PinA",
+    "pos": [
+      28.1,
+      9.4,
+      156.25
+    ],
+    "size": [
+      0.74,
+      1.95,
+      0.7
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": [
+      "Gài chốt A",
+      "Phase · Sang đảo đối trọng"
+    ]
+  },
+  {
+    "name": "Bleed",
+    "pos": [
+      32.5,
+      9.4,
+      162.25
+    ],
+    "size": [
+      0.77,
+      1.95,
+      0.76
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": [
+      "Xả áp B",
+      "Phase · Đợi đèn xanh"
+    ]
+  },
+  {
+    "name": "PinB",
+    "pos": [
+      30.8,
+      8.47,
+      174.08
+    ],
+    "size": [
+      3.5,
+      0.13,
+      2.65
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Vent lamp",
+    "pos": [
+      33.25,
+      10.95,
+      162.75
+    ],
+    "size": [
+      0.31,
+      0.46,
+      1.0
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "ShortcutMarker",
+    "pos": [
+      10.6,
+      8.8,
+      156.0
+    ],
+    "size": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": "marker"
+  },
+  {
+    "name": "LongMarker",
+    "pos": [
+      -11,
+      8.8,
+      166
+    ],
+    "size": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "hex": "78d8e9",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": "marker"
+  },
+  {
+    "name": "Lift guide rail",
+    "pos": [
+      13.175,
+      13.565,
+      192.925
+    ],
+    "size": [
+      0.29,
+      0.37,
+      27.07079142222812
+    ],
+    "hex": "936653",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.4800362640183169,
+    "ay": 0.1496166162244553,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Lift guide rail",
+    "pos": [
+      20.375,
+      13.565,
+      192.925
+    ],
+    "size": [
+      0.29,
+      0.37,
+      27.07079142222812
+    ],
+    "hex": "936653",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.4800362640183169,
+    "ay": 0.1496166162244553,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Lift rail cross brace",
+    "pos": [
+      15.0,
+      7.38,
+      181.15
+    ],
+    "size": [
+      8.1,
+      0.34,
+      0.5
+    ],
+    "hex": "655052",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Lift bedrock pier",
+    "pos": [
+      15.0,
+      2.8782,
+      181.15
+    ],
+    "size": [
+      1.6,
+      8.7084,
+      1.26
+    ],
+    "hex": "393039",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.6607963267948966,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Lift rail cross brace",
+    "pos": [
+      15.8875,
+      10.48,
+      187.0375
+    ],
+    "size": [
+      8.1,
+      0.34,
+      0.5
+    ],
+    "hex": "655052",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Lift rail cross brace",
+    "pos": [
+      16.775,
+      13.58,
+      192.925
+    ],
+    "size": [
+      8.1,
+      0.34,
+      0.5
+    ],
+    "hex": "655052",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Lift bedrock pier",
+    "pos": [
+      16.775,
+      5.2962,
+      192.925
+    ],
+    "size": [
+      1.6,
+      16.0244,
+      1.26
+    ],
+    "hex": "393039",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.6607963267948966,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Lift rail cross brace",
+    "pos": [
+      17.6625,
+      16.68,
+      198.8125
+    ],
+    "size": [
+      8.1,
+      0.34,
+      0.5
+    ],
+    "hex": "655052",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Lift rail cross brace",
+    "pos": [
+      18.55,
+      19.78,
+      204.70000000000002
+    ],
+    "size": [
+      8.1,
+      0.34,
+      0.5
+    ],
+    "hex": "655052",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Lift bedrock pier",
+    "pos": [
+      18.55,
+      7.714200000000001,
+      204.70000000000002
+    ],
+    "size": [
+      1.6,
+      23.3404,
+      1.26
+    ],
+    "hex": "393039",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.6607963267948966,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged edge rail",
+    "pos": [
+      27.1,
+      9.35,
+      155.1
+    ],
+    "size": [
+      0.14,
+      0.16,
+      1.8
+    ],
+    "hex": "b59576",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged rail post",
+    "pos": [
+      27.1,
+      8.9,
+      155.1
+    ],
+    "size": [
+      0.14,
+      1.05,
+      0.16
+    ],
+    "hex": "745a52",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged edge rail",
+    "pos": [
+      33.5,
+      9.35,
+      155.1
+    ],
+    "size": [
+      0.14,
+      0.16,
+      1.8
+    ],
+    "hex": "b59576",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged rail post",
+    "pos": [
+      33.5,
+      8.9,
+      155.1
+    ],
+    "size": [
+      0.14,
+      1.05,
+      0.16
+    ],
+    "hex": "745a52",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged edge rail",
+    "pos": [
+      27.1,
+      9.35,
+      161.0
+    ],
+    "size": [
+      0.14,
+      0.16,
+      1.8
+    ],
+    "hex": "b59576",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged rail post",
+    "pos": [
+      27.1,
+      8.9,
+      161.0
+    ],
+    "size": [
+      0.14,
+      1.05,
+      0.16
+    ],
+    "hex": "745a52",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged edge rail",
+    "pos": [
+      33.5,
+      9.35,
+      161.0
+    ],
+    "size": [
+      0.14,
+      0.16,
+      1.8
+    ],
+    "hex": "b59576",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged rail post",
+    "pos": [
+      33.5,
+      8.9,
+      161.0
+    ],
+    "size": [
+      0.14,
+      1.05,
+      0.16
+    ],
+    "hex": "745a52",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged edge rail",
+    "pos": [
+      27.1,
+      9.35,
+      173.0
+    ],
+    "size": [
+      0.14,
+      0.16,
+      1.8
+    ],
+    "hex": "b59576",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged rail post",
+    "pos": [
+      27.1,
+      8.9,
+      173.0
+    ],
+    "size": [
+      0.14,
+      1.05,
+      0.16
+    ],
+    "hex": "745a52",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged edge rail",
+    "pos": [
+      33.5,
+      9.35,
+      173.0
+    ],
+    "size": [
+      0.14,
+      0.16,
+      1.8
+    ],
+    "hex": "b59576",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged rail post",
+    "pos": [
+      33.5,
+      8.9,
+      173.0
+    ],
+    "size": [
+      0.14,
+      1.05,
+      0.16
+    ],
+    "hex": "745a52",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged edge rail",
+    "pos": [
+      27.1,
+      9.35,
+      177.5
+    ],
+    "size": [
+      0.14,
+      0.16,
+      1.8
+    ],
+    "hex": "b59576",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged rail post",
+    "pos": [
+      27.1,
+      8.9,
+      177.5
+    ],
+    "size": [
+      0.14,
+      1.05,
+      0.16
+    ],
+    "hex": "745a52",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged edge rail",
+    "pos": [
+      33.5,
+      9.35,
+      177.5
+    ],
+    "size": [
+      0.14,
+      0.16,
+      1.8
+    ],
+    "hex": "b59576",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Forged rail post",
+    "pos": [
+      33.5,
+      8.9,
+      177.5
+    ],
+    "size": [
+      0.14,
+      1.05,
+      0.16
+    ],
+    "hex": "745a52",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Vent riser",
+    "pos": [
+      33.3,
+      7.095000000000001,
+      163.8
+    ],
+    "size": [
+      0.32,
+      0.41,
+      10.42
+    ],
+    "hex": "8c6457",
+    "solid": false,
+    "kind": "Block",
+    "ax": -1.5707963267948966,
+    "ay": 0.0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Clamped pipe joint",
+    "pos": [
+      33.3,
+      5.0,
+      163.8
+    ],
+    "size": [
+      0.52,
+      0.17,
+      0.55
+    ],
+    "hex": "bd936f",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 1.57,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Clamped pipe joint",
+    "pos": [
+      33.3,
+      7.6,
+      163.8
+    ],
+    "size": [
+      0.52,
+      0.17,
+      0.55
+    ],
+    "hex": "bd936f",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 1.57,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Clamped pipe joint",
+    "pos": [
+      33.3,
+      10.15,
+      163.8
+    ],
+    "size": [
+      0.52,
+      0.17,
+      0.55
+    ],
+    "hex": "bd936f",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 1.57,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Clamped pipe joint",
+    "pos": [
+      33.3,
+      12.25,
+      163.8
+    ],
+    "size": [
+      0.52,
+      0.17,
+      0.55
+    ],
+    "hex": "bd936f",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 1.57,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Vent deposit",
+    "pos": [
+      32.349999999999994,
+      11.825000000000001,
+      163.8
+    ],
+    "size": [
+      0.18,
+      0.27,
+      2.1199999999999988
+    ],
+    "hex": "7c5549",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.0,
+    "ay": -1.5707963267948966,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Vent riser",
+    "pos": [
+      33.75,
+      7.095000000000001,
+      163.8
+    ],
+    "size": [
+      0.32,
+      0.41,
+      10.42
+    ],
+    "hex": "8c6457",
+    "solid": false,
+    "kind": "Block",
+    "ax": -1.5707963267948966,
+    "ay": 0.0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Clamped pipe joint",
+    "pos": [
+      33.75,
+      5.0,
+      163.8
+    ],
+    "size": [
+      0.52,
+      0.17,
+      0.55
+    ],
+    "hex": "bd936f",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 1.57,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Clamped pipe joint",
+    "pos": [
+      33.75,
+      7.6,
+      163.8
+    ],
+    "size": [
+      0.52,
+      0.17,
+      0.55
+    ],
+    "hex": "bd936f",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 1.57,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Clamped pipe joint",
+    "pos": [
+      33.75,
+      10.15,
+      163.8
+    ],
+    "size": [
+      0.52,
+      0.17,
+      0.55
+    ],
+    "hex": "bd936f",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 1.57,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Clamped pipe joint",
+    "pos": [
+      33.75,
+      12.25,
+      163.8
+    ],
+    "size": [
+      0.52,
+      0.17,
+      0.55
+    ],
+    "hex": "bd936f",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 1.57,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Vent deposit",
+    "pos": [
+      32.8,
+      11.825000000000001,
+      163.8
+    ],
+    "size": [
+      0.18,
+      0.27,
+      2.1199999999999988
+    ],
+    "hex": "7c5549",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.0,
+    "ay": -1.5707963267948966,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Vent riser",
+    "pos": [
+      34.199999999999996,
+      7.095000000000001,
+      163.8
+    ],
+    "size": [
+      0.32,
+      0.41,
+      10.42
+    ],
+    "hex": "8c6457",
+    "solid": false,
+    "kind": "Block",
+    "ax": -1.5707963267948966,
+    "ay": 0.0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Clamped pipe joint",
+    "pos": [
+      34.199999999999996,
+      5.0,
+      163.8
+    ],
+    "size": [
+      0.52,
+      0.17,
+      0.55
+    ],
+    "hex": "bd936f",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 1.57,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Clamped pipe joint",
+    "pos": [
+      34.199999999999996,
+      7.6,
+      163.8
+    ],
+    "size": [
+      0.52,
+      0.17,
+      0.55
+    ],
+    "hex": "bd936f",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 1.57,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Clamped pipe joint",
+    "pos": [
+      34.199999999999996,
+      10.15,
+      163.8
+    ],
+    "size": [
+      0.52,
+      0.17,
+      0.55
+    ],
+    "hex": "bd936f",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 1.57,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Clamped pipe joint",
+    "pos": [
+      34.199999999999996,
+      12.25,
+      163.8
+    ],
+    "size": [
+      0.52,
+      0.17,
+      0.55
+    ],
+    "hex": "bd936f",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 1.57,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Vent deposit",
+    "pos": [
+      33.25,
+      11.825000000000001,
+      163.8
+    ],
+    "size": [
+      0.18,
+      0.27,
+      2.1199999999999988
+    ],
+    "hex": "7c5549",
+    "solid": false,
+    "kind": "Block",
+    "ax": -0.0,
+    "ay": -1.5707963267948966,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      11,
+      7.6,
+      155.6
+    ],
+    "size": [
+      1.3,
+      0.55,
+      1.4
+    ],
+    "hex": "826653",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      11,
+      7.05,
+      155.6
+    ],
+    "size": [
+      1.07,
+      0.55,
+      1.3099999999999998
+    ],
+    "hex": "4b3d3a",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.25,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      11,
+      6.5,
+      155.6
+    ],
+    "size": [
+      0.8400000000000001,
+      0.55,
+      1.22
+    ],
+    "hex": "302b33",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.5,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Guide beacon",
+    "pos": [
+      11,
+      9.07,
+      155.6
+    ],
+    "size": [
+      0.21,
+      0.48,
+      0.21
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      17.55,
+      7.6,
+      160.8
+    ],
+    "size": [
+      1.3,
+      0.55,
+      1.4
+    ],
+    "hex": "826653",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      17.55,
+      7.05,
+      160.8
+    ],
+    "size": [
+      1.07,
+      0.55,
+      1.3099999999999998
+    ],
+    "hex": "4b3d3a",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.25,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      17.55,
+      6.5,
+      160.8
+    ],
+    "size": [
+      0.8400000000000001,
+      0.55,
+      1.22
+    ],
+    "hex": "302b33",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.5,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Guide beacon",
+    "pos": [
+      17.55,
+      9.07,
+      160.8
+    ],
+    "size": [
+      0.21,
+      0.48,
+      0.21
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      27.6,
+      7.6,
+      155.3
+    ],
+    "size": [
+      1.3,
+      0.55,
+      1.4
+    ],
+    "hex": "826653",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      27.6,
+      7.05,
+      155.3
+    ],
+    "size": [
+      1.07,
+      0.55,
+      1.3099999999999998
+    ],
+    "hex": "4b3d3a",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.25,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      27.6,
+      6.5,
+      155.3
+    ],
+    "size": [
+      0.8400000000000001,
+      0.55,
+      1.22
+    ],
+    "hex": "302b33",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.5,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Guide beacon",
+    "pos": [
+      27.6,
+      9.07,
+      155.3
+    ],
+    "size": [
+      0.21,
+      0.48,
+      0.21
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      33.5,
+      7.6,
+      156.4
+    ],
+    "size": [
+      1.3,
+      0.55,
+      1.4
+    ],
+    "hex": "826653",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      33.5,
+      7.05,
+      156.4
+    ],
+    "size": [
+      1.07,
+      0.55,
+      1.3099999999999998
+    ],
+    "hex": "4b3d3a",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.25,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      33.5,
+      6.5,
+      156.4
+    ],
+    "size": [
+      0.8400000000000001,
+      0.55,
+      1.22
+    ],
+    "hex": "302b33",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.5,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Guide beacon",
+    "pos": [
+      33.5,
+      9.07,
+      156.4
+    ],
+    "size": [
+      0.21,
+      0.48,
+      0.21
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      33.7,
+      7.6,
+      176.3
+    ],
+    "size": [
+      1.3,
+      0.55,
+      1.4
+    ],
+    "hex": "826653",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      33.7,
+      7.05,
+      176.3
+    ],
+    "size": [
+      1.07,
+      0.55,
+      1.3099999999999998
+    ],
+    "hex": "4b3d3a",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.25,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      33.7,
+      6.5,
+      176.3
+    ],
+    "size": [
+      0.8400000000000001,
+      0.55,
+      1.22
+    ],
+    "hex": "302b33",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.5,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Guide beacon",
+    "pos": [
+      33.7,
+      9.07,
+      176.3
+    ],
+    "size": [
+      0.21,
+      0.48,
+      0.21
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      25.8,
+      7.6,
+      175.8
+    ],
+    "size": [
+      1.3,
+      0.55,
+      1.4
+    ],
+    "hex": "826653",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.0,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      25.8,
+      7.05,
+      175.8
+    ],
+    "size": [
+      1.07,
+      0.55,
+      1.3099999999999998
+    ],
+    "hex": "4b3d3a",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.25,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Soot stained flange",
+    "pos": [
+      25.8,
+      6.5,
+      175.8
+    ],
+    "size": [
+      0.8400000000000001,
+      0.55,
+      1.22
+    ],
+    "hex": "302b33",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0.5,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Guide beacon",
+    "pos": [
+      25.8,
+      9.07,
+      175.8
+    ],
+    "size": [
+      0.21,
+      0.48,
+      0.21
+    ],
+    "hex": "ff9c36",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -40.26833522629188,
+      14.254010995269518,
+      145.30437889317122
+    ],
+    "size": [
+      4.6881085993564655,
+      37.83354971645822,
+      5.891980529638664
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.0720150584877981,
+    "az": 1.7762842643625563,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -43.468335226291885,
+      14.254010995269518,
+      143.72810734566585
+    ],
+    "size": [
+      4.147239738063893,
+      37.83354971645822,
+      3.3000711696068756
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.007518917055801516,
+    "az": 1.7187041977652118,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      -32.38142866048324,
+      51.61892298929054,
+      144.0
+    ],
+    "size": [
+      9.904786153930004,
+      13.723350314109613,
+      10.796771859674305
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.26830955035346893,
+    "ay": 2.301184077359419,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -45.804409050021064,
+      23.0155407885727,
+      151.00077677031032
+    ],
+    "size": [
+      3.604622699227849,
+      49.214821554647855,
+      6.567980507354559
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.051330277586558004,
+    "az": 1.424397840038653,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -49.00440905002107,
+      23.0155407885727,
+      148.44496036976838
+    ],
+    "size": [
+      4.195960970192526,
+      49.214821554647855,
+      5.202294651173084
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.11246562226622296,
+    "az": 1.7531488341899237,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      -34.20099365465982,
+      38.60917336246596,
+      149.7
+    ],
+    "size": [
+      2.112443449879946,
+      10.40580323393032,
+      3.6794016725754366
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.07538203431656126,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -41.594908169874046,
+      15.839015680204565,
+      154.72211827829847
+    ],
+    "size": [
+      6.275308760088553,
+      40.369540980710575,
+      6.793008790833216
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.017736775596383758,
+    "az": 1.4016023424635076,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -44.79490816987405,
+      15.839015680204565,
+      154.94821415639836
+    ],
+    "size": [
+      6.328960676864611,
+      40.369540980710575,
+      3.267963039616708
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.17238969156022954,
+    "az": 1.462333432568837,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      -36.69395769358681,
+      51.02233238470985,
+      155.4
+    ],
+    "size": [
+      10.002874239714322,
+      11.98465786930062,
+      5.928591738220678
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.36832952988963996,
+    "ay": 0.5762271572452677,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -43.34664008521504,
+      22.22636250870186,
+      160.77499649185575
+    ],
+    "size": [
+      5.675148634516235,
+      45.82859150107201,
+      4.397074740357398
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.12145627228081063,
+    "az": 1.785516080516058,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -46.546640085215046,
+      22.22636250870186,
+      160.62172912702022
+    ],
+    "size": [
+      3.3337779236294707,
+      45.82859150107201,
+      3.1351728772068514
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.06388271314000238,
+    "az": 1.625220198638175,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      -33.723919800921465,
+      42.769389351831315,
+      161.1
+    ],
+    "size": [
+      4.462528460803345,
+      10.981553002850843,
+      2.7391269536261684
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.24578988928111295,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -45.27422015660358,
+      21.511880251935022,
+      166.01680742608545
+    ],
+    "size": [
+      4.55227481819849,
+      49.51689919215561,
+      4.092072126960258
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.026163224410574226,
+    "az": 1.766643595299301,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -48.474220156603586,
+      21.511880251935022,
+      167.93314637963223
+    ],
+    "size": [
+      3.6888741074022304,
+      49.51689919215561,
+      6.807469389486753
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.1769783733139014,
+    "az": 1.786647065057504,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      -33.22400148089263,
+      53.0759052826938,
+      166.8
+    ],
+    "size": [
+      7.858470596844284,
+      17.167195539667503,
+      9.41715259409317
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.4281091754051022,
+    "ay": 1.1381251452411159,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -39.5410820689757,
+      15.698314444933352,
+      171.55279563811908
+    ],
+    "size": [
+      6.905804603558797,
+      40.57346658297239,
+      3.283216175351221
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.02988761739877069,
+    "az": 1.41375404210744,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -42.7410820689757,
+      15.698314444933352,
+      171.36449852065567
+    ],
+    "size": [
+      4.247824917643156,
+      40.57346658297239,
+      5.516130248582321
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.1743437934142631,
+    "az": 1.5908291292519483,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      -33.13360648241603,
+      39.011332606328686,
+      172.5
+    ],
+    "size": [
+      4.414383828759726,
+      7.487112405245383,
+      4.419807858911195
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.2088627184582948,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -41.07336273153151,
+      21.196653807578162,
+      177.45842850258165
+    ],
+    "size": [
+      4.541364123787214,
+      46.076494295237715,
+      4.224436079272859
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.06573577622312532,
+    "az": 1.4275798729081937,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -44.27336273153151,
+      21.196653807578162,
+      177.87903522187406
+    ],
+    "size": [
+      3.252152713070212,
+      46.076494295237715,
+      3.4958330727180584
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.17977192869751646,
+    "az": 1.7295430301229788,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      -26.804981073039794,
+      45.02807658034707,
+      178.2
+    ],
+    "size": [
+      9.220219407411786,
+      11.975480604796164,
+      8.67589627542344
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.13662942086008578,
+    "ay": 2.7462205710356553,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -44.857881057498695,
+      13.464521465621402,
+      184.95013364121897
+    ],
+    "size": [
+      3.683971960129501,
+      27.762604499835554,
+      5.2229842322820605
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.004218805295540917,
+    "az": 1.552898394234648,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -48.0578810574987,
+      13.464521465621402,
+      182.42956662985225
+    ],
+    "size": [
+      6.0842700359149635,
+      27.762604499835554,
+      6.449270516680032
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.16107748263030786,
+    "az": 1.4685906769021049,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      -22.69990621632656,
+      38.2952079626705,
+      183.9
+    ],
+    "size": [
+      3.2576360604401797,
+      5.8019479239324605,
+      2.550599245115408
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.18185654909870552,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -41.845714385643944,
+      23.71372111475631,
+      190.66801061841906
+    ],
+    "size": [
+      4.853328948623197,
+      48.50097547438362,
+      6.226003608794093
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.04979897214915874,
+    "az": 1.5221381354921832,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -45.04571438564395,
+      23.71372111475631,
+      190.0593425253764
+    ],
+    "size": [
+      5.72059804952614,
+      48.50097547438362,
+      6.834745518304745
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.02835192787789695,
+    "az": 1.7363563287022261,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      -34.69234547967002,
+      51.869888155362815,
+      189.6
+    ],
+    "size": [
+      12.636789440695754,
+      12.409343240672817,
+      9.357118900479222
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.40072622390805435,
+    "ay": 0.28139806294728975,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -41.95579515405406,
+      17.04103597372593,
+      194.7586713694647
+    ],
+    "size": [
+      6.9041605532943215,
+      34.643980700427754,
+      3.458689960922726
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.16195986839755427,
+    "az": 1.5930527544696291,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -45.15579515405406,
+      17.04103597372593,
+      194.43267887936588
+    ],
+    "size": [
+      4.983549374751111,
+      34.643980700427754,
+      6.453983726490734
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.14746549658595529,
+    "az": 1.6635026975302922,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      -31.903525953997892,
+      40.99468941165815,
+      195.3
+    ],
+    "size": [
+      4.142626476371692,
+      5.683107308531011,
+      2.5704031129538305
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.24879908275604895,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -43.21950958340425,
+      17.144859336780776,
+      199.72072364472697
+    ],
+    "size": [
+      4.166443694568639,
+      35.53830574208375,
+      4.204521781635995
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.035550346680654654,
+    "az": 1.5587819772503324,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -46.419509583404256,
+      17.144859336780776,
+      200.64563008225895
+    ],
+    "size": [
+      6.579481199320414,
+      35.53830574208375,
+      3.9221447112976735
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.14205910425716073,
+    "az": 1.6847284516097645,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      -38.66787481563716,
+      49.03072500272494,
+      201.0
+    ],
+    "size": [
+      7.144073556233892,
+      10.194173934409125,
+      6.155196457550765
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.3202588960787738,
+    "ay": 0.8896448640544031,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -41.42433333119779,
+      9.383618057680577,
+      207.0340977090871
+    ],
+    "size": [
+      4.633566486781437,
+      27.767510775110335,
+      4.3916458628675725
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.10896198550199652,
+    "az": 1.4398853116771235,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -44.624333331197796,
+      9.383618057680577,
+      207.67915422232122
+    ],
+    "size": [
+      3.2751402035634225,
+      27.767510775110335,
+      3.8903945274287435
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.01379300736143313,
+    "az": 1.464739109908258,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      -29.950632002001356,
+      37.41675435154275,
+      206.7
+    ],
+    "size": [
+      2.69952036910493,
+      7.431082114004481,
+      3.446508711094812
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.1419806988598747,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -43.75668770884588,
+      22.144519985680716,
+      211.31241336446462
+    ],
+    "size": [
+      4.526895085642919,
+      50.2067164521421,
+      6.307859467898769
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.16886862994817026,
+    "az": 1.5306216772032197,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -46.956687708845884,
+      22.144519985680716,
+      211.4940901996796
+    ],
+    "size": [
+      5.100259699207757,
+      50.2067164521421,
+      4.850895662548997
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.1220609318452141,
+    "az": 1.5780628327974084,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      -34.51224475966959,
+      45.16479312691782,
+      212.4
+    ],
+    "size": [
+      14.489952907623367,
+      13.487280461298166,
+      8.13864276692396
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.44619720363141946,
+    "ay": 0.6246056176221739,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -43.00954346392003,
+      20.69280534337294,
+      219.08698467067677
+    ],
+    "size": [
+      5.849358377902069,
+      48.61968930263575,
+      5.49935669580726
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.09234379400808185,
+    "az": 1.7644349024583101,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -46.209543463920035,
+      20.69280534337294,
+      218.00897575298407
+    ],
+    "size": [
+      5.195578099185241,
+      48.61968930263575,
+      6.839902463219971
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.10495717168497641,
+    "az": 1.5189249245426761,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      -31.33061086400993,
+      40.923514207577355,
+      218.10000000000002
+    ],
+    "size": [
+      3.21253478268828,
+      11.814654415888878,
+      3.7474383163245717
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.24160614761545102,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -44.49802510134826,
+      17.92282905154451,
+      222.31803950512938
+    ],
+    "size": [
+      3.284273481510205,
+      45.32939617433101,
+      5.552140279406013
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.033716884823386334,
+    "az": 1.5632284270671888,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -47.698025101348264,
+      17.92282905154451,
+      223.9807351555219
+    ],
+    "size": [
+      7.007955539159433,
+      45.32939617433101,
+      4.714946711998579
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.15086402504940655,
+    "az": 1.4761136801500634,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      -38.72062191223,
+      45.597451569990675,
+      223.8
+    ],
+    "size": [
+      8.251940619221365,
+      15.145713154546886,
+      9.563822258237838
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.022861738454069802,
+    "ay": 0.9924395177320796,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -41.2962456834178,
+      20.399024850216602,
+      229.973189876512
+    ],
+    "size": [
+      5.1269521563059035,
+      48.972888831887396,
+      4.176817328619588
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.019325832103261192,
+    "az": 1.664418524936667,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -44.496245683417804,
+      20.399024850216602,
+      229.31998166904745
+    ],
+    "size": [
+      6.699135992557521,
+      48.972888831887396,
+      4.111579672271103
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.16471095313365666,
+    "az": 1.7923768411649845,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      -25.675253006625944,
+      35.143234280939176,
+      229.5
+    ],
+    "size": [
+      3.7636739260270624,
+      10.50477156388376,
+      2.635388975506005
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.05747064741259933,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -43.81960024865381,
+      19.99505873503853,
+      235.70994567502586
+    ],
+    "size": [
+      7.221544193946222,
+      49.121166906246366,
+      6.801160308616355
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.13448572591517163,
+    "az": 1.5628449328141052,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -47.019600248653816,
+      19.99505873503853,
+      234.8540294855789
+    ],
+    "size": [
+      3.7745029466453395,
+      49.121166906246366,
+      4.3312888706490735
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.04888547424947168,
+    "az": 1.717133625270502,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      -36.22945770014006,
+      42.6852204768809,
+      235.2
+    ],
+    "size": [
+      9.638148253929923,
+      10.69058979994487,
+      5.281035715061112
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.30654049253837756,
+    "ay": 0.3433690981335954,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -44.228674625984816,
+      19.861219214702036,
+      240.48870380528712
+    ],
+    "size": [
+      4.148373926825404,
+      45.714206066601456,
+      6.45136879318839
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.13099109452636665,
+    "az": 1.4111199992403107,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -47.42867462598482,
+      19.861219214702036,
+      241.20140101326402
+    ],
+    "size": [
+      5.797226368411907,
+      45.714206066601456,
+      3.849566569050981
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.0614936663248469,
+    "az": 1.4938238873577623,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      -29.639685572734255,
+      41.092243423863614,
+      240.9
+    ],
+    "size": [
+      4.187247102186589,
+      6.465117485586563,
+      3.279572709802051
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.042413438686109695,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -45.24452447212666,
+      24.090403357023934,
+      246.23231476990694
+    ],
+    "size": [
+      5.5360447240146975,
+      55.02451416765677,
+      5.8732773784889405
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.10719135152135234,
+    "az": 1.5221077083002656,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -48.444524472126666,
+      24.090403357023934,
+      246.44044579212576
+    ],
+    "size": [
+      6.3777273510097965,
+      55.02451416765677,
+      5.559680736051147
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.031214487065131746,
+    "az": 1.5633760546945672,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      -30.215082254679782,
+      43.98185830080244,
+      246.60000000000002
+    ],
+    "size": [
+      13.69416754847056,
+      10.783042612395988,
+      11.724150904968168
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.17854280651852628,
+    "ay": 1.8320336923286695,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -41.449981507067676,
+      21.75229438272656,
+      251.18346516024116
+    ],
+    "size": [
+      3.6400025882700273,
+      50.737889793280374,
+      4.4817377982085365
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.10808689701163249,
+    "az": 1.4446207898549086,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      -44.64998150706768,
+      21.75229438272656,
+      253.77399797451656
+    ],
+    "size": [
+      3.3232431018805473,
+      50.737889793280374,
+      4.870334377826184
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.1480830183773219,
+    "az": 1.4799058952126163,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      -34.30759636052309,
+      42.01205101265346,
+      252.3
+    ],
+    "size": [
+      3.3758006975180708,
+      10.860806537531777,
+      4.0151619492521595
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.23050318578587758,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      41.89982110018472,
+      17.093555672796693,
+      142.610120798302
+    ],
+    "size": [
+      6.78988030492326,
+      41.93317254904793,
+      6.504535348697177
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.1651520225505344,
+    "az": 1.3976433663160808,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      45.09982110018472,
+      17.093555672796693,
+      143.3422001511859
+    ],
+    "size": [
+      6.626691624890055,
+      41.93317254904793,
+      3.62127176731585
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.0340120773464104,
+    "az": 1.7064920198701865,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      36.27901411026612,
+      43.950214611808704,
+      144.0
+    ],
+    "size": [
+      8.403215164678766,
+      12.791256492117363,
+      11.985968191973567
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.28838474149413973,
+    "ay": 1.1048592178265828,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      43.3300927397058,
+      25.462273131718625,
+      148.81342384834642
+    ],
+    "size": [
+      3.462541744485874,
+      51.33806545196926,
+      6.593094111530233
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.002731904158436632,
+    "az": 1.3836047301646204,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      46.5300927397058,
+      25.462273131718625,
+      148.2491597030583
+    ],
+    "size": [
+      4.629647930554305,
+      51.33806545196926,
+      5.869671872997994
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.13923511108985842,
+    "az": 1.4247813125239808,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      30.062546568613854,
+      42.5091666387863,
+      149.7
+    ],
+    "size": [
+      4.510664559778711,
+      9.333056144149541,
+      4.323106050271326
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.22507489436995454,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      43.16241650434083,
+      18.119463074408067,
+      155.37437017366213
+    ],
+    "size": [
+      3.270327234261084,
+      36.588360522569005,
+      5.47662175331096
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.09356485921252655,
+    "az": 1.4498663282652124,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      46.362416504340835,
+      18.119463074408067,
+      154.17967653289796
+    ],
+    "size": [
+      3.462014828930343,
+      36.588360522569005,
+      4.360910368087916
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.060523684038727626,
+    "az": 1.7048396051089847,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      31.87093494793239,
+      51.53431272043331,
+      155.4
+    ],
+    "size": [
+      11.287586285157733,
+      14.702804293048953,
+      8.962673649050721
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.40577326155023563,
+    "ay": 1.5282359951840103,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      44.210562247569314,
+      14.395982486865618,
+      160.14211268456484
+    ],
+    "size": [
+      4.959347573936112,
+      35.5558576000391,
+      6.214338351527685
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.09177524914011387,
+    "az": 1.348553894583322,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      47.41056224756932,
+      14.395982486865618,
+      160.14443641069445
+    ],
+    "size": [
+      6.764353404458854,
+      35.5558576000391,
+      5.166563265258066
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.17078611011597575,
+    "az": 1.6401632074693626,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      34.44504580168633,
+      34.04046606045836,
+      161.1
+    ],
+    "size": [
+      3.4411365460843037,
+      10.046237680422525,
+      3.7488680499154565
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.04348839417217665,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      41.31939880011226,
+      18.017191036584677,
+      166.98302080513528
+    ],
+    "size": [
+      6.731419161772687,
+      39.595864831776936,
+      3.1430407898991044
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.11702728182729377,
+    "az": 1.4592694661292225,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      44.51939880011226,
+      18.017191036584677,
+      166.3420127152031
+    ],
+    "size": [
+      5.903322199720767,
+      39.595864831776936,
+      3.30274316914471
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.014850999085004174,
+    "az": 1.5517471100912112,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      27.47132302939741,
+      51.52684291475445,
+      166.8
+    ],
+    "size": [
+      13.670110195152354,
+      10.098470552330221,
+      9.356701107802374
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.17141805920708986,
+    "ay": 2.341465557153968,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      40.40866158903174,
+      22.590866173402862,
+      171.4792160939081
+    ],
+    "size": [
+      3.553350986095947,
+      52.8630707320394,
+      4.203828027362184
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.07328108772042859,
+    "az": 1.5095304455740846,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      43.60866158903174,
+      22.590866173402862,
+      172.34418392665432
+    ],
+    "size": [
+      6.586212739353024,
+      52.8630707320394,
+      6.231439191152058
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.1388132103641932,
+    "az": 1.3423438954394842,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      29.569356182881727,
+      44.47417260533645,
+      172.5
+    ],
+    "size": [
+      2.780720479543189,
+      6.112261870986739,
+      3.8548045755694726
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.11055416492711612,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      39.32919635429041,
+      23.73259271222529,
+      177.77402809104927
+    ],
+    "size": [
+      5.728079635370831,
+      50.353504922514375,
+      6.764851779334937
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.06730639738600047,
+    "az": 1.3887221277306772,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      42.52919635429041,
+      23.73259271222529,
+      179.4552100462067
+    ],
+    "size": [
+      5.890331214182469,
+      50.353504922514375,
+      5.356132416231384
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.10058737178809056,
+    "az": 1.5257796290276113,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      31.207013412958723,
+      44.10753276802682,
+      178.2
+    ],
+    "size": [
+      9.656188691692783,
+      13.43173520212021,
+      8.655862546345805
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.49271514263732974,
+    "ay": 2.419284803626062,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      45.6371086528419,
+      10.917612615484758,
+      182.78877512578794
+    ],
+    "size": [
+      4.750353087023122,
+      25.199613437589637,
+      3.008706257652855
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.029478898809603665,
+    "az": 1.4948157843228,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      48.837108652841906,
+      10.917612615484758,
+      184.81044159834323
+    ],
+    "size": [
+      7.007478454463476,
+      25.199613437589637,
+      3.8359554142398333
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.1250536453183241,
+    "az": 1.6017367806617298,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      22.544113332063606,
+      34.44101206003991,
+      183.9
+    ],
+    "size": [
+      3.476201262339936,
+      12.467876991945019,
+      2.605238664057208
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.16518383202488157,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      39.84887090060717,
+      24.435737847700647,
+      190.99136695763866
+    ],
+    "size": [
+      6.462704203778167,
+      50.12319534485798,
+      3.714610461943037
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.10765320543458348,
+    "az": 1.6480874675676151,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      43.04887090060717,
+      24.435737847700647,
+      189.87593392811954
+    ],
+    "size": [
+      7.0094278776665515,
+      50.12319534485798,
+      5.141579967803686
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.16083484946914917,
+    "az": 1.5165549357377597,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      34.44757397753347,
+      46.82757054539368,
+      189.6
+    ],
+    "size": [
+      14.541226622037822,
+      14.130409616322279,
+      10.291639250345519
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.21527240294303107,
+    "ay": 2.5174640036951788,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      45.097766193249875,
+      12.417650821437947,
+      196.71298542936074
+    ],
+    "size": [
+      3.2105117943978567,
+      27.318722547647294,
+      4.003147603769827
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.06762001345349526,
+    "az": 1.7042826840502516,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      48.29776619324988,
+      12.417650821437947,
+      196.3886912506695
+    ],
+    "size": [
+      3.200012139827519,
+      27.318722547647294,
+      5.478131955420164
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.16598451203094478,
+    "az": 1.5589038777736715,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      24.732695146040673,
+      39.03952843906479,
+      195.3
+    ],
+    "size": [
+      4.782752113581944,
+      9.439795232037927,
+      5.056272032025216
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.13822573748635913,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      42.27573841583629,
+      23.018326593145048,
+      200.1812901331838
+    ],
+    "size": [
+      4.291786184391727,
+      51.401432357995006,
+      6.615770190411448
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.03533543437250994,
+    "az": 1.7299687863414108,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      45.47573841583629,
+      23.018326593145048,
+      202.37537471002096
+    ],
+    "size": [
+      4.858250454558046,
+      51.401432357995006,
+      4.767256967990189
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.07105409805503032,
+    "az": 1.364497472685851,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      29.845514987519692,
+      49.074771525554524,
+      201.0
+    ],
+    "size": [
+      13.15257694451088,
+      16.921193583751364,
+      8.109734735580226
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.05327972358138544,
+    "ay": 1.4629601076703798,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      43.459325084798536,
+      10.904066884401937,
+      205.3373538037102
+    ],
+    "size": [
+      6.567278892960005,
+      25.267880614350556,
+      6.5878476691086725
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.04710155738241223,
+    "az": 1.6836902727832292,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      46.65932508479854,
+      10.904066884401937,
+      205.45942406358657
+    ],
+    "size": [
+      5.582430473475311,
+      25.267880614350556,
+      5.147302290190277
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.17933222652802092,
+    "az": 1.6321416360790273,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      32.76230448607622,
+      33.62854940309824,
+      206.7
+    ],
+    "size": [
+      2.932441833120324,
+      9.51076036535973,
+      3.940802941802742
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.024284947876141383,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      41.89752323502278,
+      11.847709770426023,
+      210.94002793743152
+    ],
+    "size": [
+      6.181394726814792,
+      29.146318402092124,
+      6.74920468408998
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.0743243428934702,
+    "az": 1.5625630430026365,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      45.097523235022784,
+      11.847709770426023,
+      213.79973018244002
+    ],
+    "size": [
+      3.8920072680361426,
+      29.146318402092124,
+      5.208691561564237
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.13945247250672327,
+    "az": 1.619456815660026,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      35.50282365013746,
+      42.97466621837575,
+      212.4
+    ],
+    "size": [
+      9.635910437689319,
+      16.554385052131337,
+      11.976130418780826
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.4610574567914295,
+    "ay": 0.7847365677733119,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      41.279178637680424,
+      18.159032497789276,
+      218.82197799174787
+    ],
+    "size": [
+      6.804853274445204,
+      45.495401611963715,
+      4.312845344343477
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.05747157319731647,
+    "az": 1.5090541609742916,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      44.47917863768043,
+      18.159032497789276,
+      216.76489238319886
+    ],
+    "size": [
+      6.480573391951053,
+      45.495401611963715,
+      5.207411797170748
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.1332394631224488,
+    "az": 1.6199994883487028,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      23.637278188662467,
+      35.99176093239742,
+      218.10000000000002
+    ],
+    "size": [
+      3.9668539002674432,
+      5.829692414543518,
+      5.255858399769007
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.18929746117012886,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      44.681549643028355,
+      22.18514657642363,
+      224.7249696844849
+    ],
+    "size": [
+      6.225479599871715,
+      50.55676095262394,
+      5.273891913193566
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.038619288693906934,
+    "az": 1.3937621282729995,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      47.88154964302836,
+      22.18514657642363,
+      222.64037057277199
+    ],
+    "size": [
+      5.9043491430097585,
+      50.55676095262394,
+      6.384314755058799
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.11587951552919029,
+    "az": 1.4759818669453864,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      32.95402377601213,
+      46.55687533232318,
+      223.8
+    ],
+    "size": [
+      9.773915929693356,
+      16.262921942829973,
+      6.223086747359403
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.04194514621564105,
+    "ay": 1.7915600096356419,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      44.20110195623659,
+      15.440664433249195,
+      230.79501338681766
+    ],
+    "size": [
+      4.930045389352195,
+      35.02413836851065,
+      5.292642369846583
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.13814928508765895,
+    "az": 1.5633477951179902,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      47.401101956236595,
+      15.440664433249195,
+      228.9075143364606
+    ],
+    "size": [
+      6.38137035383828,
+      35.02413836851065,
+      5.575424986382633
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.14371495317051436,
+    "az": 1.7384233416341797,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      23.45851999571324,
+      37.39187710469336,
+      229.5
+    ],
+    "size": [
+      4.522524280662466,
+      8.869041567608882,
+      4.60125000137079
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.1706051359571124,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      42.318970903340265,
+      11.428355275966638,
+      233.91057727800575
+    ],
+    "size": [
+      6.822278918566872,
+      31.962055320611178,
+      3.015281749758768
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.11353749200323263,
+    "az": 1.3470527198098052,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      45.51897090334027,
+      11.428355275966638,
+      234.16574373568025
+    ],
+    "size": [
+      5.862046728236182,
+      31.962055320611178,
+      6.185528901321584
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.10585115067730999,
+    "az": 1.6951324440281619,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      36.857705853759704,
+      49.669955682128126,
+      235.2
+    ],
+    "size": [
+      14.503509787182406,
+      13.45853277420222,
+      6.7352342371358676
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.0515662503348846,
+    "ay": 2.125902610271371,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      42.853228409599254,
+      16.366378991940003,
+      239.63800454174765
+    ],
+    "size": [
+      7.1134320753236615,
+      35.42985445035761,
+      6.694033827956943
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.07854657763374123,
+    "az": 1.489750779867358,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      46.05322840959926,
+      16.366378991940003,
+      240.77118461484642
+    ],
+    "size": [
+      4.0040552957287385,
+      35.42985445035761,
+      5.498887106060611
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.0218907666186397,
+    "az": 1.405675046237142,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      27.14881580431306,
+      34.43895963004146,
+      240.9
+    ],
+    "size": [
+      3.6714912000463826,
+      9.186215115141433,
+      5.2183675458765535
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.2203490453984156,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      42.358198089164084,
+      13.125262886828137,
+      245.65575635942034
+    ],
+    "size": [
+      6.733056869705781,
+      30.623587212737373,
+      4.50993694958768
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.020659440635750564,
+    "az": 1.6446849273688757,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      45.55819808916409,
+      13.125262886828137,
+      247.22792217028655
+    ],
+    "size": [
+      3.658077151760694,
+      30.623587212737373,
+      3.5692738493423937
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0.08826398790996187,
+    "az": 1.681476249534476,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Cantilevered roof block",
+    "pos": [
+      26.81289560445733,
+      44.50839046951229,
+      246.60000000000002
+    ],
+    "size": [
+      7.60518568179127,
+      12.90305768783541,
+      11.602527625698505
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.26002411268839776,
+    "ay": 0.1774403510501753,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      44.82145662496211,
+      14.55624443846433,
+      252.30232993432648
+    ],
+    "size": [
+      5.918466805030556,
+      38.07935788850184,
+      3.108149453157876
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.1024632261331882,
+    "az": 1.3779529878195937,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Jointed basalt pillar",
+    "pos": [
+      48.02145662496211,
+      14.55624443846433,
+      253.09621790475705
+    ],
+    "size": [
+      4.403295215552328,
+      38.07935788850184,
+      5.457405968081442
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": -0.13950399520142295,
+    "az": 1.573673117353985,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Roof tooth",
+    "pos": [
+      32.83999931354684,
+      34.09698497756787,
+      252.3
+    ],
+    "size": [
+      2.863240780163785,
+      12.693660469697932,
+      4.512928207096738
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Tooth",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.22598169337604618,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Basalt ceiling vault",
+    "pos": [
+      -15.526101699055197,
+      57.48589922838579,
+      141
+    ],
+    "size": [
+      19.104203924125358,
+      9.645510670215039,
+      28.968823742655943
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.06692933986684602,
+    "ay": 0.48183572762665583,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Basalt ceiling vault",
+    "pos": [
+      2.762664468655137,
+      60.9862226708365,
+      141
+    ],
+    "size": [
+      21.454959729578146,
+      12.843112734030102,
+      23.933264375811717
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.04420405757765106,
+    "ay": 0.3581866939215026,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Basalt ceiling vault",
+    "pos": [
+      16.22977814741074,
+      60.232359764145,
+      141
+    ],
+    "size": [
+      22.417769669063848,
+      10.158405315901557,
+      21.510161701390025
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.189513270405952,
+    "ay": -0.09067865944156983,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Basalt ceiling vault",
+    "pos": [
+      -17.085006911949208,
+      60.52853303222311,
+      175
+    ],
+    "size": [
+      19.720394436725883,
+      8.856634557002575,
+      28.366231336754495
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.02127858433811497,
+    "ay": -0.44464033330015573,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Basalt ceiling vault",
+    "pos": [
+      -1.846358475802031,
+      60.359471832988845,
+      175
+    ],
+    "size": [
+      20.09340846427244,
+      11.350017524412978,
+      19.496222973174586
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.07263857812378238,
+    "ay": 0.4692004458716986,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Basalt ceiling vault",
+    "pos": [
+      15.310913750696436,
+      55.59770103992998,
+      175
+    ],
+    "size": [
+      18.64933185140842,
+      9.98611510266166,
+      22.225119337563207
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.21195790853839142,
+    "ay": -0.219406454542453,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Basalt ceiling vault",
+    "pos": [
+      -17.612518125129796,
+      54.163814305723015,
+      209
+    ],
+    "size": [
+      17.032309181516347,
+      12.920024157848967,
+      21.829514706543094
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.01365324384083555,
+    "ay": 0.11882236626759768,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Basalt ceiling vault",
+    "pos": [
+      0.25657096164570925,
+      55.32065177970105,
+      209
+    ],
+    "size": [
+      19.853528687399468,
+      11.139549216158478,
+      27.77459724400513
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.20849215799527898,
+    "ay": 0.4471681696305776,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Basalt ceiling vault",
+    "pos": [
+      15.396300146842993,
+      56.82015429809895,
+      209
+    ],
+    "size": [
+      21.46744582290808,
+      12.155071231238974,
+      22.3373198482664
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.21037227127420044,
+    "ay": 0.39177649847925944,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Basalt ceiling vault",
+    "pos": [
+      -19.028795603022633,
+      60.48942064774479,
+      243
+    ],
+    "size": [
+      16.896886783890512,
+      10.158867152883069,
+      24.24343369928446
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.19273585537083682,
+    "ay": -0.13049591876545008,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Basalt ceiling vault",
+    "pos": [
+      0.22188891164841706,
+      58.20936248088064,
+      243
+    ],
+    "size": [
+      16.906515991628027,
+      11.768680868211174,
+      23.05984817014602
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.15194335396495817,
+    "ay": -0.03470541033682717,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Basalt ceiling vault",
+    "pos": [
+      16.720583638958292,
+      60.60106091501387,
+      243
+    ],
+    "size": [
+      22.97662631876986,
+      9.935141405745501,
+      22.58909613174603
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.24522802613113548,
+    "ay": 0.11738711890386011,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      -42.0,
+      20.393036603154858,
+      263.3743625028648
+    ],
+    "size": [
+      7.5,
+      48.786073206309716,
+      9.747490730168023
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.7150718282661683,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      -35.5,
+      18.325570540222486,
+      259.62731392491503
+    ],
+    "size": [
+      7.5,
+      44.65114108044497,
+      14.654327828940607
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.6936662008173342,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      -29.0,
+      20.498142599941957,
+      260.527696852468
+    ],
+    "size": [
+      7.5,
+      48.996285199883914,
+      13.284224540508271
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.7248321285971935,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      -22.5,
+      21.60043361371572,
+      260.09059578124584
+    ],
+    "size": [
+      7.5,
+      51.20086722743144,
+      8.810563119857406
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.684610612491088,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      -16.0,
+      16.63690218608611,
+      264.6954138014262
+    ],
+    "size": [
+      7.5,
+      41.27380437217222,
+      9.646532242854581
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.7466113361856557,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      -9.5,
+      23.403128590873017,
+      257.47336728552665
+    ],
+    "size": [
+      7.5,
+      54.806257181746034,
+      13.900721924098852
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.7301538360716022,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      -3.0,
+      16.2947662480209,
+      260.87850310767044
+    ],
+    "size": [
+      7.5,
+      40.5895324960418,
+      12.337093011401254
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.476730656311417,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      3.5,
+      26.40328361066292,
+      261.83117116016615
+    ],
+    "size": [
+      7.5,
+      60.80656722132584,
+      11.216111153917087
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.5953890340229642,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      10.0,
+      14.346071657248054,
+      260.3702710700242
+    ],
+    "size": [
+      7.5,
+      36.69214331449611,
+      12.369003076422587
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.738200757283641,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      16.5,
+      23.204948008334497,
+      258.62496699945683
+    ],
+    "size": [
+      7.5,
+      54.409896016668995,
+      10.57368117077878
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.5746527367103476,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      23.0,
+      14.207213872143527,
+      262.8112920749816
+    ],
+    "size": [
+      7.5,
+      36.41442774428705,
+      11.909103919518865
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.6439123865137755,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      29.5,
+      15.044500989057404,
+      257.41260658065
+    ],
+    "size": [
+      7.5,
+      38.08900197811481,
+      8.813264644403622
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.5500507485128312,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      36.0,
+      17.301327980793808,
+      263.74200764103995
+    ],
+    "size": [
+      7.5,
+      42.602655961587615,
+      10.5081886500675
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.6003799341328488,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Rear lava tube wall",
+    "pos": [
+      42.5,
+      23.125438361562054,
+      262.317380733418
+    ],
+    "size": [
+      7.5,
+      54.25087672312411,
+      13.707476473014488
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Column",
+    "ax": 0,
+    "ay": 0,
+    "az": 1.673750455714255,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -36.81753735414569,
+      -1.0470891015131905,
+      209.0076308446915
+    ],
+    "size": [
+      1.6182189191622702,
+      1.5004900127158696,
+      7.034424363001623
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.3328108809534048,
+    "ay": 0.8589771848752328,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -31.22367870519279,
+      -2.646538633379377,
+      233.07177648191683
+    ],
+    "size": [
+      1.836283329502948,
+      4.413332219488975,
+      5.129143427079105
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.1096344561459664,
+    "ay": 2.8616425647315937,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -34.19785324079844,
+      -1.5379308223687271,
+      173.5087187988134
+    ],
+    "size": [
+      1.9275328010776571,
+      3.063840765410296,
+      6.316057910764345
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.18060534469925998,
+    "ay": -0.02200511401563121,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -42.95353597796877,
+      2.3970642665174653,
+      207.87658105501623
+    ],
+    "size": [
+      5.895737024067349,
+      3.2163198586823247,
+      4.413665279624433
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.4472386253244995,
+    "ay": -1.4068788756436907,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -42.875190754507685,
+      3.4414551427078663,
+      219.2868395368455
+    ],
+    "size": [
+      2.1248914111793598,
+      3.3549769705440333,
+      6.52075074141252
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.20661647628898802,
+    "ay": -2.575547949084781,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -39.90356334720672,
+      3.1262948504669223,
+      245.02092529930735
+    ],
+    "size": [
+      4.469061200531105,
+      2.156599946365601,
+      2.874954211530101
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.2767739864062474,
+    "ay": 2.788641227490346,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      42.6455725073278,
+      2.936132512404172,
+      248.51767805670508
+    ],
+    "size": [
+      2.3295264355215215,
+      1.2495239165588197,
+      3.066181824012874
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.42891852360861427,
+    "ay": 1.6028085724344328,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      33.67717598788906,
+      1.3220645913336107,
+      193.95346991495393
+    ],
+    "size": [
+      1.8198844054434153,
+      3.7759293173949127,
+      2.368619704720474
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.2917690924775593,
+    "ay": -1.47576610298886,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -43.61080525060137,
+      -1.074916894183439,
+      186.56906140576348
+    ],
+    "size": [
+      5.749010310378492,
+      3.606097760910644,
+      3.4929865965142186
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.1334723961662626,
+    "ay": -0.45704100946269044,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      38.31186155229766,
+      1.082905253918221,
+      163.4757833258784
+    ],
+    "size": [
+      4.36889329463425,
+      2.8866569894679097,
+      6.411004779470854
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.03936690819934385,
+    "ay": -1.6907378336393897,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -34.35986530857833,
+      -0.14584994179120248,
+      195.0695536561133
+    ],
+    "size": [
+      5.1206065747351985,
+      4.294697802574046,
+      6.9851659152238135
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.06309607204378015,
+    "ay": -0.1950447818268506,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      39.78385629247957,
+      3.0557394835672724,
+      152.52497208332423
+    ],
+    "size": [
+      3.2869820185051135,
+      3.9981033594857562,
+      2.5623598911050087
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.11427945868768402,
+    "ay": 0.6694878427414155,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -38.657720777921774,
+      0.5019251490666883,
+      210.06648219117176
+    ],
+    "size": [
+      5.839166749727924,
+      1.4288400651030229,
+      6.843884650893964
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.18409963714032412,
+    "ay": 2.1300224815553497,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      34.26262697327055,
+      -2.373336187058889,
+      161.22287244518282
+    ],
+    "size": [
+      1.7332378661079466,
+      3.186874396268367,
+      4.946383864647842
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.22681990129469512,
+    "ay": -2.7058086412961937,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      40.256266674849506,
+      -2.0557314661302017,
+      152.42546938876606
+    ],
+    "size": [
+      5.593404514489607,
+      3.506428538244811,
+      5.493091336266005
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.09822318527208213,
+    "ay": 0.1960304772804049,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -43.32694630015385,
+      0.7709381833875368,
+      242.28298828557575
+    ],
+    "size": [
+      5.310647448347675,
+      2.0689501626253834,
+      6.060339973619161
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.18587046592219136,
+    "ay": -0.18009677217734676,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      32.87589682612273,
+      -2.855826006108251,
+      223.60604990975196
+    ],
+    "size": [
+      4.786719914791119,
+      4.2032112973588305,
+      5.968060201769541
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.36473897532376637,
+    "ay": -0.6771657793549029,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -42.64267007215578,
+      2.5254847413735115,
+      213.7026021524449
+    ],
+    "size": [
+      6.387420653200052,
+      1.1745515278445804,
+      4.672921742730827
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.1646074069321229,
+    "ay": -1.8988742739924158,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -34.98353311244487,
+      1.4370432002427762,
+      252.80079464419526
+    ],
+    "size": [
+      4.645522624540037,
+      4.637263318414977,
+      2.8338882195530184
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.32815252724402594,
+    "ay": 0.07882821272146501,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -42.42317583766369,
+      -0.52306861838942,
+      155.99249416919992
+    ],
+    "size": [
+      4.04333547348995,
+      4.131282691015233,
+      4.774507171345357
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.448892160373946,
+    "ay": 0.43247522407644157,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      35.22290485472609,
+      -0.11498680013836182,
+      245.9496032971864
+    ],
+    "size": [
+      5.54279981345228,
+      2.1160134770531904,
+      3.064294673501624
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.0731914823654104,
+    "ay": -1.8743211222078295,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      43.68629949413405,
+      2.7856720594819135,
+      168.95082411890758
+    ],
+    "size": [
+      5.824878504541458,
+      4.1533389262916565,
+      7.108697555856876
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.19771231955334928,
+    "ay": 1.5995430953307466,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -34.550416181474624,
+      -0.8091581606623177,
+      241.1836697995762
+    ],
+    "size": [
+      6.395058876320323,
+      1.7865874720308155,
+      4.233717311673585
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.31854711432959,
+    "ay": -1.9088004552370856,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      39.602605872426615,
+      -2.38741667051067,
+      175.39573398459
+    ],
+    "size": [
+      3.268736161933005,
+      1.0168060700705273,
+      3.857494626565678
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.11887062428053458,
+    "ay": 1.9380513552073673,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -33.541083716751125,
+      -0.5371729104672074,
+      252.10068739977544
+    ],
+    "size": [
+      4.802019366657811,
+      4.588510631083456,
+      4.938535728712582
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.30714533370957464,
+    "ay": -0.4165088745318233,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -41.09543816787933,
+      3.266124914984948,
+      159.09353155875118
+    ],
+    "size": [
+      2.0820480440969225,
+      4.579253576499821,
+      2.4127607157287505
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.006989981982450488,
+    "ay": -0.8705202677831392,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      39.60604711729903,
+      1.213480995341845,
+      213.72676712304602
+    ],
+    "size": [
+      4.46299569562423,
+      2.1184811607521246,
+      3.3901925827914936
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.17626189741960502,
+    "ay": -0.8670546219610458,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      40.22063219429394,
+      -0.7659281456790819,
+      149.22024385461245
+    ],
+    "size": [
+      6.647521160641691,
+      1.6060257532748967,
+      6.584562549555585
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.320121422059137,
+    "ay": -1.959719548669725,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      42.84883752285721,
+      1.5642080158091023,
+      207.09201263290007
+    ],
+    "size": [
+      5.704732149915857,
+      3.736034878635863,
+      5.677762811066588
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.08482703451087842,
+    "ay": -1.5682552930216784,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      40.65235330903988,
+      -1.9845355621616463,
+      232.8751777893715
+    ],
+    "size": [
+      3.1000144168770087,
+      0.902263163703956,
+      4.012467978236427
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.3968515842456864,
+    "ay": 2.577217085939073,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      42.35079507185307,
+      -2.7728100598240673,
+      197.1156493755707
+    ],
+    "size": [
+      3.9348367909512767,
+      1.938296483636354,
+      4.259407673398279
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.1654979481600996,
+    "ay": -1.0944011835583454,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      33.82622725945958,
+      -1.044430153037167,
+      192.75601733582442
+    ],
+    "size": [
+      4.932060411584148,
+      1.0893553495957529,
+      3.5155202722300896
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.03616949793337465,
+    "ay": -2.8323265256689742,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      32.88084546535332,
+      0.023435018857877132,
+      169.04306255247127
+    ],
+    "size": [
+      3.5115648505368955,
+      1.3865033836365466,
+      5.669131125419721
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.27265011548720025,
+    "ay": -2.1241757502061223,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      39.882396832727174,
+      1.6423235260134925,
+      244.0974624280539
+    ],
+    "size": [
+      4.090766059811404,
+      1.4017539242878423,
+      4.0172176805917665
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.11497935125185288,
+    "ay": -2.72669683587076,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -35.10822660977096,
+      2.8331712828262274,
+      208.3087460502062
+    ],
+    "size": [
+      5.69968045122542,
+      1.7315117826495554,
+      5.09862615780122
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.31164119502592386,
+    "ay": 0.668971591494425,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -35.60055959347714,
+      0.11827384823196674,
+      182.5050650109108
+    ],
+    "size": [
+      3.3552924652257436,
+      4.547448632670732,
+      6.939422659996469
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.4375674704760664,
+    "ay": -0.27354528587181104,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      43.3562219198851,
+      -1.958622106062968,
+      149.41073083903444
+    ],
+    "size": [
+      4.639790079360207,
+      4.009561753926689,
+      6.0789564836801695
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.09539069162349895,
+    "ay": 2.734220595363449,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      38.19275373462827,
+      0.2520575587696059,
+      226.44162993859064
+    ],
+    "size": [
+      3.056292057813832,
+      2.2827738963364936,
+      4.398814178486156
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.36879316271085966,
+    "ay": -1.2248761792638794,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      35.88561933167558,
+      2.411420227627932,
+      167.42984758588082
+    ],
+    "size": [
+      3.083216624019955,
+      1.3826096074077598,
+      3.4257283335340016
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.11704846706283561,
+    "ay": -0.8780285547403035,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      39.65500026595879,
+      3.3729410021788677,
+      178.03792382733357
+    ],
+    "size": [
+      1.6334666374524311,
+      0.9789433022287886,
+      5.897176325537751
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.024004187093919827,
+    "ay": 1.428699760600753,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      36.321938038233206,
+      1.2286421723319068,
+      146.0706618149866
+    ],
+    "size": [
+      2.8168334341858143,
+      4.114961995973948,
+      5.236143925721926
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.1513479784837377,
+    "ay": 2.3998427726563776,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -32.84709590646395,
+      0.9168907715147188,
+      149.36716228179935
+    ],
+    "size": [
+      2.065377019408308,
+      2.808274952079149,
+      4.794597175120587
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.0925623315760275,
+    "ay": 0.7589094382122568,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      42.272683114760504,
+      1.5310569842555983,
+      240.8079352239576
+    ],
+    "size": [
+      4.625943491409462,
+      2.331254886497848,
+      3.7735205410564374
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.2986350243737385,
+    "ay": -1.6690455807322933,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -34.12559095793698,
+      3.162974151843124,
+      221.9036673674273
+    ],
+    "size": [
+      3.552209845047,
+      2.4599677980212427,
+      6.188207860719961
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.3599160395538635,
+    "ay": 2.6983454792673705,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      42.46977751279117,
+      3.360496628188967,
+      176.0794931918803
+    ],
+    "size": [
+      6.002446336828561,
+      4.211505119117625,
+      2.4613299177611454
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.38979412171433353,
+    "ay": -0.38573555614715405,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      31.72741184950766,
+      0.6625484703081552,
+      207.60796045405223
+    ],
+    "size": [
+      2.1287831052445005,
+      0.8874428525489659,
+      4.584390679284281
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.30496388114270173,
+    "ay": 2.5707687896122184,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -42.86224725222187,
+      1.3891792145301247,
+      180.96208956258366
+    ],
+    "size": [
+      6.513492517830405,
+      2.140959258904452,
+      5.543523849653914
+    ],
+    "hex": "433637",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.4435691737659404,
+    "ay": 1.6097917308945942,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      38.45982198188555,
+      3.4876145692632,
+      233.27309057623955
+    ],
+    "size": [
+      3.6737071065259803,
+      1.0086954661212582,
+      6.973648166656098
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.4298437299961066,
+    "ay": 2.9600538106686525,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -40.8363852658936,
+      1.4841819335073172,
+      202.08020524343726
+    ],
+    "size": [
+      6.14140363241175,
+      4.67514133335101,
+      3.101596595500585
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.4400208861422206,
+    "ay": -0.20620142055041502,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      32.16217266775702,
+      0.386458700748721,
+      153.9116242868802
+    ],
+    "size": [
+      4.837075412947714,
+      1.8705326517926777,
+      4.205404727281147
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.3740611651590875,
+    "ay": 2.4772425302268664,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      40.165121169038386,
+      -2.5921575963522496,
+      205.64402175899764
+    ],
+    "size": [
+      4.250755734457338,
+      3.2092304052098157,
+      2.8875322245597115
+    ],
+    "hex": "34313a",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.11022917270988036,
+    "ay": -1.569774651660301,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -39.08754929561698,
+      -0.3799008894286553,
+      188.71405987940327
+    ],
+    "size": [
+      6.031400165817788,
+      4.357058242779753,
+      5.958822419109001
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.10982509227731574,
+    "ay": 1.58085301546748,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -41.82476359275894,
+      -0.38781584848702266,
+      236.67061871423155
+    ],
+    "size": [
+      1.7115766901946634,
+      4.323924849498966,
+      3.468744066584397
+    ],
+    "hex": "24232b",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.33118292823341716,
+    "ay": 1.935481005673748,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -41.60129253172549,
+      0.8793423850585764,
+      205.4244400651261
+    ],
+    "size": [
+      2.9422617366700194,
+      1.8064598549143336,
+      4.441229567708055
+    ],
+    "hex": "392e36",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": 0.29343443405352493,
+    "ay": -2.6402809166802603,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Broken basalt at lava level",
+    "pos": [
+      -33.14632735512694,
+      2.307641618375019,
+      167.16747102813653
+    ],
+    "size": [
+      3.255292472424097,
+      3.9538607140852626,
+      6.223401251684351
+    ],
+    "hex": "514143",
+    "solid": false,
+    "kind": "Obsidian",
+    "ax": -0.0638496048513778,
+    "ay": 1.894071705787728,
+    "az": 0,
+    "glow": false,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      -38.102629292093276,
+      13.195375992968502,
+      182.0028849415762
+    ],
+    "size": [
+      0.12,
+      1.3953164847622057,
+      0.13
+    ],
+    "hex": "b9270d",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.14552217056395853,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      37.4601093210421,
+      17.80295904484668,
+      242.41606783279082
+    ],
+    "size": [
+      0.12,
+      2.1362997632344682,
+      0.13
+    ],
+    "hex": "b9270d",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.07144859538461512,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      41.17952610492207,
+      6.031305890685086,
+      168.28731229122292
+    ],
+    "size": [
+      0.12,
+      1.3558405336240744,
+      0.13
+    ],
+    "hex": "d04516",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.19525690628455336,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      41.867566102463265,
+      17.69535953619198,
+      170.39586003000687
+    ],
+    "size": [
+      0.12,
+      1.1357847970505315,
+      0.13
+    ],
+    "hex": "d04516",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.08410979047977629,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      38.724981868220155,
+      13.41073172371101,
+      209.02827223335547
+    ],
+    "size": [
+      0.12,
+      2.1795194575169794,
+      0.13
+    ],
+    "hex": "d04516",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.19014345923952577,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      -40.237632210998534,
+      8.895371837267561,
+      220.97220454675352
+    ],
+    "size": [
+      0.12,
+      1.6653369452465236,
+      0.13
+    ],
+    "hex": "ff6325",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.0037158206196402643,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      41.131666070694195,
+      8.249599998062799,
+      159.79164321637913
+    ],
+    "size": [
+      0.12,
+      0.9296048679864897,
+      0.13
+    ],
+    "hex": "ff6325",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.13741340730138604,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      40.06227004380879,
+      4.1244096297987305,
+      163.10857670258906
+    ],
+    "size": [
+      0.12,
+      2.0727367696502528,
+      0.13
+    ],
+    "hex": "d04516",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.18901991105939905,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      39.533622970593456,
+      12.033315927298052,
+      168.25607334106036
+    ],
+    "size": [
+      0.12,
+      2.6264984981376314,
+      0.13
+    ],
+    "hex": "d04516",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.0036953196184454917,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      38.53698417115005,
+      7.130907166556488,
+      226.61908564061468
+    ],
+    "size": [
+      0.12,
+      0.9656678211859872,
+      0.13
+    ],
+    "hex": "d04516",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.22213025767249117,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      40.87016414400348,
+      18.025111938212667,
+      205.83521494599225
+    ],
+    "size": [
+      0.12,
+      2.8151256699680802,
+      0.13
+    ],
+    "hex": "ff6325",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.2176258550308334,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      41.51850650975241,
+      9.173320611073175,
+      155.76751475493865
+    ],
+    "size": [
+      0.12,
+      2.939866619709389,
+      0.13
+    ],
+    "hex": "ff6325",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.17848728383365728,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      38.29214588759773,
+      7.923907118376378,
+      178.66951980097795
+    ],
+    "size": [
+      0.12,
+      1.8860506387349742,
+      0.13
+    ],
+    "hex": "d04516",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.17572483344296747,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      -41.63412461402105,
+      14.076807285811988,
+      155.8350189207764
+    ],
+    "size": [
+      0.12,
+      1.3430782785667719,
+      0.13
+    ],
+    "hex": "d04516",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.09327170819991162,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      39.47368172788511,
+      8.616723555236069,
+      183.1356368307739
+    ],
+    "size": [
+      0.12,
+      2.1377406594776707,
+      0.13
+    ],
+    "hex": "ff6325",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.20769132234380336,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      -39.14867727040181,
+      19.834651791223585,
+      234.99810464958574
+    ],
+    "size": [
+      0.12,
+      2.762468258890281,
+      0.13
+    ],
+    "hex": "ff6325",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.10376621506204001,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      -37.93303286450195,
+      14.667957664138413,
+      193.78568133864076
+    ],
+    "size": [
+      0.12,
+      2.3961059990593485,
+      0.13
+    ],
+    "hex": "ff6325",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": -0.020555759553613162,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      -39.11594588137818,
+      16.315174579416002,
+      182.02115734781228
+    ],
+    "size": [
+      0.12,
+      1.9321910758850427,
+      0.13
+    ],
+    "hex": "b9270d",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.1712458156368388,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      -39.12487403989414,
+      18.11044694515421,
+      225.88752367580096
+    ],
+    "size": [
+      0.12,
+      1.6594236490809982,
+      0.13
+    ],
+    "hex": "b9270d",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.008698119433196039,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      -40.069982760926685,
+      10.911743875139917,
+      169.5874899031277
+    ],
+    "size": [
+      0.12,
+      1.9766062463697307,
+      0.13
+    ],
+    "hex": "b9270d",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.054459444907297566,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      -40.93625341163246,
+      6.540410937888355,
+      186.80213550564957
+    ],
+    "size": [
+      0.12,
+      2.465756651762084,
+      0.13
+    ],
+    "hex": "b9270d",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.14873468386328528,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Heat gleam in joint",
+    "pos": [
+      -37.90485455627357,
+      10.14419336356472,
+      192.01860328847062
+    ],
+    "size": [
+      0.12,
+      2.220221539131624,
+      0.13
+    ],
+    "hex": "d04516",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0.2105427295143982,
+    "glow": true,
+    "fixture": null
+  },
+  {
+    "name": "Lava bounce",
+    "pos": [
+      -34,
+      5,
+      160
+    ],
+    "size": [
+      0.24,
+      0.24,
+      0.24
+    ],
+    "hex": "ff6a23",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": "light"
+  },
+  {
+    "name": "Lava bounce",
+    "pos": [
+      -35,
+      10,
+      184
+    ],
+    "size": [
+      0.24,
+      0.24,
+      0.24
+    ],
+    "hex": "ff6a23",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": "light"
+  },
+  {
+    "name": "Lava bounce",
+    "pos": [
+      -35,
+      15,
+      202
+    ],
+    "size": [
+      0.24,
+      0.24,
+      0.24
+    ],
+    "hex": "ff6a23",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": "light"
+  },
+  {
+    "name": "Lava bounce",
+    "pos": [
+      34,
+      6,
+      163
+    ],
+    "size": [
+      0.24,
+      0.24,
+      0.24
+    ],
+    "hex": "ff6a23",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": "light"
+  },
+  {
+    "name": "Lava bounce",
+    "pos": [
+      32,
+      9,
+      185
+    ],
+    "size": [
+      0.24,
+      0.24,
+      0.24
+    ],
+    "hex": "ff6a23",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": "light"
+  },
+  {
+    "name": "Lava bounce",
+    "pos": [
+      30,
+      12,
+      204
+    ],
+    "size": [
+      0.24,
+      0.24,
+      0.24
+    ],
+    "hex": "ff6a23",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": "light"
+  },
+  {
+    "name": "Lava bounce",
+    "pos": [
+      -31,
+      20,
+      218
+    ],
+    "size": [
+      0.24,
+      0.24,
+      0.24
+    ],
+    "hex": "ff6a23",
+    "solid": false,
+    "kind": "Block",
+    "ax": 0,
+    "ay": 0,
+    "az": 0,
+    "glow": false,
+    "fixture": "light"
+  }
+]

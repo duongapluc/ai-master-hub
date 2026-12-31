@@ -1,0 +1,449 @@
+{
+  "build": "The Awakening Forge R1",
+  "stage": "Local prototype",
+  "runtime": {
+    "players": 2,
+    "setup": "Existing BeginCooling handoff called in Play for QA setup. LavaheartServer disabled in Play only. Cooling CP2 was completed with separate client prompt actions and normal colliders. Players repositioned on safe entry platforms between target cases.",
+    "round1": {
+      "hudFormatIssue": "Old local ForgePresentation looked for mismatched marker names. Rebuilt folder uses expected names."
+    },
+    "round2": {
+      "rockHit": "[{\"floor\":\"West entry ledge\",\"x\":-21.464797973632814,\"hp\":100,\"z\":165.99899291992188},{\"floor\":\"Rock run\",\"x\":-26.124847412109376,\"hp\":0,\"z\":169.197509765625}]",
+      "afterHit": "Phase z=94 / Anchor z=166",
+      "initialVent": {
+        "phaseReachedZ": 173.64303588867188,
+        "highBeat": 0.11384081840515137,
+        "firstOpened": true,
+        "retryBeat": 1.8510339260101318,
+        "closedAfterWindow": true,
+        "latched": false,
+        "reopened": true,
+        "deniedInHigh": true,
+        "safeBeat": 1.8762848377227783
+      }
+    },
+    "final": {
+      "cp2Confirmed": true,
+      "westPhase": [
+        {
+          "x": -21.797080993652344,
+          "floor": "West entry transition",
+          "z": 164.67636108398438,
+          "startBeat": 2.507550001144409,
+          "seconds": 0.21201789999940956,
+          "hp": 100,
+          "finishBeat": 2.7195611000061035
+        },
+        {
+          "x": -26.453386306762695,
+          "floor": "Rock run",
+          "z": 164.69757080078125,
+          "startBeat": 0.02625417709350586,
+          "seconds": 0.2931846999999834,
+          "hp": 100,
+          "finishBeat": 0.31943607330322266
+        },
+        {
+          "x": -27.515623092651367,
+          "floor": "Rock run",
+          "z": 170.84634399414062,
+          "startBeat": 0.31944918632507324,
+          "seconds": 0.4196983000001637,
+          "hp": 100,
+          "finishBeat": 0.7391440868377686
+        },
+        {
+          "x": -30.800498962402344,
+          "floor": "Bay 1 landing",
+          "z": 172.67510986328125,
+          "startBeat": 0.7391571998596191,
+          "seconds": 0.23362619999898016,
+          "hp": 100,
+          "finishBeat": 0.9727811813354492
+        },
+        {
+          "x": -28.19724464416504,
+          "floor": "Rock run",
+          "z": 175.32086181640625,
+          "startBeat": 2.006704092025757,
+          "seconds": 0.2812098000013066,
+          "hp": 100,
+          "finishBeat": 2.287912130355835
+        },
+        {
+          "x": -27.655441284179688,
+          "floor": "Rock run",
+          "z": 181.92471313476562,
+          "startBeat": 2.2879199981689453,
+          "seconds": 0.43822220000038214,
+          "hp": 100,
+          "finishBeat": 2.726140022277832
+        },
+        {
+          "x": -30.625598907470703,
+          "floor": "Bay 2 landing",
+          "z": 183.61346435546875,
+          "startBeat": 2.726147174835205,
+          "seconds": 0.2864573000006203,
+          "hp": 100,
+          "finishBeat": 0.012602090835571289
+        },
+        {
+          "x": -28.137300491333008,
+          "floor": "Rock run",
+          "z": 186.31527709960938,
+          "startBeat": 1.540675163269043,
+          "seconds": 0.2666829999998299,
+          "hp": 100,
+          "finishBeat": 1.8073551654815674
+        },
+        {
+          "x": -27.668277740478516,
+          "floor": "Rock run",
+          "z": 192.67510986328125,
+          "startBeat": 1.8073620796203613,
+          "seconds": 1.0745810999997047,
+          "hp": 100,
+          "finishBeat": 2.881941080093384
+        },
+        {
+          "x": -30.604671478271484,
+          "floor": "Bay 3 landing",
+          "z": 194.52883911132812,
+          "startBeat": 2.8819501399993896,
+          "seconds": 1.2250580999989324,
+          "hp": 100,
+          "finishBeat": 1.1070060729980469
+        },
+        {
+          "x": -27.966232299804688,
+          "floor": "Rock run",
+          "z": 197.48870849609375,
+          "startBeat": 1.146017074584961,
+          "seconds": 0.252471499999956,
+          "hp": 100,
+          "finishBeat": 1.3984861373901367
+        },
+        {
+          "x": -27.61356544494629,
+          "floor": "Rock run",
+          "z": 204.30661010742188,
+          "startBeat": 1.3984920978546143,
+          "seconds": 0.44424530000105733,
+          "hp": 100,
+          "finishBeat": 1.8427350521087646
+        },
+        {
+          "x": -30.591888427734375,
+          "floor": "Bay 4 landing",
+          "z": 205.67852783203125,
+          "startBeat": 1.8427422046661377,
+          "seconds": 0.241622900000948,
+          "hp": 100,
+          "finishBeat": 2.0843629837036133
+        },
+        {
+          "x": -28.225753784179688,
+          "floor": "Rock run",
+          "z": 208.22506713867188,
+          "startBeat": 0.6181681156158447,
+          "seconds": 1.3353219000000536,
+          "hp": 100,
+          "finishBeat": 1.9534881114959717
+        },
+        {
+          "x": -26.851600646972656,
+          "floor": "West crown",
+          "z": 216.68240356445312,
+          "startBeat": 1.9534931182861328,
+          "seconds": 0.5647933999989618,
+          "hp": 100,
+          "finishBeat": 2.5182840824127197
+        },
+        {
+          "x": -16.895248413085938,
+          "floor": "West reunion",
+          "z": 219.52908325195312,
+          "startBeat": 2.518292188644409,
+          "seconds": 0.649143800001184,
+          "hp": 100,
+          "finishBeat": 0.1674339771270752
+        }
+      ],
+      "westAnchor": [
+        {
+          "x": -21.69676399230957,
+          "floor": "West entry ledge",
+          "z": 164.68594360351562,
+          "startBeat": 1.1808600425720215,
+          "seconds": 0.31118209999840474,
+          "hp": 100,
+          "finishBeat": 1.492035150527954
+        },
+        {
+          "x": -26.35407066345215,
+          "floor": "Rock run",
+          "z": 164.6983642578125,
+          "startBeat": 0.02786397933959961,
+          "seconds": 0.29622380000000703,
+          "hp": 100,
+          "finishBeat": 0.324084997177124
+        },
+        {
+          "x": -27.547243118286133,
+          "floor": "Rock run",
+          "z": 171.08453369140625,
+          "startBeat": 0.3240962028503418,
+          "seconds": 0.4411123999998381,
+          "hp": 100,
+          "finishBeat": 0.7652060985565186
+        },
+        {
+          "x": -30.57889747619629,
+          "floor": "Bay 1 landing",
+          "z": 172.6024169921875,
+          "startBeat": 0.7652151584625244,
+          "seconds": 1.0436542000006739,
+          "hp": 100,
+          "finishBeat": 1.808868169784546
+        },
+        {
+          "x": -28.164974212646484,
+          "floor": "Rock run",
+          "z": 175.27365112304688,
+          "startBeat": 1.9935600757598877,
+          "seconds": 0.2488365999997768,
+          "hp": 100,
+          "finishBeat": 2.242393970489502
+        },
+        {
+          "x": -27.640806198120117,
+          "floor": "Rock run",
+          "z": 182.07073974609375,
+          "startBeat": 2.242403030395508,
+          "seconds": 0.44934420000026876,
+          "hp": 100,
+          "finishBeat": 2.6917450428009033
+        },
+        {
+          "x": -30.57953453063965,
+          "floor": "Bay 2 landing",
+          "z": 183.6214599609375,
+          "startBeat": 2.691751003265381,
+          "seconds": 1.2551217000000179,
+          "hp": 100,
+          "finishBeat": 0.9468710422515869
+        },
+        {
+          "x": -28.06606101989746,
+          "floor": "Rock run",
+          "z": 186.38629150390625,
+          "startBeat": 1.5115699768066406,
+          "seconds": 0.25627669999994396,
+          "hp": 100,
+          "finishBeat": 1.7678442001342773
+        },
+        {
+          "x": -27.646759033203125,
+          "floor": "Rock run",
+          "z": 192.87506103515625,
+          "startBeat": 1.7678511142730713,
+          "seconds": 0.4348738999997295,
+          "hp": 100,
+          "finishBeat": 2.2027230262756348
+        },
+        {
+          "x": -30.659208297729492,
+          "floor": "Bay 3 landing",
+          "z": 194.62161254882812,
+          "startBeat": 2.202731132507324,
+          "seconds": 0.22578669999893464,
+          "hp": 100,
+          "finishBeat": 2.4285151958465576
+        },
+        {
+          "x": -27.99947738647461,
+          "floor": "Rock run",
+          "z": 197.47286987304688,
+          "startBeat": 1.0767199993133545,
+          "seconds": 0.2518030000010185,
+          "hp": 100,
+          "finishBeat": 1.3285210132598877
+        },
+        {
+          "x": -27.62425994873047,
+          "floor": "Rock run",
+          "z": 204.12054443359375,
+          "startBeat": 1.3285260200500488,
+          "seconds": 0.46583340000142925,
+          "hp": 100,
+          "finishBeat": 1.7943570613861084
+        },
+        {
+          "x": -30.920255661010742,
+          "floor": "Bay 4 landing",
+          "z": 205.7830810546875,
+          "startBeat": 1.7943651676177979,
+          "seconds": 0.23788869999953022,
+          "hp": 100,
+          "finishBeat": 2.032250165939331
+        },
+        {
+          "x": -28.12729835510254,
+          "floor": "Rock run",
+          "z": 208.42303466796875,
+          "startBeat": 0.6012129783630371,
+          "seconds": 0.28675210000074003,
+          "hp": 100,
+          "finishBeat": 0.887963056564331
+        },
+        {
+          "x": -26.8793888092041,
+          "floor": "West crown",
+          "z": 216.48721313476562,
+          "startBeat": 0.887969970703125,
+          "seconds": 0.5282368000007409,
+          "hp": 100,
+          "finishBeat": 1.4162051677703857
+        },
+        {
+          "x": -17.51457405090332,
+          "floor": "West reunion",
+          "z": 219.34664916992188,
+          "startBeat": 1.4162101745605469,
+          "seconds": 0.7916425000003073,
+          "hp": 100,
+          "finishBeat": 2.2078511714935303
+        }
+      ],
+      "shortcutA": [
+        {
+          "offset": 0.3839501142501831,
+          "x": -17.117931365966797,
+          "health": 100,
+          "z": -345.4620361328125,
+          "floor": "ForgeRoutes/Forge foothold",
+          "y": 11.398025512695312
+        },
+        {
+          "offset": 0.5584179759025574,
+          "x": -21.841596603393555,
+          "health": 100,
+          "z": -345.49591064453125,
+          "floor": "ForgeRoutes/SpanA",
+          "y": 11.398025512695312
+        },
+        {
+          "offset": 0.06694216281175613,
+          "x": -28.583065032958984,
+          "health": 100,
+          "z": -345.4010009765625,
+          "floor": "ForgeRoutes/Forge spine",
+          "y": 11.398025512695312
+        }
+      ],
+      "shortcutB": {
+        "denied": true,
+        "safe": 1.8504769802093506,
+        "opened": true,
+        "latched": true,
+        "high": 0.14727020263671875,
+        "health": 100,
+        "z": 173.16983032226562
+      },
+      "anchorCrossedShortcutB": [
+        {
+          "offset": 0.7948015332221985,
+          "x": -29.500064849853516,
+          "health": 100,
+          "z": -349.6786804199219,
+          "floor": "ForgeRoutes/Forge spine",
+          "y": 11.398026466369629
+        },
+        {
+          "offset": 0.6600757837295532,
+          "x": -30.672805786132812,
+          "health": 100,
+          "z": -355.55230712890625,
+          "floor": "ForgeRoutes/SpanB",
+          "y": 11.398024559020996
+        },
+        {
+          "offset": 0.8549165725708008,
+          "x": -30.71839714050293,
+          "health": 100,
+          "z": -361.5489807128906,
+          "floor": "ForgeRoutes/Forge receiver deck",
+          "y": 15.396462440490723
+        },
+        {
+          "offset": 1.1195260286331177,
+          "x": -25.803285598754883,
+          "health": 100,
+          "z": -362.4100036621094,
+          "floor": "ForgeRoutes/Forge receiver deck",
+          "y": 11.398024559020996
+        },
+        {
+          "offset": 0.6774075031280518,
+          "x": -19.076889038085938,
+          "health": 100,
+          "z": -362.67352294921875,
+          "floor": "ForgeRoutes/Forge dock link",
+          "y": 11.398024559020996
+        }
+      ],
+      "motion": {
+        "Phase": {
+          "current": 28.80744171142578,
+          "highest": 35.63542175292969,
+          "speed": 16,
+          "start": 28.398025512695312,
+          "states": {
+            "Running": true,
+            "Landed": true,
+            "Freefall": true
+          }
+        },
+        "Anchor": {
+          "current": 28.639278411865234,
+          "highest": 35.6552619934082,
+          "speed": 16,
+          "start": 28.398025512695312,
+          "states": {
+            "Landed": true,
+            "Running": true,
+            "Freefall": true,
+            "Jumping": true
+          }
+        }
+      },
+      "logs": [
+        "[Forge] Latched A",
+        "[Forge] Vented B",
+        "[Forge] Phase reached the far-side latch pad"
+      ],
+      "bench": [
+        {
+          "role": "Anchor",
+          "n": 388,
+          "sum": 10.012932570651174,
+          "p95": 56.21419847011566,
+          "fps": 38.749886435594675,
+          "width": 962.4000244140625,
+          "height": 646.4000244140625
+        },
+        {
+          "role": "Phase",
+          "n": 387,
+          "sum": 10.017124203033745,
+          "p95": 58.697398751974106,
+          "fps": 38.633842623494154,
+          "width": 962.4000244140625,
+          "height": 646.4000244140625
+        }
+      ],
+      "studio": "Edit only"
+    }
+  }
+}

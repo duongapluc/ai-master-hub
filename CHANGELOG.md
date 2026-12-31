@@ -1,5 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-31
+- [The Awakening · Forge R1](projects/roblox/prototypes/lavaheart-continuous/awakening-forge-r1/REPORT.md) bổ sung art hang basalt, dốc đá lăn 3 giây, buồng xả 5 giây, tóc và trang bị mới. Lưu Blender, place riêng, ảnh và bằng chứng hai client.
 - [Lavaheart liền mạch · QA hai client](projects/roblox/prototypes/lavaheart-continuous/evidence/2026-12-31-windows-reconnect-lift-fps/REPORT.md) ghi hai lượt gọi cabin trống, reconnect tại CP1 và sáu mẫu FPS/P95 của ba thử thách. Đã End Session và đóng bản thử.
 ## 2026-12-30
 - [Lavaheart Cavern liền mạch](projects/roblox/prototypes/lavaheart-continuous/REPORT.md) ghép hai place Volcanic Art V3, cho cùng hai người đi từ Obsidian Gate tới cổng cuối trong một phiên cục bộ.

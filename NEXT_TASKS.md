@@ -1,5 +1,8 @@
 # Việc cần làm tiếp — PHASE SHIFT
 
+- [x] Dựng và kiểm hai client [The Awakening Forge R1](projects/roblox/prototypes/lavaheart-continuous/awakening-forge-r1/REPORT.md). Qua đủ bốn hốc né, hai cầu đối trọng, kiểm chạy và nhảy.
+- [ ] Cân lại nhịp Forge R1 với người chơi mới, so sánh thời gian hai tuyến và kiểm hồi quy cabin–cổng cuối.
+
 - [x] Kiểm gọi cabin trống ở hai bến và thu FPS/P95 cho cả ba thử thách trong bản Lavaheart liền mạch với hai client. [Kết quả](projects/roblox/prototypes/lavaheart-continuous/evidence/2026-12-31-windows-reconnect-lift-fps/REPORT.md).
 - [ ] Reconnect đúng UserId tại CP1 trong 60 giây vẫn BLOCKED. Studio cấp UserId mới khi thêm client vào cùng server. [Bằng chứng](projects/roblox/prototypes/lavaheart-continuous/evidence/2026-12-31-windows-reconnect-lift-fps/REPORT.md).
 
