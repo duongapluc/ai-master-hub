@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-31.
 ## PHASE SHIFT
 
+**2026-12-31 · [Fracture Trails R3 · Cả ba thử thách](projects/roblox/prototypes/lavaheart-continuous/awakening-forge-r1/fracture-trails-r3/evidence/2026-12-31-all-trials-cabin/REPORT.md) · PASS.** Hai client từ Obsidian qua CP1, CP2 và cổng cuối. Molten Bridge chạy, gọi cabin trống ở bến trên và bến dưới đều đạt. Studio đã về Edit rồi đóng.
+
 **2026-12-31 · [The Awakening · Fracture Trails R3](projects/roblox/prototypes/lavaheart-continuous/awakening-forge-r1/fracture-trails-r3/evidence/2026-12-31-cp2-to-exit/REPORT.md) · PASS CP2 đến cổng cuối.** Hai client Studio. Phase qua 4 hốc khi đá lăn hoạt động, Anchor hoàn thành 7 cú nhảy. Cổng cuối chỉ mở khi đủ hai vai. Đã kết thúc phiên và xác nhận Edit.
 
 **2026-12-31 · [The Awakening · Forge R1](projects/roblox/prototypes/lavaheart-continuous/awakening-forge-r1/REPORT.md).** Bản thử Blender và Roblox cập nhật dốc đá lăn, bốn hốc né, hai cầu đối trọng và ngoại hình Phase/Anchor. Hai client qua đường vòng và kiểm đường tắt đến lối nối cabin. Chờ thử cân bằng với người chơi mới.

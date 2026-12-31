@@ -1,0 +1,1022 @@
+{
+  "date": "2026-12-31",
+  "zone": "Asia/Ho_Chi_Minh",
+  "place": {
+    "name": "Lavaheart-The-Awakening-Fracture-Trails-R3.rbxlx",
+    "sha256BeforeAndAfter": "ca42e19b20877ec9216d2e10ef1a47b8be6018f9a8f2b0c9b5169fbef33751b1"
+  },
+  "scope": {
+    "studioMaxClients": 2,
+    "fileChanged": false,
+    "noTeleport": true,
+    "published": false,
+    "subagents": 0,
+    "method": "Live client actions and prompts. Humanoid walking and jumping. No checkpoint or gate flags set by QA."
+  },
+  "molten": {
+    "initial": {
+      "players": 2,
+      "moltenEnabled": true,
+      "stage": "Molten",
+      "positions": {
+        "Player1": {
+          "1": -2.6,
+          "2": 3,
+          "3": 20
+        },
+        "Player2": {
+          "1": 2.6,
+          "2": 3,
+          "3": 20
+        }
+      }
+    },
+    "clientRoleViews": [
+      {
+        "players": 2,
+        "role": "Phase",
+        "name": "Player1",
+        "slot1": true,
+        "epoch": 1,
+        "step": "signal",
+        "leg": 1
+      },
+      {
+        "players": 2,
+        "role": "Anchor",
+        "name": "Player2",
+        "slot1": false,
+        "epoch": 1,
+        "step": "signal",
+        "leg": 1
+      }
+    ],
+    "actions": [
+      {
+        "before": "signal",
+        "role": "Phase",
+        "after": "choose",
+        "epoch": 1,
+        "leg": 1,
+        "changed": true
+      },
+      {
+        "before": "choose",
+        "path": 2,
+        "after": "lift",
+        "role": "Anchor",
+        "changed": true,
+        "leg": 1,
+        "epoch": 1
+      },
+      {
+        "before": "signal",
+        "role": "Anchor",
+        "after": "choose",
+        "epoch": 1,
+        "leg": 2,
+        "changed": true
+      },
+      {
+        "before": "choose",
+        "path": 3,
+        "after": "lock",
+        "role": "Phase",
+        "changed": true,
+        "leg": 2,
+        "epoch": 1
+      },
+      {
+        "before": "lock",
+        "path": 3,
+        "after": "lift",
+        "role": "Anchor",
+        "changed": true,
+        "leg": 2,
+        "epoch": 1
+      }
+    ],
+    "bridge1": {
+      "Player2": {
+        "pass": true,
+        "count": 7,
+        "end": {
+          "waypoint": 7,
+          "pass": true,
+          "health": 100,
+          "actual": {
+            "1": 1.31,
+            "2": 3,
+            "3": -38.13
+          }
+        }
+      },
+      "Player1": {
+        "pass": true,
+        "count": 7,
+        "end": {
+          "waypoint": 7,
+          "pass": true,
+          "health": 100,
+          "actual": {
+            "1": -1.31,
+            "2": 3,
+            "3": -38.14
+          }
+        }
+      }
+    },
+    "bridge2": {
+      "Player2": {
+        "pass": true,
+        "count": 8,
+        "end": {
+          "waypoint": 8,
+          "pass": true,
+          "health": 100,
+          "actual": {
+            "1": 1.81,
+            "2": 3,
+            "3": -85.72
+          }
+        }
+      },
+      "Player1": {
+        "pass": true,
+        "count": 8,
+        "end": {
+          "waypoint": 8,
+          "pass": true,
+          "health": 100,
+          "actual": {
+            "1": -1.15,
+            "2": 3,
+            "3": -85.8
+          }
+        }
+      }
+    },
+    "naturalHandoff": {
+      "moltenEnabled": true,
+      "roles": {
+        "Player1": "Phase",
+        "Player2": "Anchor"
+      },
+      "cp1GateOpen": true,
+      "result": {
+        "Player2": {
+          "pass": true,
+          "count": 7,
+          "end": {
+            "waypoint": 7,
+            "pass": true,
+            "health": 100,
+            "actual": {
+              "1": 1.2,
+              "2": 3,
+              "3": -131.38
+            }
+          }
+        },
+        "Player1": {
+          "pass": true,
+          "count": 7,
+          "end": {
+            "waypoint": 7,
+            "pass": true,
+            "health": 100,
+            "actual": {
+              "1": -1.2,
+              "2": 3,
+              "3": -131.34
+            }
+          }
+        }
+      },
+      "stage": "Cooling"
+    }
+  },
+  "cooling": {
+    "scanAndPing": {
+      "revision": 4,
+      "attempt": 1,
+      "symbols": [
+        "◇",
+        "○",
+        "△"
+      ],
+      "states": [
+        "NORMAL",
+        "HIGH",
+        "NORMAL"
+      ],
+      "pair": true,
+      "pAnchor": false,
+      "pPhase": false,
+      "holding": false,
+      "steam": 0,
+      "locked": false,
+      "scanned": true,
+      "result": "Ping",
+      "confirmed": false
+    },
+    "receivedHint": {
+      "valve": "C",
+      "result": "Ping",
+      "gotPing": true
+    },
+    "coolant": {
+      "revision": 5,
+      "attempt": 1,
+      "symbols": [
+        "◇",
+        "○",
+        "△"
+      ],
+      "states": [
+        "NORMAL",
+        "HIGH",
+        "NORMAL"
+      ],
+      "pair": true,
+      "pAnchor": false,
+      "pPhase": false,
+      "holding": true,
+      "steam": 0,
+      "locked": false,
+      "scanned": true,
+      "result": "Coolant held",
+      "confirmed": false
+    },
+    "valve": {
+      "revision": 6,
+      "attempt": 1,
+      "symbols": [
+        "◇",
+        "○",
+        "△"
+      ],
+      "states": [
+        "NORMAL",
+        "HIGH",
+        "NORMAL"
+      ],
+      "pair": true,
+      "pAnchor": false,
+      "pPhase": false,
+      "holding": true,
+      "steam": 0,
+      "locked": true,
+      "scanned": true,
+      "result": "Bridge locked",
+      "confirmed": false
+    },
+    "cp2": {
+      "doorOpen": true,
+      "both": {
+        "revision": 8,
+        "attempt": 1,
+        "symbols": {
+          "1": "◇",
+          "2": "○",
+          "3": "△"
+        },
+        "confirmed": true,
+        "pAnchor": true,
+        "pair": true,
+        "scanned": true,
+        "holding": true,
+        "steam": 0,
+        "locked": true,
+        "pPhase": true,
+        "result": "CP2 confirmed",
+        "states": {
+          "1": "NORMAL",
+          "2": "HIGH",
+          "3": "NORMAL"
+        }
+      },
+      "phaseOnly": {
+        "doorClosed": true,
+        "phase": true,
+        "anchor": false,
+        "confirmed": false
+      },
+      "routes": {
+        "Player1": {
+          "pass": true,
+          "count": 7,
+          "end": {
+            "waypoint": 7,
+            "pass": true,
+            "health": 100,
+            "actual": {
+              "1": -2.8,
+              "2": 3,
+              "3": 95.8
+            }
+          }
+        },
+        "Player2": {
+          "pass": true,
+          "count": 7,
+          "end": {
+            "waypoint": 7,
+            "pass": true,
+            "health": 100,
+            "actual": {
+              "1": 2.8,
+              "2": 3,
+              "3": 92.12
+            }
+          }
+        }
+      },
+      "second": {
+        "Player2": {
+          "pass": true,
+          "count": 1,
+          "end": {
+            "waypoint": 1,
+            "pass": true,
+            "health": 100,
+            "actual": {
+              "1": 2.8,
+              "2": 3,
+              "3": 95.8
+            }
+          }
+        }
+      }
+    }
+  },
+  "awakening": {
+    "spanA": {
+      "latched": true,
+      "open": true
+    },
+    "spanB": {
+      "prompt": {
+        "deadline": 1798685628.407868,
+        "open": true,
+        "ventBeat": 1.8741321563720703
+      },
+      "phase": {
+        "Player1": {
+          "pass": true,
+          "count": 5,
+          "end": {
+            "waypoint": 5,
+            "health": 100,
+            "pass": true,
+            "actual": {
+              "1": 30.76,
+              "2": 11.4,
+              "3": 173.95
+            }
+          }
+        }
+      },
+      "anchor": {
+        "Player2": {
+          "pass": true,
+          "count": 6,
+          "end": {
+            "waypoint": 6,
+            "pass": true,
+            "health": 100,
+            "actual": {
+              "1": 30.71,
+              "2": 12.63,
+              "3": 173.57
+            }
+          }
+        }
+      },
+      "latched": true,
+      "window": 3.2489068508148193
+    },
+    "main": {
+      "cp2": true,
+      "count": 2,
+      "moltenEnabled": true,
+      "run": {
+        "routes": {
+          "Main": {
+            "seconds": 19.04,
+            "event": "MainResult",
+            "pass": true
+          }
+        },
+        "casualties": [],
+        "events": [
+          {
+            "enabled": true,
+            "seconds": 0,
+            "stage": "Cooling",
+            "event": "Start",
+            "players": 2
+          },
+          {
+            "enabled": true,
+            "role": "Phase",
+            "period": 3,
+            "beat": 2.6537880897521973,
+            "clock": 1798685588.250156,
+            "event": "BoulderActive",
+            "seconds": 2.83
+          },
+          {
+            "shelter": 1,
+            "role": "Phase",
+            "health": 100,
+            "boulder": {
+              "1": -26.99,
+              "2": 14,
+              "3": 173
+            },
+            "horizontalDistance": 5.23,
+            "avatar": {
+              "1": -32.22,
+              "2": 14.96,
+              "3": 172.89
+            },
+            "event": "ShelterSurvived",
+            "seconds": 5.04
+          },
+          {
+            "shelter": 2,
+            "role": "Phase",
+            "health": 100,
+            "boulder": {
+              "1": -27.26,
+              "2": 17.65,
+              "3": 184
+            },
+            "horizontalDistance": 4.95,
+            "avatar": {
+              "1": -32.22,
+              "2": 18.63,
+              "3": 183.97
+            },
+            "event": "ShelterSurvived",
+            "seconds": 7.59
+          },
+          {
+            "shelter": 3,
+            "role": "Phase",
+            "health": 100,
+            "boulder": {
+              "1": -26.12,
+              "2": 21.37,
+              "3": 195
+            },
+            "horizontalDistance": 5.18,
+            "avatar": {
+              "1": -31.3,
+              "2": 22.32,
+              "3": 194.94
+            },
+            "event": "ShelterSurvived",
+            "seconds": 10.12
+          },
+          {
+            "shelter": 4,
+            "role": "Phase",
+            "health": 100,
+            "boulder": {
+              "1": -26.7,
+              "2": 25.01,
+              "3": 206
+            },
+            "horizontalDistance": 5.38,
+            "avatar": {
+              "1": -32.08,
+              "2": 25.73,
+              "3": 205.94
+            },
+            "event": "ShelterSurvived",
+            "seconds": 12.66
+          },
+          {
+            "role": "Phase",
+            "health": 100,
+            "position": {
+              "1": -8.78,
+              "2": 35.97,
+              "3": 229.61
+            },
+            "event": "HighArch",
+            "seconds": 16.8
+          },
+          {
+            "role": "Phase",
+            "route": "Main",
+            "position": {
+              "1": -2.77,
+              "2": 29.29,
+              "3": 224.12
+            },
+            "seconds": 19.04,
+            "event": "SecondRefuge",
+            "health": 100
+          },
+          {
+            "seconds": 19.04,
+            "event": "MainResult",
+            "pass": true
+          }
+        ],
+        "complete": false
+      },
+      "final": false
+    },
+    "returnFromDocks": {
+      "Player1": {
+        "pass": true,
+        "count": 7,
+        "end": {
+          "waypoint": 7,
+          "pass": true,
+          "health": 100,
+          "actual": {
+            "1": -2.49,
+            "2": 28.4,
+            "3": 224.93
+          }
+        }
+      },
+      "Player2": {
+        "pass": true,
+        "count": 19,
+        "end": {
+          "waypoint": 19,
+          "pass": true,
+          "health": 100,
+          "actual": {
+            "1": -6.05,
+            "2": 11.4,
+            "3": 161.61
+          }
+        }
+      }
+    },
+    "shortcutAndExit": {
+      "moltenEnabled": true,
+      "cabin": "Lower",
+      "count": 2,
+      "cp2": true,
+      "run": {
+        "exit": {
+          "seconds": 22.64,
+          "event": "ExitResult",
+          "pass": true
+        },
+        "events": [
+          {
+            "anchor": {
+              "1": -6.18,
+              "2": 11.4,
+              "3": 161.64
+            },
+            "seconds": 0,
+            "event": "ShortcutBegin",
+            "phaseWaiting": {
+              "1": -2.61,
+              "2": 28.4,
+              "3": 224.97
+            }
+          },
+          {
+            "enabled": true,
+            "role": "Anchor",
+            "period": 3,
+            "beat": 2.7050421237945557,
+            "clock": 1798685588.250156,
+            "event": "BoulderActive",
+            "seconds": 3.47
+          },
+          {
+            "shelter": 1,
+            "role": "Anchor",
+            "health": 100,
+            "boulder": {
+              "1": -26.99,
+              "2": 14,
+              "3": 173
+            },
+            "horizontalDistance": 5.22,
+            "avatar": {
+              "1": -32.21,
+              "2": 14.96,
+              "3": 172.91
+            },
+            "event": "ShelterSurvived",
+            "seconds": 5.64
+          },
+          {
+            "shelter": 2,
+            "role": "Anchor",
+            "health": 100,
+            "boulder": {
+              "1": -27.26,
+              "2": 17.65,
+              "3": 184
+            },
+            "horizontalDistance": 4.84,
+            "avatar": {
+              "1": -32.11,
+              "2": 18.63,
+              "3": 183.93
+            },
+            "event": "ShelterSurvived",
+            "seconds": 8.16
+          },
+          {
+            "role": "Anchor",
+            "position": {
+              "1": -21.1,
+              "2": 19.38,
+              "3": 186.79
+            },
+            "landing": 1,
+            "event": "JumpLanded",
+            "seconds": 9.52
+          },
+          {
+            "role": "Anchor",
+            "position": {
+              "1": -18.17,
+              "2": 21.4,
+              "3": 192.14
+            },
+            "landing": 2,
+            "event": "JumpLanded",
+            "seconds": 10.15
+          },
+          {
+            "role": "Anchor",
+            "position": {
+              "1": -16.62,
+              "2": 23.53,
+              "3": 198.28
+            },
+            "landing": 3,
+            "event": "JumpLanded",
+            "seconds": 10.79
+          },
+          {
+            "role": "Anchor",
+            "position": {
+              "1": -17.91,
+              "2": 25.9,
+              "3": 204.61
+            },
+            "landing": 4,
+            "event": "JumpLanded",
+            "seconds": 11.47
+          },
+          {
+            "role": "Anchor",
+            "position": {
+              "1": -18.66,
+              "2": 27.71,
+              "3": 210.98
+            },
+            "landing": 5,
+            "event": "JumpLanded",
+            "seconds": 12.12
+          },
+          {
+            "role": "Anchor",
+            "position": {
+              "1": -18.04,
+              "2": 28.34,
+              "3": 217.28
+            },
+            "landing": 6,
+            "event": "JumpLanded",
+            "seconds": 12.79
+          },
+          {
+            "role": "Anchor",
+            "position": {
+              "1": -13.51,
+              "2": 28.18,
+              "3": 219.03
+            },
+            "landing": "Second refuge",
+            "event": "JumpLanded",
+            "seconds": 13.5
+          },
+          {
+            "role": "Anchor",
+            "route": "Shortcut",
+            "position": {
+              "1": 1.97,
+              "2": 28.4,
+              "3": 223.38
+            },
+            "seconds": 15.34,
+            "event": "SecondRefuge",
+            "health": 100
+          },
+          {
+            "seconds": 15.34,
+            "event": "ShortcutResult",
+            "pass": true
+          },
+          {
+            "gateClosed": true,
+            "seconds": 17.95,
+            "event": "ExitOnePad",
+            "confirmed": false
+          },
+          {
+            "seconds": 20.82,
+            "anchor": {
+              "1": 2.69,
+              "2": 35.5,
+              "3": 250.03
+            },
+            "phase": {
+              "1": -2.79,
+              "2": 35.5,
+              "3": 250.45
+            },
+            "gateCollidable": false,
+            "event": "ExitBothPads",
+            "confirmed": true
+          },
+          {
+            "seconds": 22.64,
+            "phase": {
+              "1": -1.81,
+              "2": 35.5,
+              "3": 262.05
+            },
+            "anchor": {
+              "1": 1.81,
+              "2": 35.5,
+              "3": 262.08
+            },
+            "event": "BothBeyondExit",
+            "connected": 2
+          },
+          {
+            "seconds": 22.64,
+            "event": "ExitResult",
+            "pass": true
+          },
+          {
+            "seconds": 22.64,
+            "event": "Finish",
+            "pass": true
+          }
+        ],
+        "casualties": [],
+        "routes": {
+          "shortcut": {
+            "seconds": 15.34,
+            "event": "ShortcutResult",
+            "pass": true
+          }
+        },
+        "complete": true
+      },
+      "final": true
+    },
+    "finalClients": [
+      {
+        "exit": true,
+        "role": "Phase",
+        "gateClosed": false,
+        "z": 262.048828125,
+        "name": "Player1",
+        "dock": "Lower",
+        "health": 100,
+        "clients": 2
+      },
+      {
+        "exit": true,
+        "role": "Anchor",
+        "gateClosed": false,
+        "z": 262.20703125,
+        "name": "Player2",
+        "dock": "Lower",
+        "health": 100,
+        "clients": 2
+      }
+    ]
+  },
+  "cabin": {
+    "server": {
+      "Lower": {
+        "initial": {
+          "state": "Upper",
+          "aboard": 0,
+          "deck": [
+            18.55,
+            20.47,
+            204.7
+          ],
+          "players": {
+            "Phase": {
+              "aboard": false,
+              "position": [
+                19.55,
+                24.33,
+                211.16
+              ]
+            },
+            "Anchor": {
+              "aboard": false,
+              "position": [
+                17.8,
+                11.4,
+                173.16
+              ]
+            }
+          }
+        },
+        "maxClients": 2,
+        "maxAboard": 0,
+        "samples": 110,
+        "pass": true,
+        "duration": 4.39,
+        "minClients": 2,
+        "transitions": [
+          "Upper",
+          "ToLower",
+          "Lower"
+        ],
+        "finish": {
+          "state": "Lower",
+          "aboard": 0,
+          "deck": [
+            15.05,
+            8.23,
+            181.45
+          ],
+          "players": {
+            "Phase": {
+              "aboard": false,
+              "position": [
+                19.55,
+                24.33,
+                211.16
+              ]
+            },
+            "Anchor": {
+              "aboard": false,
+              "position": [
+                17.8,
+                11.4,
+                173.16
+              ]
+            }
+          }
+        }
+      },
+      "Upper": {
+        "initial": {
+          "state": "Lower",
+          "aboard": 0,
+          "deck": [
+            15.04,
+            8.21,
+            181.42
+          ],
+          "players": {
+            "Phase": {
+              "aboard": false,
+              "position": [
+                19.55,
+                24.33,
+                211.16
+              ]
+            },
+            "Anchor": {
+              "aboard": false,
+              "position": [
+                17.8,
+                11.4,
+                173.16
+              ]
+            }
+          }
+        },
+        "maxClients": 2,
+        "maxAboard": 0,
+        "samples": 121,
+        "pass": true,
+        "duration": 4.41,
+        "minClients": 2,
+        "transitions": [
+          "Lower",
+          "ToUpper",
+          "Upper"
+        ],
+        "finish": {
+          "state": "Upper",
+          "aboard": 0,
+          "deck": [
+            18.54,
+            20.42,
+            204.6
+          ],
+          "players": {
+            "Phase": {
+              "aboard": false,
+              "position": [
+                19.55,
+                24.33,
+                211.16
+              ]
+            },
+            "Anchor": {
+              "aboard": false,
+              "position": [
+                17.8,
+                11.4,
+                173.16
+              ]
+            }
+          }
+        }
+      }
+    },
+    "upper": {
+      "caller": {
+        "before": "Lower",
+        "after": "ToUpper",
+        "caller": "Phase"
+      },
+      "clients": [
+        {
+          "y": 20.4697265625,
+          "role": "Phase",
+          "players": 2,
+          "dock": "Upper"
+        },
+        {
+          "y": 20.4697265625,
+          "role": "Anchor",
+          "players": 2,
+          "dock": "Upper"
+        }
+      ]
+    },
+    "lower": {
+      "caller": {
+        "before": "Upper",
+        "after": "ToLower",
+        "caller": "Anchor"
+      },
+      "clients": [
+        {
+          "y": 8.212890625,
+          "role": "Phase",
+          "players": 2,
+          "dock": "Lower"
+        },
+        {
+          "y": 8.212890625,
+          "role": "Anchor",
+          "players": 2,
+          "dock": "Lower"
+        }
+      ]
+    }
+  },
+  "serverConsole": [
+    "[P1][rules] PASS 144 / 9648 (simulation only)",
+    "[FractureTrails] 81 mesh parts / 6740 triangles",
+    "[P1][server] epoch=1 serial=1 leg=1 stage=signal event=reset",
+    "[P1][server] epoch=1 serial=2 leg=1 stage=choose event=mark",
+    "[P1][server] epoch=1 serial=3 leg=1 stage=lift event=lift",
+    "[P1][server] epoch=1 serial=4 leg=1 stage=walk event=walk",
+    "[Lavaheart] attempt=1 zone=Relay elapsed=80.09s firstWait=0.09s",
+    "[P1][server] epoch=1 serial=5 leg=2 stage=signal event=relay",
+    "[P1][server] epoch=1 serial=6 leg=2 stage=choose event=mark",
+    "[P1][server] epoch=1 serial=7 leg=2 stage=lock event=mark",
+    "[P1][server] epoch=1 serial=8 leg=2 stage=lift event=lift",
+    "[P1][server] epoch=1 serial=9 leg=2 stage=walk event=walk",
+    "[Lavaheart] attempt=1 zone=CP1 elapsed=104.02s firstWait=0.10s",
+    "[P1][server] epoch=1 serial=10 leg=2 stage=won event=won",
+    "[LavaheartRoute] CP1 handoff confirmed for both roles",
+    "[Forge] Latched A",
+    "[Forge] Vented B",
+    "[Forge] Phase reached the far-side latch pad"
+  ],
+  "cleanup": {
+    "afterEndSession": [
+      {
+        "name": "Lavaheart-The-Awakening-Fracture-Trails-R3.rbxlx",
+        "mode": "Edit"
+      }
+    ],
+    "finalStudioConnections": [],
+    "finalStudioProcesses": 0
+  }
+}

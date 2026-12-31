@@ -1,5 +1,6 @@
 # Lịch sử thay đổi liên quan hiện hành
 ## 2026-12-31
+- [Fracture Trails R3 · QA cả ba thử thách](projects/roblox/prototypes/lavaheart-continuous/awakening-forge-r1/fracture-trails-r3/evidence/2026-12-31-all-trials-cabin/REPORT.md) lưu lượt chạy liền mạch, hai lượt gọi cabin trống, log và ảnh sau cổng cuối.
 - [The Awakening · QA Fracture Trails R3](projects/roblox/prototypes/lavaheart-continuous/awakening-forge-r1/fracture-trails-r3/evidence/2026-12-31-cp2-to-exit/REPORT.md) lưu kết quả hai client từ CP2 qua cổng cuối, lần Phase bị đá hạ, lượt chạy lại và ảnh Studio.
 - [The Awakening · Forge R1](projects/roblox/prototypes/lavaheart-continuous/awakening-forge-r1/REPORT.md) bổ sung art hang basalt, dốc đá lăn 3 giây, buồng xả 5 giây, tóc và trang bị mới. Lưu Blender, place riêng, ảnh và bằng chứng hai client.
 - [Lavaheart liền mạch · QA hai client](projects/roblox/prototypes/lavaheart-continuous/evidence/2026-12-31-windows-reconnect-lift-fps/REPORT.md) ghi hai lượt gọi cabin trống, reconnect tại CP1 và sáu mẫu FPS/P95 của ba thử thách. Đã End Session và đóng bản thử.
