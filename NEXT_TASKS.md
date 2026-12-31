@@ -1,5 +1,7 @@
 # Việc cần làm tiếp — PHASE SHIFT
 
+- [x] Kiểm [Fracture Trails R3 từ CP2 đến cổng cuối](projects/roblox/prototypes/lavaheart-continuous/awakening-forge-r1/fracture-trails-r3/evidence/2026-12-31-cp2-to-exit/REPORT.md) bằng đúng hai client. Đá lăn 3 giây, bốn hốc né và lối tắt đều PASS trong lượt chạy lại.
+
 - [x] Dựng và kiểm hai client [The Awakening Forge R1](projects/roblox/prototypes/lavaheart-continuous/awakening-forge-r1/REPORT.md). Qua đủ bốn hốc né, hai cầu đối trọng, kiểm chạy và nhảy.
 - [ ] Cân lại nhịp Forge R1 với người chơi mới, so sánh thời gian hai tuyến và kiểm hồi quy cabin–cổng cuối.
 

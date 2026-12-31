@@ -2,6 +2,8 @@
 Cập nhật: 2026-12-31.
 ## PHASE SHIFT
 
+**2026-12-31 · [The Awakening · Fracture Trails R3](projects/roblox/prototypes/lavaheart-continuous/awakening-forge-r1/fracture-trails-r3/evidence/2026-12-31-cp2-to-exit/REPORT.md) · PASS CP2 đến cổng cuối.** Hai client Studio. Phase qua 4 hốc khi đá lăn hoạt động, Anchor hoàn thành 7 cú nhảy. Cổng cuối chỉ mở khi đủ hai vai. Đã kết thúc phiên và xác nhận Edit.
+
 **2026-12-31 · [The Awakening · Forge R1](projects/roblox/prototypes/lavaheart-continuous/awakening-forge-r1/REPORT.md).** Bản thử Blender và Roblox cập nhật dốc đá lăn, bốn hốc né, hai cầu đối trọng và ngoại hình Phase/Anchor. Hai client qua đường vòng và kiểm đường tắt đến lối nối cabin. Chờ thử cân bằng với người chơi mới.
 
 **2026-12-31 · [Lavaheart liền mạch · QA cabin, reconnect và FPS](projects/roblox/prototypes/lavaheart-continuous/evidence/2026-12-31-windows-reconnect-lift-fps/REPORT.md).** Hai lượt gọi cabin trống PASS. Cả ba thử thách có FPS/P95 từ hai client. Reconnect đúng UserId BLOCKED vì Studio cấp UserId mới, kể cả khi thêm lại client trong 21,73 giây.
